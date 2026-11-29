@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>function freshen(v){ try{ const u=new URL(location.href); if(u.searchParams.get("v")===v) return; u.searchParams.set("v",v); location.replace(u.href); }catch(e){} }</script>
+<script>try{const f=parseFloat(localStorage.getItem("ea-fs-v1"));if([0.9,1,1.15,1.3].includes(f))document.documentElement.style.setProperty("--fs",f)}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="직독직해">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script src="../pwa.js?v=a8093b6c2b" defer></script>
+<style>html{background-color:var(--bg,#fafaf8)}</style>
+<meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<title>주간 복습 (11/23~11/28) · 영어 직독직해</title>
+<style>
+:root{--bg:#fafaf8;--card:#fff;--tx:#1b1b1b;--tx2:#5f6368;--line:#e4e4e0;--acc:#1a5fd6;--accs:#e8f0fe;--ok:#1e8e3e;--bad:#d93025;--btn:#f1f3f4}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1c1c1e;--tx:#ececec;--tx2:#a0a4a8;--line:#2e2e30;--acc:#8ab4f8;--accs:#1f2a3d;--ok:#81c995;--bad:#f28b82;--btn:#2a2a2d}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--bg);overscroll-behavior:none}
+body{color:var(--tx);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px calc(110px + env(safe-area-inset-bottom));height:100%;height:100svh;height:100dvh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;background:var(--bg)}
+header.mast{border-bottom:3px double var(--tx);padding:16px 0 10px;margin-bottom:14px}
+.mast .date{font-size:13px;color:var(--tx2);letter-spacing:.04em}
+.mast h1{font:700 28px/1.2 Georgia,"Times New Roman",serif;margin:4px 0}
+.mast p{margin:4px 0 0;color:var(--tx2);font-size:15px}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}
+nav.toc a{font-size:14px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;color:var(--tx);text-decoration:none;background:var(--card)}
+section.art,section.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:18px 0}
+.kicker{font-size:13px;color:var(--acc);font-weight:600;letter-spacing:.03em}
+h2{font:700 24px/1.25 Georgia,serif;margin:4px 0 2px}
+.sub{color:var(--tx2);font-size:15px;margin-bottom:10px}
+h3{font-size:18px;margin:22px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--btn);color:var(--tx);border-radius:10px;padding:8px 12px;min-height:40px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+@media (prefers-color-scheme:dark){button.pri{color:#111}}
+button:disabled{opacity:.4}
+button.ico{padding:6px 9px;min-width:40px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:6px 0 10px}
+.seg button{border:0;border-radius:0;background:transparent;min-height:38px}
+.seg button.on{background:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){.seg button.on{color:#111}}
+.sent{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:10px;border:1px solid transparent;transition:background .2s}
+.sent.on{background:var(--accs);border-color:var(--acc)}
+.sent .t{flex:1;min-width:0}
+.ko{color:var(--tx2);margin-top:3px}
+.eo-t{cursor:pointer}
+.player{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
+.player .now{font-size:14px;color:var(--tx2)}
+.player .now b{color:var(--tx)}
+.player .sen-en{font-size:17px;line-height:1.5;color:var(--tx);margin:6px 0 2px;word-break:keep-all;overflow-wrap:break-word}
+.player .sen-ko{font-size:15px;line-height:1.5;color:var(--acc);word-break:keep-all;overflow-wrap:break-word}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc)}
+.cue{color:var(--acc);font-weight:600;margin:4px 0;display:none}
+.cue.show{display:block;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+label.tg{display:inline-flex;gap:8px;align-items:center;font-size:15px}
+label.tg input{width:22px;height:22px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl td,.tbl th{word-break:keep-all;overflow-wrap:normal;hyphens:manual;-webkit-hyphens:manual;border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.tbl th{font-size:13px;color:var(--tx2);font-weight:600}
+.tbl tr.on td{background:var(--accs)}
+/* word / expression lists: grid rows on desktop, one card per item on phones; never split words */
+.items{margin:6px 0;font-size:15px}
+.items,.items *{word-break:keep-all;overflow-wrap:normal;hyphens:manual;-webkit-hyphens:manual}
+.item{display:grid;grid-template-columns:minmax(9em,1.2fr) minmax(7em,1fr) 2fr auto;grid-template-areas:"w mean ex acts";gap:2px 12px;align-items:start;padding:9px 8px;border-bottom:1px solid var(--line);border-radius:8px;transition:background .2s}
+.item.ihdr{font-size:13px;color:var(--tx2);font-weight:600;padding-top:4px;padding-bottom:4px}
+.item.on{background:var(--accs)}
+.item .w{grid-area:w;min-width:0}.item .w b{font-size:16px}
+.item .pos{color:var(--tx2);font-size:13px;margin-left:6px;white-space:nowrap}
+.item .mean{grid-area:mean;min-width:0}
+.item .ex{grid-area:ex;min-width:0}
+.item .acts{grid-area:acts;display:flex;gap:6px;justify-content:flex-end;white-space:nowrap}
+.item .acts button{min-width:40px}
+@media (max-width:600px){
+  .item{grid-template-columns:1fr auto;grid-template-areas:"w acts" "mean mean" "ex ex";border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;gap:4px 8px}
+  .item.ihdr{display:none}
+  .item .w{align-self:center}
+  .item .mean{font-size:16px}
+  .item .ex{font-size:13.5px}
+}
+.ex{color:var(--tx2);font-size:14px}
+.card{display:block;border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--tx);margin:8px 0}
+.card small{color:var(--tx2);display:block}
+.q{margin:14px 0;padding-top:6px}
+.q .opt{margin:2px 0}
+.fb{margin:6px 0}
+.okc{color:var(--ok);font-weight:600}.badc{color:var(--bad);font-weight:600}
+.note{font-size:14px;color:var(--tx2)}
+.time{font-variant-numeric:tabular-nums;font-size:13px;color:var(--tx2)}
+.wbstar{font-size:18px}
+/* wordbook: 전체 / 🔤 단어 / 📰 표현 / 💬 회화 filter + badges (wordbook.html uses this <style>) */
+#filt.seg{display:flex;width:100%}
+#filt button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:5px 3px;font-size:13px;line-height:1.2;white-space:nowrap}
+#filt button .n{font-size:11px;font-weight:600;opacity:.8}
+.cbadge{display:inline-block;margin-right:4px;font-size:14px;vertical-align:middle;line-height:1}
+.item .w b{vertical-align:middle}
+@media (max-width:400px){#filt button{font-size:11.5px;padding:4px 1px}}
+/* ---------- study area: sticky article switcher + tabs, one panel at a time ---------- */
+#study{margin:18px 0}
+.sbar{position:sticky;top:0;z-index:15;background:var(--bg);padding:8px 0 6px;margin:0;border-bottom:1px solid var(--line)}
+.artsw{display:flex;gap:6px;margin-bottom:6px}
+.artsw button{flex:1;min-width:0;text-align:left;font-size:14px;line-height:1.3;padding:6px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.artsw button b{margin-right:4px}
+.artsw button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+@media (prefers-color-scheme:dark){.artsw button.on{color:#111}}
+.tabs{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.tabs button{flex:1;border:0;border-radius:0;background:transparent;min-height:42px;padding:6px 2px;font-weight:600;color:var(--tx2)}
+.tabs button+button{border-left:1px solid var(--line)}
+.tabs button.on{background:var(--accs);color:var(--acc);box-shadow:inset 0 -3px 0 var(--acc)}
+#study section.art{margin:12px 0}
+#pagev section.box{margin:12px 0}
+.artsw button.pv{flex:0 0 auto}
+#study section.art:not(.cur){display:none}
+.art .pn{display:none}
+.art[data-pn="read"] .pn-read,.art[data-pn="voc"] .pn-voc,.art[data-pn="exp"] .pn-exp,.art[data-pn="quiz"] .pn-quiz,.art[data-pn="gram"] .pn-gram,.art[data-pn="conv"] .pn-conv{display:block}
+.pn>h3:first-child{margin-top:4px;padding-top:0;border-top:0}
+.sent{scroll-margin-top:calc(var(--sbh,104px) + 64px);scroll-margin-bottom:110px}
+/* 원문/직해 view-mode row (원문·직해·한국어·영어만): pinned right under the sticky header while reading; opaque, full card width */
+.modebar{position:sticky;top:var(--sbh,104px);z-index:12;background:var(--card);margin:0 -16px 6px;padding:6px 16px 6px;border-bottom:1px solid var(--line);box-shadow:0 6px 10px -8px rgba(0,0,0,.18)}
+.modebar .seg{margin:0;background:var(--card)}
+/* compact sticky mini-player for the full article */
+#mini{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(0,0,0,.08);padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
+#mini .mp{max-width:720px;margin:0 auto}
+#mini .mp:not(.cur){display:none}
+#mini .player{border:0;margin:0;padding:0}
+#mini .mrow{display:flex;align-items:center;gap:6px}
+#mini .mrow .lbl{flex:1;min-width:0;font-size:13px;color:var(--tx2);line-height:1.3;overflow:hidden}
+#mini .mrow .lbl b{display:block;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mini button{min-height:38px;padding:6px 9px;font-size:14px}
+#mini .fpp{min-width:46px}
+#mini .bar{margin:5px 0 1px;height:5px}
+#tabs[hidden],#pagev[hidden]{display:none}
+/* compact sticky control bar (어휘/표현 tabs): play-all + 반복 + 간격, right under the tab bar */
+.ctl{position:sticky;top:var(--sbh,104px);z-index:12;background:var(--card);margin:6px 0 10px;padding:8px 12px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:0 6px 10px -8px rgba(0,0,0,.18)}
+.srep{align-items:center;gap:6px;margin:8px 0 2px}
+.srep .seg{margin:0}.srep .seg button{min-height:34px;padding:4px 10px;font-size:14px}
+.srep .lab{font-size:13px;color:var(--tx2)}
+.ctl .crow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}
+.ctl .crow button{min-height:38px;padding:6px 9px;font-size:14px;flex:0 0 auto}
+.ctl .crow .pp{min-width:46px}
+.ctl .now{font-size:13px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--tx2)}
+.ctl .now b{color:var(--tx)}
+@media (max-width:400px){.ctl .crow{gap:4px}.ctl .crow button{padding:6px 7px;font-size:13px}.ctl .crow .pp{min-width:42px}}
+.ctl .crow2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-top:6px;font-size:13px}
+.ctl .crow2 .seg{margin:0}
+.ctl .crow2 .seg button{min-height:32px;padding:4px 7px;font-size:13px}
+@media (max-width:400px){.ctl .crow2{gap:4px}.ctl .crow2 .seg button{padding:4px 5px}}
+.ctl .crow2 .lab{color:var(--tx2)}
+.ctl .bar{height:3px;margin:8px -12px 0;border-radius:0}
+figure.hero{margin:6px 0 14px}
+figure.hero img{display:block;width:100%;height:auto;border-radius:10px;background:var(--line)}
+figure.hero figcaption{font-size:13px;color:var(--tx2);margin-top:6px;line-height:1.45;word-break:keep-all}
+figure.hero .credit{white-space:nowrap}
+figure.hero .credit a{color:var(--tx2)}
+@media (max-width:600px){figure.hero{margin-left:-16px;margin-right:-16px}figure.hero img{border-radius:0}figure.hero figcaption{padding:0 16px}}
+.toplinks{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.toplinks a{flex:1;min-width:140px;text-align:center}
+/* ---------- ⚙️ settings bottom sheet + summary chip ---------- */
+.chip{display:inline-flex;align-items:center;max-width:100%;min-height:32px;padding:4px 12px;font-size:13px;border-radius:999px;color:var(--tx2);background:var(--card);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sheetbg{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.38);opacity:0;pointer-events:none;transition:opacity .2s}
+#sheetbg.open{opacity:1;pointer-events:auto}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;max-width:720px;margin:0 auto;max-height:86vh;overflow:auto;overscroll-behavior:contain;background:var(--card);color:var(--tx);border-radius:16px 16px 0 0;box-shadow:0 -8px 28px rgba(0,0,0,.22);padding:6px 16px calc(14px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .22s ease,visibility 0s .22s;visibility:hidden}
+#sheet.open{transform:none;visibility:visible;transition:transform .22s ease}
+#sheet .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 4px}
+#sheet .shd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:2px}
+#sheet h4{margin:0;font-size:18px}
+#sheet .shd button{min-height:36px;padding:4px 12px;font-size:14px}
+#sheet .sg{border-top:1px solid var(--line);padding:8px 0 2px}
+#sheet .sg.hi{animation:sghi 1.2s ease}
+@keyframes sghi{from{background:var(--accs)}to{background:transparent}}
+#sheet .sl{font-size:13px;color:var(--tx2);font-weight:700;letter-spacing:.02em}
+#sheet .sr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:6px 0 8px}
+#sheet .sr .lab{font-size:14px;min-width:4.6em}
+#sheet .seg{margin:0}
+#sheet .seg button{min-height:36px;padding:4px 11px;font-size:14px}
+#sheet .sr>button{min-height:36px;padding:4px 12px;font-size:14px}
+#sheet .fsz{font-size:14px;min-width:4.5em;text-align:center;font-weight:600}
+#sheet label.tg{font-size:14px}
+body.sheet-open{overflow:hidden}
+/* ---------- 글자 크기 (가-/가+): reading text, lists, sentence player ---------- */
+.items{font-size:calc(15px*var(--fs,1))}
+.item .w b{font-size:calc(16px*var(--fs,1))}
+.ex{font-size:calc(14px*var(--fs,1))}
+@media (max-width:600px){.item .mean{font-size:calc(16px*var(--fs,1))}.item .ex{font-size:calc(13.5px*var(--fs,1))}}
+.sent .t,.pn-read #lines-a1>p,.pn-read #lines-a2>p,.q{font-size:calc(17px*var(--fs,1))}
+.player .sen-en{font-size:calc(17px*var(--fs,1))}
+.player .sen-ko{font-size:calc(15px*var(--fs,1))}
+/* ---------- progress: n/5 per article, ✓ per tab, thin overall bar ---------- */
+.artsw button .pc{font-size:12px;font-weight:700;margin-right:5px;padding:0 5px;border-radius:999px;background:rgba(127,127,127,.16)}
+.artsw button.on .pc{background:rgba(255,255,255,.25)}
+.artsw button.gear{flex:0 0 auto;padding:4px 10px;font-size:17px;text-align:center}
+.pbar{height:3px;background:var(--line);border-radius:2px;margin:0 0 6px;overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.tabs button .ck{color:var(--ok);font-size:12px;margin-left:2px;font-weight:700}
+.ctl .crow2 .chip{min-height:30px;padding:3px 10px;font-size:12.5px}
+.srep{margin:6px 0 2px}
+.exk{margin-top:3px;font-size:.92em;color:var(--tx2);opacity:.9}.exk b{color:var(--tx);font-weight:700}
+/* ---------- contained scroll: document does not scroll; .wrap is the only scroller (iOS Safari tab chrome) ---------- */
+.stk{top:0!important}
+.sbar{box-shadow:0 1px 0 var(--line)}
+@media (display-mode:standalone),(display-mode:fullscreen){
+  .wrap{padding-top:env(safe-area-inset-top,0px)}
+  .stk{top:env(safe-area-inset-top,0px)!important}
+  .ctl,.modebar{top:calc(var(--sbh,104px) + env(safe-area-inset-top,0px))}
+}
+.dprog,.wprog{font-weight:600;color:var(--ok)}
+.wbtop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wbtop .gear{flex:0 0 auto;font-size:17px;padding:4px 10px}
+.tc{margin-top:18px}.tcen{line-height:1.55;margin-bottom:8px}.tc textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));line-height:1.5;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);resize:vertical}.tcres{margin-top:8px}.tcl{margin:5px 0;line-height:1.5}.tcl.ok b{color:#2e9d5b}.tcl.no b{color:#c77700}.tcm{margin-top:8px;padding:8px 10px;border-left:3px solid var(--line);line-height:1.55}
+.gp{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.gp h3{margin:0 0 8px;padding-top:0;border-top:0}.gpl{margin:6px 0;line-height:1.55}.gpr{font-weight:700}.gpt{display:inline-block;font-size:.8em;padding:1px 6px;border-radius:6px;background:var(--accs);color:var(--acc);margin-right:4px}.gpk{display:block;color:var(--tx2);font-size:.92em}.pn-gram .gq{margin-top:14px}
+.gq{margin-top:18px}.gqq{margin:6px 0;line-height:1.6}.gqb{font-weight:700;color:var(--tx)}.gqo{min-height:44px}.gqs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;line-height:1.3}.gqt{min-height:40px;min-width:40px;padding:6px 9px;font-size:1em;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}.gqt.gqw,.gqo.gqw{text-decoration:line-through;opacity:.55}.gqt.gqok{outline:2px solid #2e9d5b;text-decoration:line-through;text-decoration-color:#d33}.gqt:disabled{cursor:default}.gqx{font-weight:600}
+/* recall quiz, writing mission, review tags (since 2026-11-05) */
+.rcin input{width:100%;box-sizing:border-box;margin:8px 0 2px;padding:10px 12px;font-size:max(16px,calc(17px*var(--fs,1)));border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--tx)}
+.rcin input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.rcin input:disabled{opacity:.75}
+.tagc{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.6;background:var(--accs);color:var(--acc);white-space:nowrap;vertical-align:middle}
+.tagc.big{font-size:calc(14px*var(--fs,1));margin:0 6px 6px 0;padding:2px 10px}
+.wm{margin:18px 0 6px;padding:12px 14px;border:1px dashed var(--acc);border-radius:12px;background:var(--card)}
+.wm h4{margin:0 0 8px;font-size:calc(17px*var(--fs,1))}
+.wm p{margin:6px 0;font-size:calc(16px*var(--fs,1))}
+.wm textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));line-height:1.5;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);resize:vertical}
+.wm details{margin:6px 0}.wm summary{cursor:pointer;color:var(--acc);font-size:14px}
+.wm .wmex{font-style:italic;color:var(--tx2)}
+button.ico.on{width:auto;min-width:44px;padding:0 10px;white-space:nowrap;background:var(--acc);color:#fff;border-color:var(--acc)}
+.dict{margin:18px 0 6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.dict h4{margin:0 0 6px;font-size:calc(17px*var(--fs,1))}
+.dcard{margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--line)}
+.dcard .dhd{display:flex;align-items:center;gap:8px}
+.dsen{margin:6px 0;font-size:calc(17px*var(--fs,1));line-height:1.55}.dsen.dhid{color:var(--tx2);font-size:15px}
+.dcin{width:100%;box-sizing:border-box;padding:12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx)}
+.dict .row button{min-height:44px}
+.dres{margin:8px 0;font-size:calc(16px*var(--fs,1));line-height:1.7}.dline{margin:4px 0}.dl{display:inline-block;font-size:12px;font-weight:700;color:var(--tx2);margin-right:4px}
+.dwr{color:#d33;text-decoration:line-through;text-decoration-thickness:2px}
+.dms{background:rgba(255,200,0,.45);color:inherit;border-radius:3px;padding:0 2px;font-weight:700}
+.gw{cursor:pointer;text-decoration:underline dotted rgba(128,128,128,.55);text-decoration-thickness:1px;text-underline-offset:3px}
+.gw.gon{background:var(--accs);border-radius:3px;text-decoration-color:var(--acc)}
+.dw{cursor:pointer}.dw.gon{background:var(--accs);border-radius:3px}
+#gpop .gtag{display:inline-block;margin-top:2px;font-size:12px;font-weight:700;color:var(--tx2);border:1px solid var(--line);border-radius:999px;padding:0 7px}
+#gpop .gpd{margin:4px 0 0;padding-left:20px}#gpop .gpd li{margin:1px 0}#gpop .gpc{margin-top:6px;font-size:11.5px;line-height:1.35;color:var(--tx2)}#gpop .gpn{color:var(--tx2)}
+#gpop{position:fixed;z-index:30;box-sizing:border-box;padding:10px 12px;background:var(--card);color:var(--tx);border:1px solid var(--acc);border-radius:12px;box-shadow:0 6px 22px rgba(0,0,0,.18)}
+#gpop .gph{display:flex;align-items:flex-start;gap:8px}#gpop .gpw{flex:1;font-size:18px}#gpop .glem{font-weight:400;color:var(--tx2);font-size:15px}
+#gpop .gpk{margin-top:4px;font-size:17px;line-height:1.45}#gpop .gx{flex:none}
+.wm .gres{margin:8px 0;font-size:calc(15px*var(--fs,1))}
+.wm .gtxt{padding:8px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.wm mark.gerr{background:rgba(230,80,60,.18);color:inherit;border-bottom:2px solid #e5533d;border-radius:3px;padding:0 1px}
+.wm ol.glist{margin:8px 0;padding-left:22px}.wm ol.glist li{margin:6px 0}
+.wm .gbad{text-decoration:line-through;color:#d33}.wm .gsug{font-weight:700;color:var(--acc)}
+.wm .glist button{padding:2px 8px;font-size:13px;margin-left:4px}
+.wm .gmsg{display:block;color:var(--tx2);font-size:13px}
+/* 💬 회화 tab (article.conversation) */
+.cvd{margin:8px 0 4px}.cvl{display:flex;gap:8px;align-items:flex-start;margin:10px 0}.cvl.B{flex-direction:row-reverse}
+.cvav{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;background:var(--accs);color:var(--acc)}.cvl.B .cvav{background:rgba(46,157,91,.16);color:#2e9d5b}
+.cvb{flex:0 1 auto;max-width:82%;padding:8px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card);line-height:1.5;font-size:calc(16.5px*var(--fs,1));transition:background .2s}.cvl.A .cvb{border-top-left-radius:4px}.cvl.B .cvb{border-top-right-radius:4px;background:var(--bg)}
+.cvl.on .cvb{background:var(--accs);border-color:var(--acc)}.cvb b{color:var(--acc)}.cvk{color:var(--tx2);font-size:.9em;margin-top:4px}
+.cvbt{display:flex;flex-direction:column;gap:4px;flex:none}.cvbt button{min-height:36px;padding:4px 8px;font-size:13px}
+.cvx{margin:10px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.cvx .dhd{display:flex;align-items:center;gap:6px}.cvx .dhd b{flex:1;font-size:calc(16px*var(--fs,1))}
+.cvx .cvm{margin:4px 0;font-size:calc(15.5px*var(--fs,1))}.cvx .cvu{font-size:calc(14px*var(--fs,1));color:var(--tx2);margin:2px 0}.cvx .cve{margin-top:6px;font-size:calc(15px*var(--fs,1));line-height:1.5}.cvx .cve .gpk{font-size:.92em}
+.cvp{margin:18px 0 6px;padding:12px 14px;border:1px dashed var(--acc);border-radius:12px;background:var(--card)}.cvp h4{margin:0 0 6px;font-size:calc(17px*var(--fs,1))}.cvq{display:flex;gap:8px;align-items:flex-start;margin:6px 0}.cvq>div{flex:1;line-height:1.5;font-size:calc(16px*var(--fs,1))}
+.cvp textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));line-height:1.5;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);resize:vertical}
+/* 🔎 문장 분석 (article.analysis; 직해 view) */
+.ap{--c:#7f8c8d}.ap-S{--c:#1a5fd6}.ap-V{--c:#d93025}.ap-O{--c:#1e8e3e}.ap-C{--c:#8e44ad}.ap-M{--c:#7f8c8d}.ap-REL{--c:#00897b}.ap-PART{--c:#e67e22}.ap-CONJ{--c:#b8860b}
+@media (prefers-color-scheme:dark){.ap-S{--c:#8ab4f8}.ap-V{--c:#f28b82}.ap-O{--c:#81c995}.ap-C{--c:#c58af9}.ap-REL{--c:#4dd0c4}.ap-PART{--c:#fcad70}.ap-CONJ{--c:#e6c35c}}
+.apx{border-bottom:2.5px solid var(--c);padding-bottom:1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* 🖍️ 형광펜 (templates/_hl.html): token spans .hw / gap spans .hg, color in data-c */
+.hw[data-c],.hg[data-c]{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hw[data-c=y],.hg[data-c=y]{background:rgba(255,221,0,.5)}.hw[data-c=g],.hg[data-c=g]{background:rgba(70,215,115,.42)}.hw[data-c=p],.hg[data-c=p]{background:rgba(255,120,190,.42)}
+@media (prefers-color-scheme:dark){.hw[data-c=y],.hg[data-c=y]{background:rgba(255,214,0,.36)}.hw[data-c=g],.hg[data-c=g]{background:rgba(70,200,110,.36)}.hw[data-c=p],.hg[data-c=p]{background:rgba(255,110,180,.38)}}
+.hw.hlpv,.hg.hlpv{background:rgba(26,95,214,.22);box-shadow:inset 0 -2px 0 var(--acc)}
+.modebar.hlbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.hlw:not([hidden]){display:contents}
+.hlb{min-width:44px;min-height:44px;padding:0 8px;font-size:20px;line-height:1}
+.hlb.on{background:var(--acc);border-color:var(--acc)}
+.hlpal{display:flex;flex-wrap:wrap;align-items:center;gap:6px;width:100%}.hlpal[hidden]{display:none}
+.hlcs{display:inline-flex;gap:4px}
+.hlc{min-width:44px;min-height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.hlc i{display:block;width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.18)}
+.hlc.on{outline:3px solid var(--acc);outline-offset:-3px}
+.hl-y i{background:#ffdd00}.hl-g i{background:#46d773}.hl-p i{background:#ff78be}
+.hlclr{min-height:44px;font-size:14px}
+.hlhint{width:100%;font-size:12.5px;color:var(--tx2);line-height:1.35;padding-bottom:2px}
+.hlon .hlok .sent .t{cursor:text;touch-action:pan-y;touch-action:pan-y pinch-zoom}
+.hlon .hlok .sent .t .gw{text-decoration-color:transparent}
+/* ✏️ 필기 (templates/_hl.html PEN): word underlines in data-u, ink in svg.inkl over the article block */
+.penok{position:relative}
+svg.inkl{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hw[data-u],.hg[data-u]{text-decoration-line:underline;text-decoration-thickness:2.5px;text-underline-offset:.22em;text-decoration-skip-ink:none;-webkit-text-decoration-skip:none}
+.hw[data-u=r],.hg[data-u=r]{text-decoration-color:#e0322b}.hw[data-u=b],.hg[data-u=b]{text-decoration-color:#1a5fd6}.hw[data-u=k],.hg[data-u=k]{text-decoration-color:#222}
+@media (prefers-color-scheme:dark){.hw[data-u=r],.hg[data-u=r]{text-decoration-color:#ff6b62}.hw[data-u=b],.hg[data-u=b]{text-decoration-color:#7fb0ff}.hw[data-u=k],.hg[data-u=k]{text-decoration-color:#e8e8e8}}
+.pc-r i{background:#e0322b}.pc-b i{background:#1a5fd6}.pc-k i{background:#222}
+@media (prefers-color-scheme:dark){.pc-r i{background:#ff6b62}.pc-b i{background:#7fb0ff}.pc-k i{background:#e8e8e8}}
+.pent{min-height:44px;min-width:52px;font-size:14px;padding:0 10px}.pent.on{outline:3px solid var(--acc);outline-offset:-3px;font-weight:700}
+.penclr:disabled,.penu:disabled{opacity:.45}
+.penok .sent .t{touch-action:pan-y pinch-zoom;-webkit-touch-callout:none}
+.penon .penok .sent .t{cursor:crosshair}
+.penon .penok .sent .t .gw{text-decoration-color:transparent}
+.pendrawing,.pendrawing *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;touch-action:none!important}
+/* iPadOS Scribble intercepts Pencil on selectable text; disable selection on the article on iOS */
+@supports (-webkit-touch-callout: none){.penok,.penok *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}}
+.pentoast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(8px);z-index:80;padding:8px 16px;border-radius:999px;background:rgba(20,20,20,.86);color:#fff;font-size:15px;font-weight:700;letter-spacing:.02em;opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease}
+.pentoast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (prefers-color-scheme:dark){.pentoast{background:rgba(240,240,240,.92);color:#111}}
+.sn{color:inherit}
+.apt{position:absolute;margin-top:calc(37px*var(--fs,1));font-size:calc(11px*var(--fs,1));line-height:1.15;font-weight:700;color:var(--c);white-space:nowrap;letter-spacing:-.01em;background:var(--card);padding:0 2px 0 0;border-radius:3px;pointer-events:none;user-select:none;-webkit-user-select:none}
+.sent.anl .t>div:first-child{line-height:2.4;position:relative}
+.anote{margin:6px 0 2px;padding:6px 10px;border-left:3px solid var(--acc);background:var(--accs);border-radius:0 8px 8px 0;font-size:calc(14px*var(--fs,1));line-height:1.5;color:var(--tx)}.anote div+div{margin-top:3px}
+.anleg{display:flex;flex-wrap:wrap;gap:4px 10px;margin:4px 0 8px;font-size:12px;color:var(--tx2)}.anleg span{display:inline-flex;align-items:center;gap:4px}.anleg i{display:inline-block;width:14px;height:3px;background:var(--c);border-radius:2px}
+
+/* no accidental text selection on study chrome / 직해 (Apple Pencil and finger taps on iPad Safari otherwise leave a stuck highlight + 복사하기 menu) */
+button, nav.toc a, .artsw, .tabs, .seg, .modebar, .sbar, .ctl, .chip, .anleg, .cvbt, .cvav, .gw, .dw{
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.ko,.sen-ko,.anote,.cvk,.exk,.jiklines,.jiklines *{
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+</style>
+<style>
+.witem{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;background:var(--card)}
+.witem.on{background:var(--accs);border-color:var(--acc)}
+.witem .wh{display:flex;align-items:flex-start;gap:8px}
+.witem .wh .en{flex:1;min-width:0;font-size:calc(17px*var(--fs,1));font-weight:700;word-break:keep-all}
+.witem .wh .no{color:var(--tx2);font-size:13px;font-weight:600;margin-right:4px}
+.witem .wh .ck{color:var(--ok);font-weight:700;margin-left:4px}
+.witem .acts{display:flex;gap:6px;flex:0 0 auto}.witem .acts button{min-width:40px}
+.witem .ko{font-size:calc(16px*var(--fs,1));margin:4px 0 6px}
+.witem .src{margin:6px 0 4px;padding:6px 10px;border-left:3px solid var(--line);color:var(--tx);font-size:calc(15px*var(--fs,1));line-height:1.55}
+.witem .src mark{background:var(--accs);color:var(--acc);font-weight:600;border-radius:4px;padding:0 2px}
+.witem .from{font-size:calc(13px*var(--fs,1));color:var(--tx2)}
+.wq{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;background:var(--card)}
+.wq .qk{font-size:calc(16px*var(--fs,1));font-weight:600;margin-bottom:6px}
+.wq .opts{display:flex;flex-direction:column;gap:6px}
+.wq .opts button{text-align:left;font-size:calc(15px*var(--fs,1))}
+.wq .opts button.right{background:var(--ok);color:#fff;border-color:var(--ok)}
+.wq .opts button.wrong{background:var(--bad);color:#fff;border-color:var(--bad);opacity:.8}
+.wq .res{font-size:13px;margin-top:6px}
+.sbar .wtitle{display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.sbar .wtitle .back{flex:0 0 auto;padding:4px 10px;font-size:14px;text-decoration:none}
+.sbar .wtitle .wt{flex:1;min-width:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbar .wtitle .pc{font-size:12px;font-weight:700;padding:0 6px;border-radius:999px;background:rgba(127,127,127,.16);margin-left:4px}
+.sbar .wtitle .gear{flex:0 0 auto;padding:4px 10px;font-size:17px}
+#tabs button{white-space:nowrap;padding-left:2px;padding-right:2px;font-size:calc(14px*min(var(--fs,1),1.15));letter-spacing:-.2px}
+.rqi .row{margin:4px 0}
+.rqi .row:first-child{flex-wrap:nowrap;align-items:flex-start;gap:8px}.rqi .row:first-child b{flex:1;min-width:0}
+.tagc{font-size:12px;font-weight:600;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--accs);color:var(--acc)}
+#ksv{margin-top:18px;padding-top:4px}
+#ksv h3{font-size:calc(16px*var(--fs,1));margin:12px 0 4px}
+.ksitem{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;background:var(--card)}
+.ksitem .from{font-size:calc(13px*var(--fs,1));color:var(--tx2);margin-bottom:6px}
+.ksitem .ksen{font-size:calc(16px*var(--fs,1));font-weight:600;line-height:1.55;margin:0 0 8px}
+.ksitem .ksjik{margin:0 0 8px;padding:6px 10px;border-left:3px solid var(--line)}
+.ksitem .ksch{margin:0 0 6px}
+.ksitem .ksch:last-child{margin-bottom:0}
+.ksitem .ksch .en{font-size:calc(15px*var(--fs,1));line-height:1.45}
+.ksitem .ksch .ko{font-size:calc(14px*var(--fs,1));color:var(--tx2);padding-left:8px;line-height:1.45}
+.ksitem .ksnat{font-size:calc(15px*var(--fs,1));line-height:1.55;margin-top:4px}
+.ksitem .ksnat .lbl{display:block;font-size:12px;font-weight:600;color:var(--tx2);margin-bottom:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="date" id="mdate"></div>
+  <h1>📚 일요일 주간 복습</h1>
+  <p id="pdfl" hidden style="margin:6px 0 10px"><a class="chip" id="pdfa" target="_blank" rel="noopener" style="color:var(--acc);font-weight:600;text-decoration:none">📄 이번 주 복습 PDF 내려받기</a> <span style="font-size:12px;color:var(--tx2)">핵심 문장·가리기 시험지 (굿노트·노타빌리티 필기용)</span></p>
+  <p>이번 주에 배운 핵심 표현을 다시 듣고, 뜻을 확인하고, 퀴즈로 마무리해요. 표현 목록 아래에는 기사마다 직독직해 연습에 도움이 되는 문장을 하나씩 모아 두었어요. 영작 미션·말하기 연습·간격 복습이 있는 주에는 탭이 더 생겨요. 🔊는 영어 → 뜻을 ⚙️에서 정한 횟수·간격대로 읽어 주고, ☆를 누르면 나만의 단어장에 저장돼요.</p>
+</header>
+<div class="sbar stk" id="sbar">
+  <div class="wtitle"><a class="back" href="./../index.html" role="button">← 목록</a><span class="wt" id="wt"></span><button class="gear" id="gear" aria-label="설정">⚙️</button></div>
+  <div class="pbar" id="pbar" role="progressbar" aria-label="복습 진도" aria-valuemin="0" aria-valuemax="11"><i></i></div>
+  <div class="tabs" id="tabs" role="tablist"><button data-t="list" class="on" role="tab">📋 표현 <span id="ckl" class="ck"></span></button><button data-t="quiz" role="tab">📝 퀴즈 <span id="ckq" class="ck"></span></button><button data-t="out" role="tab" id="tbout" hidden>✍️ 쓰기·말하기 <span id="cko" class="ck"></span></button><button data-t="rq" role="tab" id="tbrq" hidden>🔁 간격 <span id="ckr" class="ck"></span></button></div>
+</div>
+<section class="box" id="listv">
+  <div class="player ctl" id="wctl">
+    <div class="crow">
+      <button class="pri pp" id="wpp" aria-label="전체 재생/일시정지">▶</button>
+      <button id="wstop" aria-label="정지">⏹</button>
+      <button id="wprev" aria-label="이전">⏮</button>
+      <button id="wnext" aria-label="다음">⏭</button>
+      <div class="now" id="wnow"></div>
+    </div>
+    <div class="crow2"><button class="chip" id="wchip" aria-label="재생 설정 열기"></button></div>
+  </div>
+  <div id="list"></div>
+  <div id="ksv" hidden>
+    <h3 style="border:0;margin-top:18px;padding-top:0">📖 이번 주 핵심 문장</h3>
+    <div class="note">각 기사에서 직독직해 연습에 도움이 되는 문장을 하나씩 골랐어요. 영어를 끊어 읽고, 아래 직해와 자연스러운 한국어로 확인해 보세요.</div>
+    <div id="kslist"></div>
+  </div>
+</section>
+<section class="box" id="quizv" hidden>
+  <div class="note">한국어 뜻을 보고 알맞은 영어 표현을 고르세요. 틀리면 다시 고를 수 있어요. 모두 맞히면 ✓ 표시가 붙어요.</div>
+  <div id="quiz"></div>
+  <div class="row"><button id="qnew">🔀 새 문제</button></div>
+</section>
+<section class="box" id="outv" hidden>
+  <h3 style="border:0;margin-top:0;padding-top:0">✍️ 이번 주 영작 미션</h3>
+  <div id="wmbox"></div>
+  <h3>🎤 말하기 연습 (혼자 확인)</h3>
+  <div class="note">질문을 듣고 소리 내어 답한 뒤, 말한 문장을 적고 체크해 보세요. 어디에도 전송되지 않고 이 기기에만 저장돼요.</div>
+  <div id="spbox"></div>
+</section>
+<section class="box" id="rqv" hidden>
+  <div class="note" id="rqnote"></div>
+  <div id="rqbox"></div>
+</section>
+<section class="box">
+  <div class="toplinks"><a class="card" href="../index.html"><b>📚 전체 학습 목록</b></a><a class="card" href="../wordbook.html"><b>⭐ 나만의 단어장</b><small id="wbcount"></small></a></div>
+  <div class="row"><button id="preset">↺ 이 복습 진도 초기화</button></div>
+</section>
+<p class="note">음성: Microsoft Edge 신경망 음성(영어 Ava, 한국어 SunHi)으로 미리 만든 mp3입니다.</p>
+</div>
+<div id="sheetbg"></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-label="설정"></div>
+<script src="../wb.js?v=7ed08d2a54"></script>
+<script src="../review.js?v=d058d6e290"></script>
+<script>
+const W = {"date": "2026-11-29", "from": "2026-11-23", "to": "2026-11-28", "label": "주간 복습 (11/23~11/28)", "range": "11/23~11/28", "pdf": "", "dateLine": "2026년 11월 29일 일요일 · 11/23~11/28 핵심 표현 10개 · 핵심 문장 10개", "items": [{"en": "add to the selling pressure", "ko": "매도 압력을 키우다", "date": "2026-11-23", "dlabel": "11/23(월)", "art": 1, "title": "Tesla Shares Slide Despite an HSBC Upgrade as Merger Doubts Grow", "sentence": "", "hl": "", "url": "../2026-11-23/index.html"}, {"en": "a high hurdle", "ko": "넘기 힘든 장벽", "date": "2026-11-23", "dlabel": "11/23(월)", "art": 1, "title": "Tesla Shares Slide Despite an HSBC Upgrade as Merger Doubts Grow", "sentence": "Elon Musk, who runs both companies, admitted at a conference on Wednesday that any deal would need approval from at least half of Tesla's shareholders, which he described as a high hurdle.", "hl": "", "url": "../2026-11-23/index.html"}, {"en": "a flight to safety", "ko": "안전자산 선호 (현상)", "date": "2026-11-23", "dlabel": "11/23(월)", "art": 1, "title": "Tesla Shares Slide Despite an HSBC Upgrade as Merger Doubts Grow", "sentence": "", "hl": "", "url": "../2026-11-23/index.html"}, {"en": "be well placed to", "ko": "~하기에 유리한 위치에 있다", "date": "2026-11-24", "dlabel": "11/24(화)", "art": 1, "title": "SpaceX Shares Rise as Jefferies Starts Coverage With a Buy Rating", "sentence": "", "hl": "", "url": "../2026-11-24/index.html"}, {"en": "there is a catch", "ko": "걸리는 점(함정)이 있다", "date": "2026-11-24", "dlabel": "11/24(화)", "art": 2, "title": "Google DeepMind's AI Agents Make Quantum Algorithms Far Cheaper", "sentence": "Quantum computers could one day solve problems that are beyond the reach of today's supercomputers, but there is a catch.", "hl": "", "url": "../2026-11-24/index.html"}, {"en": "follow suit", "ko": "뒤를 따르다, 똑같이 하다", "date": "2026-11-25", "dlabel": "11/25(수)", "art": 1, "title": "France Drops Palantir for a Homegrown Rival, Citing Strategic Independence", "sentence": "", "hl": "", "url": "../2026-11-25/index.html"}, {"en": "stand to benefit", "ko": "이득을 볼 처지에 있다", "date": "2026-11-26", "dlabel": "11/26(목)", "art": 1, "title": "EU Delays Key Vote on Tesla's Driver-Assistance System Until Mid-December", "sentence": "Some investors are also questioning how much shareholders stand to benefit from a potential merger between Tesla and SpaceX, which has not yet been announced.", "hl": "", "url": "../2026-11-26/index.html"}, {"en": "buck the sell-off", "ko": "매도세를 거스르다", "date": "2026-11-26", "dlabel": "11/26(목)", "art": 1, "title": "EU Delays Key Vote on Tesla's Driver-Assistance System Until Mid-December", "sentence": "", "hl": "", "url": "../2026-11-26/index.html"}, {"en": "chalk up A to B", "ko": "A를 B 탓(덕)으로 돌리다", "date": "2026-11-27", "dlabel": "11/27(금)", "art": 1, "title": "Dow Erases 1,100-Point Plunge as Wall Street Shakes Off AI Fears Before Thanksgiving", "sentence": "", "hl": "", "url": "../2026-11-27/index.html"}, {"en": "all the more", "ko": "그만큼 더, 한층 더", "date": "2026-11-27", "dlabel": "11/27(금)", "art": 1, "title": "Dow Erases 1,100-Point Plunge as Wall Street Shakes Off AI Fears Before Thanksgiving", "sentence": "At their lows of the day, the Nasdaq had been down 4.6% and the S&P 500 had lost 3.2%, making the late rebound all the more striking.", "hl": "", "url": "../2026-11-27/index.html"}], "key_sents": [{"date": "2026-11-23", "dlabel": "11/23(월)", "art": 1, "title": "Tesla Shares Slide Despite an HSBC Upgrade as Merger Doubts Grow", "title_ko": "HSBC 투자의견 상향에도 테슬라 주가 급락…합병 의구심 커져", "sentence": 4, "en": "Elon Musk, who runs both companies, / admitted at a conference on Wednesday / that any deal would need approval from at least half of Tesla's shareholders, / which he described as a high hurdle.", "pairs": [{"en": "Elon Musk, who runs both companies,", "ko": "두 회사를 모두 이끄는 일론 머스크는"}, {"en": "admitted at a conference on Wednesday", "ko": "수요일 한 콘퍼런스에서 인정했다."}, {"en": "that any deal would need approval from at least half of Tesla's shareholders,", "ko": "어떤 거래든 테슬라 주주 절반 이상의 승인이 필요하다는 것이다."}, {"en": "which he described as a high hurdle.", "ko": "그는 이를 넘기 힘든 장벽이라고 표현했다."}], "natural": "두 회사를 모두 이끄는 일론 머스크도 수요일 한 콘퍼런스에서 어떤 거래든 테슬라 주주 절반 이상의 승인이 필요하다며, 이를 넘기 힘든 장벽이라고 인정했다.", "url": "../2026-11-23/index.html"}, {"date": "2026-11-23", "dlabel": "11/23(월)", "art": 2, "title": "Wall Street Flees the AI Boom for Bonds and Value Stocks", "title_ko": "월가, AI 붐 떠나 채권·가치주로 피신", "sentence": 0, "en": "Investors fled AI and technology stocks on Friday, / rushing into the relative safety of government bonds / and cheaper shares outside the tech sector.", "pairs": [{"en": "Investors fled AI and technology stocks on Friday,", "ko": "투자자들이 금요일 AI·기술주에서 앞다퉈 빠져나와"}, {"en": "rushing into the relative safety of government bonds", "ko": "비교적 안전한 국채와"}, {"en": "and cheaper shares outside the tech sector.", "ko": "기술 업종 밖의 값싼 주식으로 몰려들었다."}], "natural": "투자자들이 금요일 AI·기술주에서 앞다퉈 빠져나와 비교적 안전한 국채와 기술 업종 밖의 값싼 주식으로 몰려들었다.", "url": "../2026-11-23/index.html"}, {"date": "2026-11-24", "dlabel": "11/24(화)", "art": 1, "title": "SpaceX Shares Rise as Jefferies Starts Coverage With a Buy Rating", "title_ko": "제프리스 '매수' 의견에 스페이스X 주가 상승", "sentence": 3, "en": "She argued / that this engineering foundation would serve as the linchpin / for strong, lasting growth / in both its space and internet businesses.", "pairs": [{"en": "She argued", "ko": "그는 주장했다."}, {"en": "that this engineering foundation would serve as the linchpin", "ko": "이 기술 기반이 핵심 축 역할을 할 것이라고"}, {"en": "for strong, lasting growth", "ko": "강하고 꾸준한 성장의"}, {"en": "in both its space and internet businesses.", "ko": "우주 사업과 인터넷 사업 모두에서"}], "natural": "그는 그록 모델을 거느린 AI 부문에 대해서도 낙관적이어서, 이 부문이 거대하고 빠르게 크는 시장에서 점유율을 넓히기에 유리한 위치에 있다고 평가했다.", "url": "../2026-11-24/index.html"}, {"date": "2026-11-24", "dlabel": "11/24(화)", "art": 2, "title": "Google DeepMind's AI Agents Make Quantum Algorithms Far Cheaper", "title_ko": "구글 딥마인드 AI 에이전트, 양자 알고리즘 비용 대폭 낮춰", "sentence": 7, "en": "Even so, it believes the approach could speed up scientific discovery, / allowing researchers to focus on choosing problems / instead of spending years on manual design.", "pairs": [{"en": "Even so, it believes the approach could speed up scientific discovery,", "ko": "그래도 딥마인드는 이 방식이 과학적 발견을 앞당길 수 있다고 본다."}, {"en": "allowing researchers to focus on choosing problems", "ko": "연구자들이 풀 문제를 고르는 데 집중할 수 있게 되기 때문이다."}, {"en": "instead of spending years on manual design.", "ko": "수작업 설계에 몇 년씩 매달리는 대신"}], "natural": "그래도 이 방식이 과학적 발견을 앞당길 수 있다고 본다. 연구자들이 수작업 설계에 몇 년씩 매달리는 대신 풀 문제를 고르는 데 집중할 수 있게 되기 때문이다.", "url": "../2026-11-24/index.html"}, {"date": "2026-11-25", "dlabel": "11/25(수)", "art": 1, "title": "France Drops Palantir for a Homegrown Rival, Citing Strategic Independence", "title_ko": "프랑스, '전략적 자립' 내세워 팔란티어 대신 자국 기업 선택", "sentence": 3, "en": "The decision reflects a broader shift among European governments, / which have increasingly questioned / whether critical sectors such as security and public services / should depend heavily on American technology companies.", "pairs": [{"en": "The decision reflects a broader shift among European governments,", "ko": "이번 결정은 유럽 각국 정부 사이의 더 큰 흐름 변화를 보여 준다."}, {"en": "which have increasingly questioned", "ko": "각국 정부는 점점 더 의문을 제기해 왔다."}, {"en": "whether critical sectors such as security and public services", "ko": "안보나 공공서비스 같은 핵심 분야가"}, {"en": "should depend heavily on American technology companies.", "ko": "미국 기술 기업에 크게 의존해도 되느냐고"}], "natural": "이번 결정은 유럽 각국 정부 사이에서 나타나는 더 큰 흐름 변화를 보여 준다. 각국 정부는 안보나 공공서비스 같은 핵심 분야가 미국 기술 기업에 크게 의존해도 되느냐는 의문을 점점 더 제기해 왔다.", "url": "../2026-11-25/index.html"}, {"date": "2026-11-25", "dlabel": "11/25(수)", "art": 2, "title": "Wall Street Slips as the Nvidia-Fueled AI Rally Unwinds", "title_ko": "엔비디아發 AI 랠리 되돌림에 월가 하락", "sentence": 6, "en": "Defensive sectors such as healthcare and consumer staples rose, however, / as investors sought shelter from the selloff, / helping keep the Dow afloat.", "pairs": [{"en": "Defensive sectors such as healthcare and consumer staples rose, however,", "ko": "반면 헬스케어와 필수소비재 같은 경기방어 업종은 올랐다."}, {"en": "as investors sought shelter from the selloff,", "ko": "투자자들이 매도세를 피해 피난처를 찾으면서다."}, {"en": "helping keep the Dow afloat.", "ko": "덕분에 다우 지수는 버틸 수 있었다."}], "natural": "반면 투자자들이 매도세를 피해 피난처를 찾으면서 헬스케어와 필수소비재 같은 경기방어 업종은 올랐고, 덕분에 다우 지수는 버틸 수 있었다.", "url": "../2026-11-25/index.html"}, {"date": "2026-11-26", "dlabel": "11/26(목)", "art": 1, "title": "EU Delays Key Vote on Tesla's Driver-Assistance System Until Mid-December", "title_ko": "EU, 테슬라 주행 보조 시스템 승인 논의 12월 중순으로 연기", "sentence": 6, "en": "Some investors are also questioning / how much shareholders stand to benefit / from a potential merger between Tesla and SpaceX, / which has not yet been announced.", "pairs": [{"en": "Some investors are also questioning", "ko": "일부 투자자들은 또 의문을 제기하고 있다."}, {"en": "how much shareholders stand to benefit", "ko": "주주들이 얼마나 이득을 볼 수 있을지"}, {"en": "from a potential merger between Tesla and SpaceX,", "ko": "테슬라와 스페이스X의 합병이 이뤄질 경우"}, {"en": "which has not yet been announced.", "ko": "다만 합병은 아직 발표되지 않았다."}], "natural": "일부 투자자들은 아직 발표되지 않은 테슬라와 스페이스X의 합병으로 주주들이 얼마나 이득을 볼 수 있을지에도 의문을 제기하고 있다.", "url": "../2026-11-26/index.html"}, {"date": "2026-11-26", "dlabel": "11/26(목)", "art": 2, "title": "HP Bucks the Tech Sell-Off After Beating Quarterly Estimates", "title_ko": "HP, 분기 실적 호조로 기술주 매도세 거슬러 급등", "sentence": 7, "en": "The contrast suggests / that, in the current market, / beating estimates is not always enough / to win over nervous investors.", "pairs": [{"en": "The contrast suggests", "ko": "이런 대조가 보여 주는 점이 있다."}, {"en": "that, in the current market,", "ko": "지금 같은 시장에서는"}, {"en": "beating estimates is not always enough", "ko": "예상을 웃도는 실적만으로는 늘 충분하지 않다는 점이다."}, {"en": "to win over nervous investors.", "ko": "불안한 투자자들의 마음을 사로잡기에는"}], "natural": "지금 같은 시장에서는 예상을 웃도는 실적만으로는 불안한 투자자들의 마음을 늘 사로잡을 수는 없다는 점을 보여 주는 대조다.", "url": "../2026-11-26/index.html"}, {"date": "2026-11-27", "dlabel": "11/27(금)", "art": 1, "title": "Dow Erases 1,100-Point Plunge as Wall Street Shakes Off AI Fears Before Thanksgiving", "title_ko": "다우, 장중 1,100포인트 폭락 지우고 상승 마감…추수감사절 앞두고 AI 공포 털어내", "sentence": 2, "en": "At their lows of the day, / the Nasdaq had been down 4.6% / and the S&P 500 had lost 3.2%, / making the late rebound all the more striking.", "pairs": [{"en": "At their lows of the day,", "ko": "장중 저점에서는"}, {"en": "the Nasdaq had been down 4.6%", "ko": "나스닥이 4.6%까지 떨어졌고"}, {"en": "and the S&P 500 had lost 3.2%,", "ko": "S&P 500은 3.2% 빠졌던 터라"}, {"en": "making the late rebound all the more striking.", "ko": "막판 반등은 그만큼 더 놀라웠다."}], "natural": "장중 저점에서 나스닥은 4.6%, S&P 500은 3.2%까지 빠졌던 터라 막판 반등은 그만큼 더 놀라웠다.", "url": "../2026-11-27/index.html"}, {"date": "2026-11-27", "dlabel": "11/27(금)", "art": 2, "title": "U.S. Proposes New Tariffs on 14 Trading Partners Over 'Excess Capacity'", "title_ko": "미국, '과잉 생산능력' 이유로 14개 교역국에 새 관세 제안", "sentence": 3, "en": "If the U.S.-China trade truce, / which expires on January 10, / were to unravel, / China's rate could rise to 40%.", "pairs": [{"en": "If the U.S.-China trade truce,", "ko": "미·중 무역 휴전은"}, {"en": "which expires on January 10,", "ko": "1월 10일 만료되는데,"}, {"en": "were to unravel,", "ko": "만약 이 휴전이 깨진다면"}, {"en": "China's rate could rise to 40%.", "ko": "중국에 대한 세율은 40%까지 오를 수 있다."}], "natural": "1월 10일 만료되는 미·중 무역 휴전이 깨지면 중국에 대한 세율은 40%까지 오를 수 있다.", "url": "../2026-11-27/index.html"}], "write": {"expressions": ["stand to benefit", "all the more"], "prompt": "이번 주 표현 두 개(stand to benefit, all the more)를 모두 써서, 이번 주 시장 소식 중 하나에 대한 내 의견을 이유나 대조를 넣어 영어 2~3문장으로 써 보세요.", "example": "Defense and energy companies stand to benefit when markets get nervous, because investors look for steady earnings. However, that makes careful research all the more important, since a quick rally can fade just as fast."}, "speak": {"q": "When markets swing wildly like they did this week, would you move your money into safer assets or stay in stocks? Why?", "qk": "이번 주처럼 시장이 크게 출렁일 때, 돈을 안전자산으로 옮기겠어요, 아니면 주식에 그대로 두겠어요? 그 이유는요?", "t": ["a flight to safety", "stand to benefit"], "m": "I understand why there's a flight to safety when prices drop this fast, because nobody wants to lose money overnight. Still, I'd stay in stocks, since long-term investors usually stand to benefit once the panic fades.", "mk": "주가가 이렇게 빠르게 떨어지면 안전자산으로 몰리는 것도 이해가 돼요. 하룻밤 사이에 돈을 잃고 싶은 사람은 없으니까요. 그래도 저는 주식에 그대로 둘 거예요. 공포가 가라앉으면 보통 장기 투자자가 이득을 보게 되니까요.", "c": [{"l": "안전자산 선호 (a flight to safety)", "a": ["flight to safety", "flights to safety", "safe haven", "safe-haven", "safer assets", "move to safety"], "ok": "a flight to safety로 안전자산 쏠림을 말했어요.", "no": "'There's a flight to safety when prices drop'처럼 a flight to safety를 넣어 보세요."}, {"l": "이득을 볼 처지 (stand to benefit)", "a": ["stand to benefit", "stands to benefit", "stood to benefit", "standing to benefit", "stand to gain", "stands to gain"], "ok": "stand to benefit으로 이득을 볼 처지를 말했어요.", "no": "'Long-term investors stand to benefit'처럼 stand to benefit을 넣어 보세요."}, {"l": "이유 붙이기 (because / since)", "a": ["because", "since", "the reason is", "that's why", "thats why", "due to", "as a result"], "ok": "이유를 붙였어요.", "no": "because나 since로 이유를 하나 덧붙여 보세요."}], "clips": {"q": "2026-11-29/clips/sp-q.mp3", "m": "2026-11-29/clips/sp-m.mp3"}}, "rq": [{"day": "11/26", "en": "stand to benefit", "opts": ["이득을 볼 처지에 있다", "~의 후폭풍(여파)", "(문제를) 비켜 가다, 피해 가다"], "ans": "A", "hint": "Hint: a key expression from 11/26.", "tag": "3일 전"}, {"day": "11/26", "en": "buck the sell-off", "opts": ["~하기에 유리한 위치에 있다", "매도세를 거스르다", "뒤를 따르다, 똑같이 하다"], "ans": "B", "hint": "Hint: a key expression from 11/26.", "tag": "3일 전"}, {"day": "11/26", "en": "be caught in the downdraft", "opts": ["~와 관계를 끊다", "그만큼 더, 한층 더", "하락세에 휘말리다"], "ans": "C", "hint": "Hint: a key expression from 11/26.", "tag": "3일 전"}, {"day": "10/30", "en": "at a yearly pace of", "opts": ["연간 ~의 속도로", "노력을 배가하다", "넘기 힘든 장벽"], "ans": "A", "hint": "Hint: a key expression from 10/30.", "tag": "30일 전"}, {"day": "10/30", "en": "a rate hike", "opts": ["금리 인상", "~에 반발하다", "(상승분을) 싹 날려 버리다"], "ans": "A", "hint": "Hint: a key expression from 10/30.", "tag": "30일 전"}, {"day": "10/30", "en": "pay off", "opts": ["성과를 내다, 결실을 맺다", "되찾다, 만회하다", "~을 필요로 하다, 요구하다"], "ans": "A", "hint": "Hint: a key expression from 10/30.", "tag": "30일 전"}], "rqNote": "1·3·7·14·30일 뒤(11/30, 12/2, 12/6, 12/13, 12/29) 복습 퀴즈에 다시 나와요."};
+fetch("../days.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ const me=j&&(j.weeklies||[]).find(x=>x.date===W.date); if(me&&me.build&&me.build!=="1d32277b82") freshen(me.build); }).catch(()=>{});
+const esc = WB.esc, $ = id => document.getElementById(id);
+const clipUrl = i => new URL(`${W.date}/clips/rq${i+1}.mp3`, location.href).href;   // WB plays rqN-en.mp3 then rqN-ko.mp3
+const idOf = i => "wk"+W.date+"-"+(i+1);
+/* ---- progress: {date:{heard:[i...], quiz:true}} */
+const PKEY="ea-wprog-v1";
+function pAll(){ try{ return JSON.parse(localStorage.getItem(PKEY)||"{}")||{}; }catch(e){ return {}; } }
+function pMe(){ const p=pAll()[W.date]||{}; return {heard:Array.isArray(p.heard)?p.heard:[], quiz:!!p.quiz, out:!!p.out, rq:!!p.rq}; }
+const HAS_OUT=!!(W.write||W.speak), HAS_RQ=!!(W.rq&&W.rq.length), XN=(HAS_OUT?1:0)+(HAS_RQ?1:0);
+function pSet(fn){ const a=pAll(), m=pMe(); fn(m); a[W.date]=m; try{ localStorage.setItem(PKEY, JSON.stringify(a)); }catch(e){} drawProg(); }
+function heard(i){ if(!pMe().heard.includes(i)) pSet(m=>m.heard.push(i)); }
+function drawProg(){ const m=pMe(), n=W.items.length, h=m.heard.filter(i=>i<n).length, tot=h+(m.quiz?1:0)+(HAS_OUT&&m.out?1:0)+(HAS_RQ&&m.rq?1:0), all=n+1+XN;
+  $("wt").innerHTML = `📚 복습 ${esc(W.range)}<span class="pc">${tot>=all?"✅":tot+"/"+all}</span>`;
+  $("pbar").querySelector("i").style.width = (tot/all*100)+"%"; $("pbar").setAttribute("aria-valuenow", tot); $("pbar").setAttribute("aria-valuemax", all);
+  $("ckl").textContent = h>=n ? "✓" : ""; $("ckq").textContent = m.quiz ? "✓" : ""; $("cko").textContent = m.out ? "✓" : ""; $("ckr").textContent = m.rq ? "✓" : "";
+  document.querySelectorAll(".witem").forEach(el=>{ const c=el.querySelector(".ck"); if(c) c.textContent = m.heard.includes(+el.dataset.i) ? "✓" : ""; }); }
+$("preset").onclick=()=>{ if(confirm("이 주말 복습의 진도 표시를 지울까요?")){ const a=pAll(); delete a[W.date]; try{ localStorage.setItem(PKEY, JSON.stringify(a)); }catch(e){} drawProg(); newQuiz(); } };
+/* ---- list */
+function hl(s, h){ const t=esc(s); if(!h) return t; const k=t.toLowerCase().indexOf(esc(h).toLowerCase()); return k<0 ? t : t.slice(0,k)+"<mark>"+t.slice(k,k+esc(h).length)+"</mark>"+t.slice(k+esc(h).length); }
+function from(x){ const where=`${esc(x.dlabel)} 기사 ${x.art}`; return x.url ? `${where} · <a href="${esc(x.url)}">${esc(x.title)}</a>` : `${where} · ${esc(x.title)}`; }
+function drawList(){
+  $("list").innerHTML = W.items.map((x,i)=>`<div class="witem" data-i="${i}" id="w${i+1}">
+    <div class="wh"><div class="en"><span class="no">${i+1}</span>${esc(x.en)}<span class="ck"></span></div>
+      <div class="acts"><button class="ico" data-play="${i}" aria-label="듣기">${WB.isPlaying(idOf(i))?"⏸":"🔊"}</button>${WB.starHTML({type:"expr",en:x.en,ko:x.ko,ex:x.sentence||"",date:x.date,article:x.title,clip:clipUrl(i),page:x.url?new URL(x.url,location.href).href:location.href.split("#")[0]})}</div></div>
+    <div class="ko">${esc(x.ko)}</div>
+    ${x.sentence?`<div class="src">${hl(x.sentence, x.hl||x.en)}</div>`:""}
+    <div class="from">${from(x)}</div></div>`).join("");
+  drawProg(); drawCtl(); }
+function drawKeySents(){
+  const rows = W.key_sents||[];
+  $("ksv").hidden = !rows.length;
+  if(!rows.length) return;
+  $("kslist").innerHTML = rows.map(x=>{
+    const pairs = (x.pairs||[]).map(p=>`<div class="ksch"><div class="en">${esc(p.en)}</div><div class="ko">${esc(p.ko)}</div></div>`).join("");
+    return `<div class="ksitem">
+      <div class="from">${from(x)} · 문장 ${x.sentence+1}</div>
+      <div class="ksen">${esc(x.en)}</div>
+      <div class="ksjik">${pairs}</div>
+      ${x.natural?`<div class="ksnat"><span class="lbl">자연스러운 한국어</span>${esc(x.natural)}</div>`:""}
+    </div>`;
+  }).join(""); }
+const plist = () => W.items.map((x,i)=>({id:idOf(i), url:clipUrl(i)}));
+$("list").addEventListener("click", e=>{ const b=e.target.closest("button[data-play]"); if(!b) return; const i=+b.dataset.play; WB.play(clipUrl(i), idOf(i)); });
+$("wpp").onclick=()=>WB.toggleList(plist()); $("wstop").onclick=()=>WB.stop();
+$("wprev").onclick=()=>WB.jump(plist(),-1); $("wnext").onclick=()=>WB.jump(plist(),1);
+function drawCtl(){ const st=WB.listState(); $("wpp").textContent = st.active&&!st.paused ? "⏸" : "▶";
+  const i = st.active ? plist().findIndex(x=>x.id===st.id) : -1;
+  $("wnow").innerHTML = i>=0 ? `<b>${st.li+1}/${st.n}</b> ${esc(W.items[i].en)}` : `<b>전체 ${W.items.length}개</b> 듣기`;
+  document.querySelectorAll(".witem").forEach(el=>{ const on=WB.isPlaying(idOf(+el.dataset.i)); el.classList.toggle("on",on);
+    const b=el.querySelector("button[data-play]"); if(b) b.textContent = on ? "⏸" : "🔊"; });
+  // anything that started playing counts as heard
+  W.items.forEach((x,i)=>{ if(WB.isPlaying(idOf(i))) heard(i); }); }
+/* ---- quiz: KO → EN multiple choice */
+const QN=Math.min(5, W.items.length); let Q=[];
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function newQuiz(){ const idx=shuffle(W.items.map((_,i)=>i)).slice(0,QN);
+  Q = idx.map(i=>({i, opts:shuffle([i, ...shuffle(W.items.map((_,k)=>k).filter(k=>k!==i)).slice(0,2)]), tried:[], ok:false})); drawQuiz(); }
+function drawQuiz(){ const done=Q.filter(q=>q.ok).length, first=Q.filter(q=>q.ok&&q.tried.length===1).length;
+  $("quiz").innerHTML = Q.map((q,n)=>`<div class="wq" data-q="${n}"><div class="qk">${n+1}. ${esc(W.items[q.i].ko)}</div>
+    <div class="opts">${q.opts.map(k=>`<button data-k="${k}" class="${q.tried.includes(k)?(k===q.i?"right":"wrong"):""}" ${q.ok?"disabled":""}>${esc(W.items[k].en)}</button>`).join("")}</div>
+    ${q.ok?`<div class="res okc">⭕ 정답 <button class="ico" data-play="${q.i}" aria-label="듣기">🔊</button></div>`:q.tried.length?`<div class="res badc">❌ 다시 골라 보세요</div>`:""}</div>`).join("")
+    + (done===Q.length ? `<div class="note okc">🎉 ${Q.length}문제 모두 맞혔어요 (한 번에 맞힌 문제 ${first}개)</div>` : `<div class="note">${done}/${Q.length} 정답</div>`); }
+$("quiz").addEventListener("click", e=>{ const p=e.target.closest("button[data-play]"); if(p){ const i=+p.dataset.play; WB.play(clipUrl(i), idOf(i)); return; }
+  const b=e.target.closest("button[data-k]"); if(!b) return; const q=Q[+b.closest(".wq").dataset.q], k=+b.dataset.k; if(q.ok||q.tried.includes(k)) return;
+  q.tried.push(k); if(k===q.i) q.ok=true; drawQuiz(); if(Q.every(x=>x.ok)) pSet(m=>m.quiz=true); });
+$("qnew").onclick=newQuiz;
+/* ---- tabs */
+$("tabs").addEventListener("click", e=>{ const b=e.target.closest("button[data-t]"); if(!b) return;
+  document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));
+  $("listv").hidden = b.dataset.t!=="list"; $("quizv").hidden = b.dataset.t!=="quiz"; $("outv").hidden = b.dataset.t!=="out"; $("rqv").hidden = b.dataset.t!=="rq";
+  (function(){ const w=document.querySelector(".wrap"); const top=Math.max(0,$("sbar").offsetTop); if(w) w.scrollTo({top,behavior:"auto"}); else window.scrollTo({top,behavior:"auto"}); })(); });
+/* ---- ⚙️ sheet: speed, text size, EN→KO repeat/gap (shared keys with the day pages) */
+const FS_KEY="ea-fs-v1", FSS=[0.9,1,1.15,1.3], FSL=["작게","보통","크게","아주 크게"];
+function fsG(){ try{ const v=parseFloat(localStorage.getItem(FS_KEY)); return FSS.includes(v)?v:1; }catch(e){ return 1; } }
+function stepFs(d){ const i=Math.max(0,Math.min(FSS.length-1,FSS.indexOf(fsG())+d)); try{ localStorage.setItem(FS_KEY,String(FSS[i])); }catch(e){} document.documentElement.style.setProperty("--fs",FSS[i]); syncSettings(); }
+const sheet=$("sheet"), sheetbg=$("sheetbg"), sheetOpen=()=>sheet.classList.contains("open");
+function drawSheet(){ const fi=FSS.indexOf(fsG()), m=pMe();
+  const seg=(cls,arr,cur,lab,fn)=>`<span class="seg">${arr.map(v=>`<button class="${cls}${v===cur?" on":""}" aria-pressed="${v===cur}" onclick="${fn}(${v})">${lab(v)}</button>`).join("")}</span>`;
+  sheet.innerHTML=`<div class="grab"></div><div class="shd"><h4>⚙️ 설정</h4><button onclick="closeSheet()">✕ 닫기</button></div>
+  <div class="sg"><div class="sl">공통</div>
+    <div class="sr"><span class="lab">재생 속도</span>${seg("srt",WB.RATES,WB.rate(),v=>v.toFixed(1)+"x","WB.setRate")}</div>
+    <div class="sr"><span class="lab">글자 크기</span><button class="fsm" aria-label="글자 작게" onclick="stepFs(-1)" ${fi<=0?"disabled":""}>가-</button><span class="fsz">${FSL[fi]}</span><button class="fsp" aria-label="글자 크게" onclick="stepFs(1)" ${fi>=FSS.length-1?"disabled":""}>가+</button></div></div>
+  <div class="sg"><div class="sl">표현 듣기 (영어 → 뜻)</div>
+    <div class="sr"><span class="lab">반복</span>${seg("rp",WB.REPS,WB.reps(),v=>v+"회","WB.setReps")}</div>
+    <div class="sr"><span class="lab">간격(초)</span>${seg("gp",WB.GAPS,WB.gap(),v=>String(v),"WB.setGap")}</div></div>
+  <div class="sg"><div class="sl">진도</div><div class="note">들은 표현 ${m.heard.length}/${W.items.length} · 퀴즈 ${m.quiz?"✓ 완료":"아직"}${HAS_OUT?` · 쓰기·말하기 ${m.out?"✓":"아직"}`:""}${HAS_RQ?` · 간격 복습 ${m.rq?"✓":"아직"}`:""}</div></div>`; }
+function openSheet(){ drawSheet(); sheet.classList.add("open"); sheetbg.classList.add("open"); document.body.classList.add("sheet-open"); }
+function closeSheet(){ sheet.classList.remove("open"); sheetbg.classList.remove("open"); document.body.classList.remove("sheet-open"); }
+function syncSettings(){ $("wchip").textContent=`⚙️ 반복 ${WB.reps()}회 · 간격 ${WB.gap()}초 · ${WB.rate().toFixed(1)}x`; if(sheetOpen()) drawSheet(); }
+sheetbg.onclick=closeSheet; $("gear").onclick=()=>openSheet(); $("wchip").onclick=()=>openSheet();
+addEventListener("keydown",e=>{ if(e.key==="Escape"&&sheetOpen()) closeSheet(); });
+addEventListener("storage",e=>{ if(e.key===FS_KEY) document.documentElement.style.setProperty("--fs",fsG()); if(e.key===PKEY) drawProg(); });
+WB.onGap=syncSettings; syncSettings();
+{ const sb=$("sbar"), set=()=>{ $("wctl").style.top=sb.offsetHeight+"px"; }; set(); addEventListener("resize",set); }
+$("mdate").textContent = W.dateLine;
+if(W.pdf){ $("pdfa").href=W.pdf; $("pdfa").setAttribute("download",""); $("pdfl").hidden=false; }
+const cnt=()=>{ const n=WB.all().length; $("wbcount").textContent = n? `저장 ${n}개` : "아직 비어 있어요"; };
+WB.onChange(()=>{ cnt(); WB.refreshStars(); drawCtl(); if(HAS_RQ) drawRQ(); }); cnt();
+/* ---- ✍️ mission + 🎤 speak self-check (review.js; saved on this device only) */
+if(HAS_OUT){ $("tbout").hidden=false;
+  $("wmbox").innerHTML = W.write ? RV.writeHTML("wkw", W.write, W.date) : `<div class="note">이번 주에는 영작 미션이 없어요.</div>`;
+  $("spbox").innerHTML = W.speak ? RV.speakHTML("wks", W.speak, W.date, W.speak.clips) : `<div class="note">이번 주에는 말하기 연습이 없어요.</div>`;
+  RV.onChange(()=>{ if((!W.write||RV.wDone("wkw"))&&(!W.speak||RV.sDone("wks"))) pSet(m=>m.out=true); });
+  RV.onPlay = ()=>WB.stop(); }
+/* ---- 🔁 spaced review: EN→KO clips sr/clips/rqN-en/ko.mp3 */
+const rqT={}, rqUrl=i=>new URL(`${W.date}/sr/clips/rq${i+1}.mp3`,location.href).href, rqId=i=>"wks"+W.date+"-rq"+(i+1);
+function drawRQ(){ $("rqnote").textContent=W.rqNote||"";
+  $("rqbox").innerHTML=W.rq.map((x,i)=>{ const t=rqT[i]||[], ok=t.includes(x.ans), right=x.opts["ABC".indexOf(x.ans)];
+    return `<div class="wq rqi"><div class="row"><button class="ico" data-rq="${i}" aria-label="듣기">${WB.isPlaying(rqId(i))?"⏸":"🔊"}</button><b>R${i+1}. [${esc(x.day)}] What does '${esc(x.en)}' mean?</b>${x.tag?`<span class="tagc">${esc(x.tag)}</span>`:""}</div>
+    ${x.opts.map((o,k)=>`<div class="opt">${"ABC"[k]}. ${esc(o)}</div>`).join("")}
+    <div class="row">${x.opts.map((o,k)=>{ const L="ABC"[k]; return `<button class="${ok&&L===x.ans?"pri":""}" ${ok||t.includes(L)?"disabled":""} onclick="rqPick(${i},'${L}')">${L}</button>`; }).join("")}</div>
+    ${ok?`<div class="res okc">✅ Correct! (${x.ans}) ${esc(x.en)} = ${esc(right)}</div>`:t.length?`<div class="res badc">❌ Not quite (${t[t.length-1]}) ${esc(x.hint||"")} Try again.</div>`:""}</div>`; }).join(""); }
+function rqPick(i,L){ const t=rqT[i]||(rqT[i]=[]); if(t.includes(W.rq[i].ans)||t.includes(L)) return; t.push(L); drawRQ(); if(W.rq.every((x,k)=>(rqT[k]||[]).includes(x.ans))) pSet(m=>m.rq=true); }
+if(HAS_RQ){ $("tbrq").hidden=false; drawRQ();
+  $("rqbox").addEventListener("click",e=>{ const b=e.target.closest("button[data-rq]"); if(!b) return; if(window.RV) RV.stop(); const i=+b.dataset.rq; WB.play(rqUrl(i),rqId(i)); }); }
+WB.onPlay = ()=>{ if(window.RV) RV.stop(); };
+drawList(); drawKeySents(); newQuiz();
+</script>
+
+</body>
+</html>
