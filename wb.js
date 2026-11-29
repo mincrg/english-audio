@@ -61,7 +61,21 @@ function sameSrc(a, b){ try{ return new URL(a, location.href).href===new URL(b, 
 let cur = null;                      // {id, url, parts, i, timer, list?, li?, paused?, held?, spriteEnd?}
 let playingId = null;
 const ITEM_GAP = 0.9;                // pause between items when playing the whole list
-function finish(){ if(cur && cur.timer) clearTimeout(cur.timer); if(cur) cur.spriteEnd=null; cur=null; playingId=null; changed(); }
+function finish(){ if(cur && cur.timer) clearTimeout(cur.timer); if(cur && cur.stall) clearTimeout(cur.stall); if(cur) cur.spriteEnd=null; cur=null; playingId=null; changed(); }
+/* A part that cannot play (missing file, no recovery, or nothing started within STALL_MS) must never leave the row on ⏹:
+   ▶ 전체 듣기 skips to the next item; a single row stops and says the item with the device voice instead. */
+const STALL_MS = 15000;
+function armStall(me){ if(me.stall) clearTimeout(me.stall); me.started=false; const i=me.i, li=me.li;
+  me.stall=setTimeout(()=>{ me.stall=null; if(cur===me && me.i===i && me.li===li && !me.started && !me.paused) failCur(me); }, STALL_MS); }
+function failCur(me){
+  if(!cur || (me && cur!==me)) return; me=cur;
+  if(me.stall){ clearTimeout(me.stall); me.stall=null; }
+  if(me.timer){ clearTimeout(me.timer); me.timer=null; }
+  me.spriteEnd=null; if(!audio.paused){ skipPause=true; try{ audio.pause(); }catch(e){} }
+  if(me.list){ if(me.li+1 < me.list.length) loadItem(me.li+1); else finish(); return; }
+  const it=me.item, id=me.id; finish();
+  if(it && it.en) ttsSay(it.en, it.ko, id);
+}
 function afterPart(){ if(!cur) return;
   const more = cur.i+1 < cur.parts.length, next = cur.list && cur.li+1 < cur.list.length;
   if(more || next) cur.timer=setTimeout(advance, (more ? getGap() : ITEM_GAP)*1000); else finish(); }
@@ -82,7 +96,7 @@ function decodeAB(ab){
 function decodePack(src){
   if(!OAC) return Promise.reject(new Error("no web audio"));
   if(packBuf.has(src)){ const p=packBuf.get(src); lruTouch(packBuf, src, p); return p; }
-  const p = fetch(src).then(r => { if(!r.ok) throw new Error("pack " + r.status); return r.arrayBuffer(); }).then(decodeAB);
+  const p = fetch(src).then(r => { if(!r.ok){ const e=new Error("pack " + r.status); e.status=r.status; if(isGone(r.status)) markBad(src); throw e; } return r.arrayBuffer(); }).then(decodeAB);
   p.catch(() => { if(packBuf.get(src)===p) packBuf.delete(src); });
   packBuf.set(src, p);
   while(packBuf.size > 3) packBuf.delete(packBuf.keys().next().value);
@@ -137,6 +151,7 @@ function playSpriteSeek(p){
 function playPart(){
   if(!audio.paused) skipPause=true;
   const p=cur.parts[cur.i], me=cur;
+  armStall(me);
   audio.defaultPlaybackRate=audio.playbackRate=getRate();
   cur.spriteEnd=null;
   if(isSprite(p)){
@@ -146,7 +161,8 @@ function playPart(){
       if(!audio.paused) skipPause=true;
       unlocking=false; audio.src=u; audio.defaultPlaybackRate=audio.playbackRate=getRate();
       if(!cur.paused) audio.play().catch(()=>{});      // paused while decoding: ▶ resumes this word
-    }, () => { if(cur===me && cur.parts[cur.i]===p){ unlocking=false; playSpriteSeek(p); } });
+    }, err => { if(cur===me && cur.parts[cur.i]===p){ unlocking=false;
+      if(err && err.status) failCur(me); else playSpriteSeek(p); } });     // 404 pack → device voice / next item, never a silent ⏹
   } else {
     unlocking=false; audio.src=p; audio.play().catch(()=>{});
   }
@@ -157,6 +173,7 @@ function advance(){ if(!cur) return; cur.timer=null;
   if(cur.i+1 < cur.parts.length){ cur.i++; playPart(); }
   else if(cur.list && cur.li+1 < cur.list.length) loadItem(cur.li+1);
   else finish(); }
+audio.addEventListener("playing", () => { if(unlocking || !cur) return; cur.started=true; if(cur.stall){ clearTimeout(cur.stall); cur.stall=null; } });
 audio.addEventListener("ended", () => { if(unlocking){ unlocking=false; return; } if(!cur) return; if(cur.spriteEnd!=null) return; afterPart(); });
 audio.addEventListener("timeupdate", () => {
   if(!cur || cur.spriteEnd==null || cur.paused) return;
@@ -166,9 +183,17 @@ audio.addEventListener("timeupdate", () => {
 });
 let skipPause = false;
 audio.addEventListener("pause", () => { if(unlocking) return; if(skipPause){ skipPause=false; return; } if(cur && cur.list) return; if(cur && !audio.ended && !cur.timer && cur.spriteEnd==null) finish(); });
-audio.addEventListener("error", () => { if(unlocking){ unlocking=false; return; } if(cur && cur.parts.length>1 && typeof cur.url==="string"){ cur.parts=[cur.url]; cur.i=0; playPart(); } });   // older days: combined clip only
+audio.addEventListener("error", () => { if(unlocking){ unlocking=false; return; } if(!cur) return;
+  const src=audio.currentSrc||audio.src||"";
+  if(/^https?:/.test(src)) markBad(src);           // only a real file can be missing; blob/data errors are not remembered
+  if(cur.parts.length>1 && typeof cur.url==="string" && !cur.combined){ cur.combined=true; cur.parts=[cur.url]; cur.i=0; playPart(); return; }   // older days: combined clip only
+  failCur(cur); });
 window.addEventListener("storage", e => { if(e.key===GAP_KEY||e.key===REPS_KEY||e.key===RATE_KEY){ if(e.key===RATE_KEY) audio.playbackRate=getRate(); WB.refreshGap(); if(WB.onGap) WB.onGap(); } });
 
+/* iOS only lets speechSynthesis speak later (after an async 404) if speak() ran inside a tap once: a silent space, once per page */
+let ttsPrimed = false;
+function primeTts(){ if(ttsPrimed) return; const ss=window.speechSynthesis; if(!ss || typeof SpeechSynthesisUtterance==="undefined") return;
+  ttsPrimed=true; try{ const u=new SpeechSynthesisUtterance(" "); u.volume=0; ss.speak(u); }catch(e){} }
 /* Ava/SunHi mp3 library for rows saved without a day clip (glossary / 📖 사전 뜻 ☆). */
 const WB_BASE = (()=>{ const s=document.currentScript || [...document.scripts].find(x=>/wb\.js(\?|$)/.test(x.src||"")); return s ? s.src.replace(/wb\.js(\?.*)?$/,"") : "./"; })();
 const normEn = s => String(s||"").replace(/[\u2018\u2019\u02BC`´]/g,"'").toLowerCase().replace(/\s+/g," ").trim();
@@ -197,18 +222,56 @@ function spriteOf(kind, text){
   const url = hit[2] || clipIdx[kind+"Url"] || ("wbclips/"+kind+".mp3");
   return {src: absClip(url), start:hit[0], end:hit[1]};
 }
-function resolveClip(it){
+/* Files the server says are gone (404/410). Filled by the load-time check of the saved rows' sources (so a tap
+   on such a row already goes to speechSynthesis inside the tap, which iOS needs) and by any 404 while playing. */
+const badSrc = new Set(), okSrc = new Set(), checking = new Map();
+const isGone = st => st===404 || st===410;
+function srcKey(u){ return absClip(String(u)).replace(/#.*$/,""); }
+function markBad(u){ const k=srcKey(u); if(badSrc.has(k)) return; badSrc.add(k); okSrc.delete(k); changed(); }
+const isBad = u => badSrc.has(srcKey(u));
+function dayClip(u){                               // a day clip, or its combined file when the -en/-ko parts are gone
+  const ps=partsFor(u).filter(x=>typeof x==="string");
+  if(!ps.some(isBad)) return u;
+  if(ps.length>1 && !isBad(u)) return {parts:[u]};
+  return null;
+}
+function resolveRaw(it, check){                    // CHECK(url) collects candidate files for the load-time check
   if(!it) return null;
-  if(it.clip) return it.clip;
+  const want = u => { if(check) check(u); };
+  if(it.clip){ partsFor(it.clip).forEach(x=>typeof x==="string"&&want(x)); want(it.clip);
+    const c=dayClip(it.clip); if(c || !clipIdx) return c; }
   if(!clipIdx) return null;
   const en=normEn(it.en), ko=normKo(it.ko);
   const exact = ko && (clipIdx.day||{})[en+"|"+ko];
-  if(exact) return absClip(exact);
+  if(exact){ const u=absClip(exact); partsFor(u).forEach(x=>typeof x==="string"&&want(x)); want(u);
+    const c=dayClip(u); if(c) return c; }
   const pe=spriteOf("en", it.en), pk=ko ? spriteOf("ko", it.ko) : null;
-  if(pe && pk) return {parts: enkoParts(pe, pk)};
-  if(pe) return {parts: Array.from({length:getReps()},()=>pe)};   // same Ava EN even if the saved 뜻 is not in the library
+  if(pe) want(pe.src); if(pk) want(pk.src);
+  if(pe && pk) return isBad(pe.src)||isBad(pk.src) ? null : {parts: enkoParts(pe, pk)};   // a missing pack → speechSynthesis EN→KO
+  if(pe) return isBad(pe.src) ? null : {parts: Array.from({length:getReps()},()=>pe)};   // same Ava EN even if the saved 뜻 is not in the library
   return null;
 }
+function resolveClip(it){ return resolveRaw(it, null); }
+function headCheck(u){
+  const k=srcKey(u); if(badSrc.has(k)||okSrc.has(k)) return Promise.resolve();
+  if(checking.has(k)) return checking.get(k);
+  const p=fetch(k, {method:"HEAD", cache:"no-store"})            // HEAD bypasses the service worker; offline → unknown, not missing
+    .then(r=>{ if(isGone(r.status)) markBad(k); else if(r.ok) okSrc.add(k); }).catch(()=>{}).then(()=>{ checking.delete(k); });
+  checking.set(k, p); return p;
+}
+let preTimer = null, preSig = "";
+function precheck(){
+  let sig=""; try{ sig=(localStorage.getItem(KEY)||"")+"|"+badSrc.size; }catch(e){}
+  if(sig===preSig) return; preSig=sig;            // re-run only when the saved rows (or what is known missing) change
+  if(preTimer) clearTimeout(preTimer);
+  preTimer=setTimeout(()=>{ preTimer=null;
+    const want=new Set(); load().forEach(it=>{ try{ resolveRaw(it, u=>want.add(srcKey(u))); }catch(e){} });
+    const q=[...want].filter(k=>!badSrc.has(k)&&!okSrc.has(k)&&!checking.has(k));
+    let n=0; const next=()=>{ if(n>=q.length) return Promise.resolve(); return headCheck(q[n++]).then(next); };
+    Promise.all([next(), next(), next(), next()]).catch(()=>{});
+  }, 300);
+}
+listeners.push(()=>{ if(clipIdx) precheck(); });
 function hasClip(it){ return !!(it && (it.clip || resolveClip(it))); }
 
 /* speechSynthesis EN→KO for wordbook rows still missing mp3s. Ava/SunHi are Edge neural
@@ -218,7 +281,8 @@ function ttsClearTimer(){ if(ttsTimer){ clearTimeout(ttsTimer); ttsTimer=null; }
 function ttsStop(){ ttsClearTimer(); try{ speechSynthesis.cancel(); }catch(e){} const was=ttsId; ttsId=null; if(was!==null) changed(); }
 function pickVoices(vs){
   vs = vs || [];
-  const named = (re, lang) => vs.find(v=>re.test(v.name)&&lang.test(v.lang));
+  const q = v => /premium/i.test(v.name) ? 0 : /enhanced|고품질|향상/i.test(v.name) ? 1 : 2;   // iOS lists Premium / Enhanced variants separately
+  const named = (re, lang) => vs.filter(v=>re.test(v.name)&&lang.test(v.lang)).sort((a,b)=>q(a)-q(b))[0];
   const lang = re => vs.find(v=>re.test(v.lang));
   const en = named(/\bAva\b/, /^en[-_]US/i)
     || named(/\bSamantha\b/, /^en[-_]US/i)
@@ -228,7 +292,8 @@ function pickVoices(vs){
     || named(/\bSamantha\b/, /^en/i)
     || lang(/^en[-_]US/i)
     || lang(/^en/i);
-  const ko = named(/(SunHi|Google\s*한국어|\bYuna\b|\bSora\b)/i, /^ko/i)
+  const ko = named(/(지안|\bJian\b)/i, /^ko/i)
+    || named(/(SunHi|Google\s*한국어|\bYuna\b|\bSora\b|유나|소라)/i, /^ko/i)
     || lang(/^ko[-_]?KR/i)
     || lang(/^ko/i);
   return {en, ko};
@@ -315,15 +380,17 @@ const WB = {
   onPlay: null,                        // set by a host page to stop its own audio
   ttsSay, ttsStop, isTts: id => ttsId===id,
   loadClips, resolveClip, hasClip,
-  playItem(it, id){ if(!it) return; const c=resolveClip(it); if(c) WB.play(c, id||it.id); else ttsSay(it.en, it.ko, id||it.id); },
-  play(url, id){ if(!url) return; ttsStop(); if(WB.onPlay) WB.onPlay(); unlockAudio();
+  playItem(it, id){ if(!it) return; const c=resolveClip(it); if(c) WB.play(c, id||it.id, it); else ttsSay(it.en, it.ko, id||it.id); },
+  play(url, id, item){ if(!url) return; ttsStop(); if(WB.onPlay) WB.onPlay(); unlockAudio(); if(item) primeTts();
     const pid=id|| (typeof url==="string"?url:"item");
     if(cur && cur.id===pid){ WB.stop(); return; }
     if(cur && cur.timer) clearTimeout(cur.timer);
-    cur={id:pid, url, parts:partsFor(url), i:0, timer:null}; playingId=pid; playPart(); changed(); },
+    if(cur && cur.stall) clearTimeout(cur.stall);
+    cur={id:pid, url, parts:partsFor(url), i:0, timer:null, item:item||null}; playingId=pid; playPart(); changed(); },
   /* play-all: list = [{id,url}] in display order */
   playList(list, li=0){ list=(list||[]).filter(x=>x.url); if(!list.length) return; if(WB.onPlay) WB.onPlay(); unlockAudio();
     if(cur && cur.timer) clearTimeout(cur.timer);
+    if(cur && cur.stall) clearTimeout(cur.stall);
     cur={list, li:0, timer:null}; loadItem(Math.max(0, Math.min(list.length-1, li))); },
   toggleList(list){ if(!cur || !cur.list){ WB.playList(list, 0); return; }
     if(cur.paused){ cur.paused=false; if(cur.held){ cur.held=false; advance(); } else audio.play().catch(()=>{}); }
