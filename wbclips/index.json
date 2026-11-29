@@ -30052,6 +30052,16 @@
    16.472,
    19.168,
    "wbclips/ko-40.mp3"
+  ],
+  "매도 압력을 키우다": [
+   0.212,
+   1.707,
+   "wbclips/ko-41.mp3"
+  ],
+  "안전자산 선호 (현상)": [
+   1.887,
+   3.858,
+   "wbclips/ko-41.mp3"
   ]
  },
  "day": {
@@ -31516,7 +31526,11 @@
   "reserve the right to|to keep the option to do something later if needed": "2026-11-28/clips/rq3.mp3",
   "reflect a broader shift|to show a larger change happening in many places": "2026-11-28/clips/rq4.mp3",
   "follow suit|to do the same thing someone else just did": "2026-11-28/clips/rq5.mp3",
-  "seek shelter from|to look for protection from something harmful": "2026-11-28/clips/rq6.mp3"
+  "seek shelter from|to look for protection from something harmful": "2026-11-28/clips/rq6.mp3",
+  "add to the selling pressure|매도 압력을 키우다": "weekly/2026-11-29/clips/rq1.mp3",
+  "a high hurdle|넘기 힘든 장벽": "weekly/2026-11-29/clips/rq2.mp3",
+  "a flight to safety|안전자산 선호 (현상)": "weekly/2026-11-29/clips/rq3.mp3",
+  "fall in line with|~와 일치하다": "weekly/2026-11-29/clips/rq4.mp3"
  },
  "packs": {
   "en": [
@@ -31579,7 +31593,8 @@
    "wbclips/ko-37.mp3",
    "wbclips/ko-38.mp3",
    "wbclips/ko-39.mp3",
-   "wbclips/ko-40.mp3"
+   "wbclips/ko-40.mp3",
+   "wbclips/ko-41.mp3"
   ]
  }
 }
