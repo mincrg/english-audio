@@ -14,7 +14,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="직독직해">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<script src="./pwa.js?v=9a0b7a7a45" defer></script>
+<script src="./pwa.js?v=e4bb89618d" defer></script>
 <style>html{background-color:var(--bg,#fafaf8)}</style>
 <title>영어 직독직해 · 전체 학습</title>
 <style>
@@ -23,7 +23,7 @@
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;overflow:hidden;background:var(--bg);overscroll-behavior:none}
 body{color:var(--tx);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px calc(110px + env(safe-area-inset-bottom));height:100%;height:100svh;height:100dvh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;background:var(--bg)}
+.wrap{box-sizing:border-box;width:100%;max-width:none;margin:0 auto;padding:0 max(16px,calc((100% - 720px)/2)) calc(110px + env(safe-area-inset-bottom));height:100%;height:100svh;height:100dvh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;background:var(--bg)}
 header.mast{border-bottom:3px double var(--tx);padding:16px 0 10px;margin-bottom:14px}
 .mast .date{font-size:13px;color:var(--tx2);letter-spacing:.04em}
 .mast h1{font:700 28px/1.2 Georgia,"Times New Roman",serif;margin:4px 0}
@@ -287,8 +287,9 @@ button.ico.on{width:auto;min-width:44px;padding:0 10px;white-space:nowrap;backgr
 .hlhint{width:100%;font-size:12.5px;color:var(--tx2);line-height:1.35;padding-bottom:2px}
 .hlon .hlok .sent .t{cursor:text;touch-action:pan-y;touch-action:pan-y pinch-zoom}
 .hlon .hlok .sent .t .gw{text-decoration-color:transparent}
-/* ✏️ 필기 (templates/_hl.html PEN): word underlines in data-u, ink in svg.inkl over the article block */
-.penok{position:relative}
+/* ✏️ 필기 (templates/_hl.html PEN): word underlines in data-u, ink in svg.inkl over the article block (and side margins) */
+.penok{position:relative;overflow:visible}
+section.art,.pn-read{overflow:visible}
 svg.inkl{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .hw[data-u],.hg[data-u]{text-decoration-line:underline;text-decoration-thickness:2.5px;text-underline-offset:.22em;text-decoration-skip-ink:none;-webkit-text-decoration-skip:none}
 .hw[data-u=r],.hg[data-u=r]{text-decoration-color:#e0322b}.hw[data-u=b],.hg[data-u=b]{text-decoration-color:#1a5fd6}.hw[data-u=k],.hg[data-u=k]{text-decoration-color:#222}
@@ -336,6 +337,7 @@ button, nav.toc a, .artsw, .tabs, .seg, .modebar, .sbar, .ctl, .chip, .anleg, .c
 </section>
 <section class="box">
   <h3 style="border:0;margin-top:0;padding-top:0">📚 전체 학습 (최신순)</h3>
+  <a class="card" href="./2026-12-04/index.html"><b>12월 4일(금) · 뉴욕증시 혼조 마감…NSA 암호화 경고에 비트코인 한때 13% 폭락 / 미국 주식 이번 주 일요일부터 하루 23시간 거래…한국은 낮 시간에 거래 가능</b><small>2026-12-04<span class="dprog" data-date="2026-12-04"></span></small></a>
   <a class="card" href="./2026-12-03/index.html"><b>12월 3일(목) · 테슬라 중국산 전기차 11월 판매 1.1% 감소…12개월 증가 행진 멈춰 / 메이시스, 전망 올렸는데도 주가 14% 급락…가이던스 실망</b><small>2026-12-03<span class="dprog" data-date="2026-12-03"></span></small></a>
   <a class="card" href="./2026-12-02/index.html"><b>12월 2일(수) · 번스타인 &quot;팔란티어 60% 더 오른다&quot;…이탈리아 FIS와 5년 계약도 / AI주 부활에 증시 사흘째 반등…국채 금리는 5% 돌파</b><small>2026-12-02<span class="dprog" data-date="2026-12-02"></span></small></a>
   <a class="card" href="./2026-12-01/index.html"><b>12월 1일(화) · 테슬라·스페이스X 합병 협상 진전…테슬라 주주 프리미엄이 관건 / 앤트로픽, 차세대 AI 모델 훈련 6주 연기…아모데이 '속도 제한 법' 촉구</b><small>2026-12-01<span class="dprog" data-date="2026-12-01"></span></small></a>
@@ -365,7 +367,7 @@ button, nav.toc a, .artsw, .tabs, .seg, .modebar, .sbar, .ctl, .chip, .anleg, .c
 </section>
 </div>
 <script src="./wb.js?v=b8c202a6b4"></script>
-<script>fetch("./days.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ const v=j&&j.assets&&j.assets.root; if(v&&v!=="c76a01a1b4") freshen(v); }).catch(()=>{});</script>
+<script>fetch("./days.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ const v=j&&j.assets&&j.assets.root; if(v&&v!=="091f6a4dda") freshen(v); }).catch(()=>{});</script>
 <script>
 /* per-day progress written by the day pages: {date:{a1:[...],a2:[...]}} → ✅ 완료 or 📖 n/10 */
 (function(){ let o={}; try{ o=JSON.parse(localStorage.getItem("ea-prog-v1")||"{}")||{}; }catch(e){}
