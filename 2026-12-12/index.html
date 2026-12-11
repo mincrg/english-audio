@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>function freshen(v){ try{ const u=new URL(location.href); if(u.searchParams.get("v")===v) return; u.searchParams.set("v",v); location.replace(u.href); }catch(e){} }</script>
+<script>try{const f=parseFloat(localStorage.getItem("ea-fs-v1"));if([0.9,1,1.15,1.3].includes(f))document.documentElement.style.setProperty("--fs",f)}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="직독직해">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script src="../pwa.js?v=e4bb89618d" defer></script>
+<style>html{background-color:var(--bg,#fafaf8)}</style>
+<meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<title>12월 12일 토요일 복습 · 영어 직독직해</title>
+<style>
+:root{--bg:#fafaf8;--card:#fff;--tx:#1b1b1b;--tx2:#5f6368;--line:#e4e4e0;--acc:#1a5fd6;--accs:#e8f0fe;--ok:#1e8e3e;--bad:#d93025;--btn:#f1f3f4}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1c1c1e;--tx:#ececec;--tx2:#a0a4a8;--line:#2e2e30;--acc:#8ab4f8;--accs:#1f2a3d;--ok:#81c995;--bad:#f28b82;--btn:#2a2a2d}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--bg);overscroll-behavior:none}
+body{color:var(--tx);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{box-sizing:border-box;width:100%;max-width:none;margin:0 auto;padding:0 max(16px,calc((100% - 720px)/2)) calc(110px + env(safe-area-inset-bottom));height:100%;height:100svh;height:100dvh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;background:var(--bg)}
+header.mast{border-bottom:3px double var(--tx);padding:16px 0 10px;margin-bottom:14px}
+.mast .date{font-size:13px;color:var(--tx2);letter-spacing:.04em}
+.mast h1{font:700 28px/1.2 Georgia,"Times New Roman",serif;margin:4px 0}
+.mast p{margin:4px 0 0;color:var(--tx2);font-size:15px}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}
+nav.toc a{font-size:14px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;color:var(--tx);text-decoration:none;background:var(--card)}
+section.art,section.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:18px 0}
+.kicker{font-size:13px;color:var(--acc);font-weight:600;letter-spacing:.03em}
+h2{font:700 24px/1.25 Georgia,serif;margin:4px 0 2px}
+.sub{color:var(--tx2);font-size:15px;margin-bottom:10px}
+h3{font-size:18px;margin:22px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--btn);color:var(--tx);border-radius:10px;padding:8px 12px;min-height:40px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+@media (prefers-color-scheme:dark){button.pri{color:#111}}
+button:disabled{opacity:.4}
+button.ico{padding:6px 9px;min-width:40px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:6px 0 10px}
+.seg button{border:0;border-radius:0;background:transparent;min-height:38px}
+.seg button.on{background:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){.seg button.on{color:#111}}
+.sent{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:10px;border:1px solid transparent;transition:background .2s}
+.sent.on{background:var(--accs);border-color:var(--acc)}
+.sent .t{flex:1;min-width:0}
+.ko{color:var(--tx2);margin-top:3px}
+.eo-t{cursor:pointer}
+.player{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
+.player .now{font-size:14px;color:var(--tx2)}
+.player .now b{color:var(--tx)}
+.player .sen-en{font-size:17px;line-height:1.5;color:var(--tx);margin:6px 0 2px;word-break:keep-all;overflow-wrap:break-word}
+.player .sen-ko{font-size:15px;line-height:1.5;color:var(--acc);word-break:keep-all;overflow-wrap:break-word}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc)}
+.cue{color:var(--acc);font-weight:600;margin:4px 0;display:none}
+.cue.show{display:block;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+label.tg{display:inline-flex;gap:8px;align-items:center;font-size:15px}
+label.tg input{width:22px;height:22px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl td,.tbl th{word-break:keep-all;overflow-wrap:normal;hyphens:manual;-webkit-hyphens:manual;border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.tbl th{font-size:13px;color:var(--tx2);font-weight:600}
+.tbl tr.on td{background:var(--accs)}
+/* word / expression lists: grid rows on desktop, one card per item on phones; never split words */
+.items{margin:6px 0;font-size:15px}
+.items,.items *{word-break:keep-all;overflow-wrap:normal;hyphens:manual;-webkit-hyphens:manual}
+.item{display:grid;grid-template-columns:minmax(9em,1.2fr) minmax(7em,1fr) 2fr auto;grid-template-areas:"w mean ex acts";gap:2px 12px;align-items:start;padding:9px 8px;border-bottom:1px solid var(--line);border-radius:8px;transition:background .2s}
+.item.ihdr{font-size:13px;color:var(--tx2);font-weight:600;padding-top:4px;padding-bottom:4px}
+.item.on{background:var(--accs)}
+.item .w{grid-area:w;min-width:0}.item .w b{font-size:16px}
+.item .pos{color:var(--tx2);font-size:13px;margin-left:6px;white-space:nowrap}
+.item .mean{grid-area:mean;min-width:0}
+.item .ex{grid-area:ex;min-width:0}
+.item .acts{grid-area:acts;display:flex;gap:6px;justify-content:flex-end;white-space:nowrap}
+.item .acts button{min-width:40px}
+@media (max-width:600px){
+  .item{grid-template-columns:1fr auto;grid-template-areas:"w acts" "mean mean" "ex ex";border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;gap:4px 8px}
+  .item.ihdr{display:none}
+  .item .w{align-self:center}
+  .item .mean{font-size:16px}
+  .item .ex{font-size:13.5px}
+}
+.ex{color:var(--tx2);font-size:14px}
+.card{display:block;border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--tx);margin:8px 0}
+.card small{color:var(--tx2);display:block}
+.q{margin:14px 0;padding-top:6px}
+.q .opt{margin:2px 0}
+.fb{margin:6px 0}
+.okc{color:var(--ok);font-weight:600}.badc{color:var(--bad);font-weight:600}
+.note{font-size:14px;color:var(--tx2)}
+.time{font-variant-numeric:tabular-nums;font-size:13px;color:var(--tx2)}
+.wbstar{font-size:18px}
+/* wordbook: 전체 / 🔤 단어 / 📰 표현 / 💬 회화 filter + badges (wordbook.html uses this <style>) */
+#filt.seg{display:flex;width:100%}
+#filt button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:5px 3px;font-size:13px;line-height:1.2;white-space:nowrap}
+#filt button .n{font-size:11px;font-weight:600;opacity:.8}
+.cbadge{display:inline-block;margin-right:4px;font-size:14px;vertical-align:middle;line-height:1}
+.item .w b{vertical-align:middle}
+@media (max-width:400px){#filt button{font-size:11.5px;padding:4px 1px}}
+/* ---------- study area: sticky article switcher + tabs, one panel at a time ---------- */
+#study{margin:18px 0}
+.sbar{position:sticky;top:0;z-index:15;background:var(--bg);padding:8px 0 6px;margin:0;border-bottom:1px solid var(--line)}
+.artsw{display:flex;gap:6px;margin-bottom:6px}
+.artsw button{flex:1;min-width:0;text-align:left;font-size:14px;line-height:1.3;padding:6px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.artsw button b{margin-right:4px}
+.artsw button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+@media (prefers-color-scheme:dark){.artsw button.on{color:#111}}
+.tabs{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.tabs button{flex:1;border:0;border-radius:0;background:transparent;min-height:42px;padding:6px 2px;font-weight:600;color:var(--tx2)}
+.tabs button+button{border-left:1px solid var(--line)}
+.tabs button.on{background:var(--accs);color:var(--acc);box-shadow:inset 0 -3px 0 var(--acc)}
+#study section.art{margin:12px 0}
+#pagev section.box{margin:12px 0}
+.artsw button.pv{flex:0 0 auto}
+#study section.art:not(.cur){display:none}
+.art .pn{display:none}
+.art[data-pn="read"] .pn-read,.art[data-pn="voc"] .pn-voc,.art[data-pn="exp"] .pn-exp,.art[data-pn="quiz"] .pn-quiz,.art[data-pn="gram"] .pn-gram,.art[data-pn="conv"] .pn-conv{display:block}
+.pn>h3:first-child{margin-top:4px;padding-top:0;border-top:0}
+.sent{scroll-margin-top:calc(var(--sbh,104px) + 64px);scroll-margin-bottom:110px}
+/* 원문/직해 view-mode row (원문·직해·한국어·영어만): pinned right under the sticky header while reading; opaque, full card width */
+.modebar{position:sticky;top:var(--sbh,104px);z-index:12;background:var(--card);margin:0 -16px 6px;padding:6px 16px 6px;border-bottom:1px solid var(--line);box-shadow:0 6px 10px -8px rgba(0,0,0,.18)}
+.modebar .seg{margin:0;background:var(--card)}
+/* compact sticky mini-player for the full article */
+#mini{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(0,0,0,.08);padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
+#mini .mp{max-width:720px;margin:0 auto}
+#mini .mp:not(.cur){display:none}
+#mini .player{border:0;margin:0;padding:0}
+#mini .mrow{display:flex;align-items:center;gap:6px}
+#mini .mrow .lbl{flex:1;min-width:0;font-size:13px;color:var(--tx2);line-height:1.3;overflow:hidden}
+#mini .mrow .lbl b{display:block;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mini button{min-height:38px;padding:6px 9px;font-size:14px}
+#mini .fpp{min-width:46px}
+#mini .bar{margin:5px 0 1px;height:5px}
+#tabs[hidden],#pagev[hidden]{display:none}
+/* compact sticky control bar (어휘/표현 tabs): play-all + 반복 + 간격, right under the tab bar */
+.ctl{position:sticky;top:var(--sbh,104px);z-index:12;background:var(--card);margin:6px 0 10px;padding:8px 12px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:0 6px 10px -8px rgba(0,0,0,.18)}
+.srep{align-items:center;gap:6px;margin:8px 0 2px}
+.srep .seg{margin:0}.srep .seg button{min-height:34px;padding:4px 10px;font-size:14px}
+.srep .lab{font-size:13px;color:var(--tx2)}
+.ctl .crow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}
+.ctl .crow button{min-height:38px;padding:6px 9px;font-size:14px;flex:0 0 auto}
+.ctl .crow .pp{min-width:46px}
+.ctl .now{font-size:13px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--tx2)}
+.ctl .now b{color:var(--tx)}
+@media (max-width:400px){.ctl .crow{gap:4px}.ctl .crow button{padding:6px 7px;font-size:13px}.ctl .crow .pp{min-width:42px}}
+.ctl .crow2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-top:6px;font-size:13px}
+.ctl .crow2 .seg{margin:0}
+.ctl .crow2 .seg button{min-height:32px;padding:4px 7px;font-size:13px}
+@media (max-width:400px){.ctl .crow2{gap:4px}.ctl .crow2 .seg button{padding:4px 5px}}
+.ctl .crow2 .lab{color:var(--tx2)}
+.ctl .bar{height:3px;margin:8px -12px 0;border-radius:0}
+figure.hero{margin:6px 0 14px}
+figure.hero img{display:block;width:100%;height:auto;border-radius:10px;background:var(--line)}
+figure.hero figcaption{font-size:13px;color:var(--tx2);margin-top:6px;line-height:1.45;word-break:keep-all}
+figure.hero .credit{white-space:nowrap}
+figure.hero .credit a{color:var(--tx2)}
+@media (max-width:600px){figure.hero{margin-left:-16px;margin-right:-16px}figure.hero img{border-radius:0}figure.hero figcaption{padding:0 16px}}
+.toplinks{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.toplinks a{flex:1;min-width:140px;text-align:center}
+/* ---------- ⚙️ settings bottom sheet + summary chip ---------- */
+.chip{display:inline-flex;align-items:center;max-width:100%;min-height:32px;padding:4px 12px;font-size:13px;border-radius:999px;color:var(--tx2);background:var(--card);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sheetbg{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.38);opacity:0;pointer-events:none;transition:opacity .2s}
+#sheetbg.open{opacity:1;pointer-events:auto}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;max-width:720px;margin:0 auto;max-height:86vh;overflow:auto;overscroll-behavior:contain;background:var(--card);color:var(--tx);border-radius:16px 16px 0 0;box-shadow:0 -8px 28px rgba(0,0,0,.22);padding:6px 16px calc(14px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .22s ease,visibility 0s .22s;visibility:hidden}
+#sheet.open{transform:none;visibility:visible;transition:transform .22s ease}
+#sheet .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 4px}
+#sheet .shd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:2px}
+#sheet h4{margin:0;font-size:18px}
+#sheet .shd button{min-height:36px;padding:4px 12px;font-size:14px}
+#sheet .sg{border-top:1px solid var(--line);padding:8px 0 2px}
+#sheet .sg.hi{animation:sghi 1.2s ease}
+@keyframes sghi{from{background:var(--accs)}to{background:transparent}}
+#sheet .sl{font-size:13px;color:var(--tx2);font-weight:700;letter-spacing:.02em}
+#sheet .sr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:6px 0 8px}
+#sheet .sr .lab{font-size:14px;min-width:4.6em}
+#sheet .seg{margin:0}
+#sheet .seg button{min-height:36px;padding:4px 11px;font-size:14px}
+#sheet .sr>button{min-height:36px;padding:4px 12px;font-size:14px}
+#sheet .fsz{font-size:14px;min-width:4.5em;text-align:center;font-weight:600}
+#sheet label.tg{font-size:14px}
+body.sheet-open{overflow:hidden}
+/* ---------- 글자 크기 (가-/가+): reading text, lists, sentence player ---------- */
+.items{font-size:calc(15px*var(--fs,1))}
+.item .w b{font-size:calc(16px*var(--fs,1))}
+.ex{font-size:calc(14px*var(--fs,1))}
+@media (max-width:600px){.item .mean{font-size:calc(16px*var(--fs,1))}.item .ex{font-size:calc(13.5px*var(--fs,1))}}
+.sent .t,.pn-read #lines-a1>p,.pn-read #lines-a2>p,.q{font-size:calc(17px*var(--fs,1))}
+.player .sen-en{font-size:calc(17px*var(--fs,1))}
+.player .sen-ko{font-size:calc(15px*var(--fs,1))}
+/* ---------- progress: n/5 per article, ✓ per tab, thin overall bar ---------- */
+.artsw button .pc{font-size:12px;font-weight:700;margin-right:5px;padding:0 5px;border-radius:999px;background:rgba(127,127,127,.16)}
+.artsw button.on .pc{background:rgba(255,255,255,.25)}
+.artsw button.gear{flex:0 0 auto;padding:4px 10px;font-size:17px;text-align:center}
+.pbar{height:3px;background:var(--line);border-radius:2px;margin:0 0 6px;overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.tabs button .ck{color:var(--ok);font-size:12px;margin-left:2px;font-weight:700}
+.ctl .crow2 .chip{min-height:30px;padding:3px 10px;font-size:12.5px}
+.srep{margin:6px 0 2px}
+.exk{margin-top:3px;font-size:.92em;color:var(--tx2);opacity:.9}.exk b{color:var(--tx);font-weight:700}
+/* ---------- contained scroll: document does not scroll; .wrap is the only scroller (iOS Safari tab chrome) ---------- */
+.stk{top:0!important}
+.sbar{box-shadow:0 1px 0 var(--line)}
+@media (display-mode:standalone),(display-mode:fullscreen){
+  .wrap{padding-top:env(safe-area-inset-top,0px)}
+  .stk{top:env(safe-area-inset-top,0px)!important}
+  .ctl,.modebar{top:calc(var(--sbh,104px) + env(safe-area-inset-top,0px))}
+}
+.dprog,.wprog{font-weight:600;color:var(--ok)}
+.wbtop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wbtop .gear{flex:0 0 auto;font-size:17px;padding:4px 10px}
+.tc{margin-top:18px}.tcen{line-height:1.55;margin-bottom:8px}.tc textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));line-height:1.5;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);resize:vertical}.tcres{margin-top:8px}.tcl{margin:5px 0;line-height:1.5}.tcl.ok b{color:#2e9d5b}.tcl.no b{color:#c77700}.tcm{margin-top:8px;padding:8px 10px;border-left:3px solid var(--line);line-height:1.55}
+.gp{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.gp h3{margin:0 0 8px;padding-top:0;border-top:0}.gpl{margin:6px 0;line-height:1.55}.gpr{font-weight:700}.gpt{display:inline-block;font-size:.8em;padding:1px 6px;border-radius:6px;background:var(--accs);color:var(--acc);margin-right:4px}.gpk{display:block;color:var(--tx2);font-size:.92em}.pn-gram .gq{margin-top:14px}
+.gq{margin-top:18px}.gqq{margin:6px 0;line-height:1.6}.gqb{font-weight:700;color:var(--tx)}.gqo{min-height:44px}.gqs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;line-height:1.3}.gqt{min-height:40px;min-width:40px;padding:6px 9px;font-size:1em;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}.gqt.gqw,.gqo.gqw{text-decoration:line-through;opacity:.55}.gqt.gqok{outline:2px solid #2e9d5b;text-decoration:line-through;text-decoration-color:#d33}.gqt:disabled{cursor:default}.gqx{font-weight:600}
+/* recall quiz, writing mission, review tags (since 2026-11-05) */
+.rcin input{width:100%;box-sizing:border-box;margin:8px 0 2px;padding:10px 12px;font-size:max(16px,calc(17px*var(--fs,1)));border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--tx)}
+.rcin input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.rcin input:disabled{opacity:.75}
+.tagc{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.6;background:var(--accs);color:var(--acc);white-space:nowrap;vertical-align:middle}
+.tagc.big{font-size:calc(14px*var(--fs,1));margin:0 6px 6px 0;padding:2px 10px}
+.wm{margin:18px 0 6px;padding:12px 14px;border:1px dashed var(--acc);border-radius:12px;background:var(--card)}
+.wm h4{margin:0 0 8px;font-size:calc(17px*var(--fs,1))}
+.wm p{margin:6px 0;font-size:calc(16px*var(--fs,1))}
+.wm textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));line-height:1.5;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);resize:vertical}
+.wm details{margin:6px 0}.wm summary{cursor:pointer;color:var(--acc);font-size:14px}
+.wm .wmex{font-style:italic;color:var(--tx2)}
+button.ico.on{width:auto;min-width:44px;padding:0 10px;white-space:nowrap;background:var(--acc);color:#fff;border-color:var(--acc)}
+.dict{margin:18px 0 6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.dict h4{margin:0 0 6px;font-size:calc(17px*var(--fs,1))}
+.dcard{margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--line)}
+.dcard .dhd{display:flex;align-items:center;gap:8px}
+.dsen{margin:6px 0;font-size:calc(17px*var(--fs,1));line-height:1.55}.dsen.dhid{color:var(--tx2);font-size:15px}
+.dcin{width:100%;box-sizing:border-box;padding:12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx)}
+.dict .row button{min-height:44px}
+.dres{margin:8px 0;font-size:calc(16px*var(--fs,1));line-height:1.7}.dline{margin:4px 0}.dl{display:inline-block;font-size:12px;font-weight:700;color:var(--tx2);margin-right:4px}
+.dwr{color:#d33;text-decoration:line-through;text-decoration-thickness:2px}
+.dms{background:rgba(255,200,0,.45);color:inherit;border-radius:3px;padding:0 2px;font-weight:700}
+.gw{cursor:pointer;text-decoration:underline dotted rgba(128,128,128,.55);text-decoration-thickness:1px;text-underline-offset:3px}
+.gw.gon{background:var(--accs);border-radius:3px;text-decoration-color:var(--acc)}
+.dw{cursor:pointer}.dw.gon{background:var(--accs);border-radius:3px}
+#gpop .gtag{display:inline-block;margin-top:2px;font-size:12px;font-weight:700;color:var(--tx2);border:1px solid var(--line);border-radius:999px;padding:0 7px}
+#gpop .gpd{margin:4px 0 0;padding-left:20px}#gpop .gpd li{margin:1px 0}#gpop .gpc{margin-top:6px;font-size:11.5px;line-height:1.35;color:var(--tx2)}#gpop .gpn{color:var(--tx2)}
+#gpop{position:fixed;z-index:30;box-sizing:border-box;padding:10px 12px;background:var(--card);color:var(--tx);border:1px solid var(--acc);border-radius:12px;box-shadow:0 6px 22px rgba(0,0,0,.18)}
+#gpop .gph{display:flex;align-items:flex-start;gap:8px}#gpop .gpw{flex:1;font-size:18px}#gpop .glem{font-weight:400;color:var(--tx2);font-size:15px}
+#gpop .gpk{margin-top:4px;font-size:17px;line-height:1.45}#gpop .gx{flex:none}
+.wm .gres{margin:8px 0;font-size:calc(15px*var(--fs,1))}
+.wm .gtxt{padding:8px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.wm mark.gerr{background:rgba(230,80,60,.18);color:inherit;border-bottom:2px solid #e5533d;border-radius:3px;padding:0 1px}
+.wm ol.glist{margin:8px 0;padding-left:22px}.wm ol.glist li{margin:6px 0}
+.wm .gbad{text-decoration:line-through;color:#d33}.wm .gsug{font-weight:700;color:var(--acc)}
+.wm .glist button{padding:2px 8px;font-size:13px;margin-left:4px}
+.wm .gmsg{display:block;color:var(--tx2);font-size:13px}
+/* 💬 회화 tab (article.conversation) */
+.cvd{margin:8px 0 4px}.cvl{display:flex;gap:8px;align-items:flex-start;margin:10px 0}.cvl.B{flex-direction:row-reverse}
+.cvav{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;background:var(--accs);color:var(--acc)}.cvl.B .cvav{background:rgba(46,157,91,.16);color:#2e9d5b}
+.cvb{flex:0 1 auto;max-width:82%;padding:8px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card);line-height:1.5;font-size:calc(16.5px*var(--fs,1));transition:background .2s}.cvl.A .cvb{border-top-left-radius:4px}.cvl.B .cvb{border-top-right-radius:4px;background:var(--bg)}
+.cvl.on .cvb{background:var(--accs);border-color:var(--acc)}.cvb b{color:var(--acc)}.cvk{color:var(--tx2);font-size:.9em;margin-top:4px}
+.cvbt{display:flex;flex-direction:column;gap:4px;flex:none}.cvbt button{min-height:36px;padding:4px 8px;font-size:13px}
+.cvx{margin:10px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.cvx .dhd{display:flex;align-items:center;gap:6px}.cvx .dhd b{flex:1;font-size:calc(16px*var(--fs,1))}
+.cvx .cvm{margin:4px 0;font-size:calc(15.5px*var(--fs,1))}.cvx .cvu{font-size:calc(14px*var(--fs,1));color:var(--tx2);margin:2px 0}.cvx .cve{margin-top:6px;font-size:calc(15px*var(--fs,1));line-height:1.5}.cvx .cve .gpk{font-size:.92em}
+.cvp{margin:18px 0 6px;padding:12px 14px;border:1px dashed var(--acc);border-radius:12px;background:var(--card)}.cvp h4{margin:0 0 6px;font-size:calc(17px*var(--fs,1))}.cvq{display:flex;gap:8px;align-items:flex-start;margin:6px 0}.cvq>div{flex:1;line-height:1.5;font-size:calc(16px*var(--fs,1))}
+.cvp textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:max(16px,calc(16px*var(--fs,1)));line-height:1.5;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);resize:vertical}
+/* 🔎 문장 분석 (article.analysis; 직해 view) */
+.ap{--c:#7f8c8d}.ap-S{--c:#1a5fd6}.ap-V{--c:#d93025}.ap-O{--c:#1e8e3e}.ap-C{--c:#8e44ad}.ap-M{--c:#7f8c8d}.ap-REL{--c:#00897b}.ap-PART{--c:#e67e22}.ap-CONJ{--c:#b8860b}
+@media (prefers-color-scheme:dark){.ap-S{--c:#8ab4f8}.ap-V{--c:#f28b82}.ap-O{--c:#81c995}.ap-C{--c:#c58af9}.ap-REL{--c:#4dd0c4}.ap-PART{--c:#fcad70}.ap-CONJ{--c:#e6c35c}}
+.apx{border-bottom:2.5px solid var(--c);padding-bottom:1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* 🖍️ 형광펜 (templates/_hl.html): token spans .hw / gap spans .hg, color in data-c */
+.hw[data-c],.hg[data-c]{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hw[data-c=y],.hg[data-c=y]{background:rgba(255,221,0,.5)}.hw[data-c=g],.hg[data-c=g]{background:rgba(70,215,115,.42)}.hw[data-c=p],.hg[data-c=p]{background:rgba(255,120,190,.42)}
+@media (prefers-color-scheme:dark){.hw[data-c=y],.hg[data-c=y]{background:rgba(255,214,0,.36)}.hw[data-c=g],.hg[data-c=g]{background:rgba(70,200,110,.36)}.hw[data-c=p],.hg[data-c=p]{background:rgba(255,110,180,.38)}}
+.hw.hlpv,.hg.hlpv{background:rgba(26,95,214,.22);box-shadow:inset 0 -2px 0 var(--acc)}
+.modebar.hlbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.hlw:not([hidden]){display:contents}
+.hlb{min-width:44px;min-height:44px;padding:0 8px;font-size:20px;line-height:1}
+.hlb.on{background:var(--acc);border-color:var(--acc)}
+.hlpal{display:flex;flex-wrap:wrap;align-items:center;gap:6px;width:100%}.hlpal[hidden]{display:none}
+.hlcs{display:inline-flex;gap:4px}
+.hlc{min-width:44px;min-height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.hlc i{display:block;width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.18)}
+.hlc.on{outline:3px solid var(--acc);outline-offset:-3px}
+.hl-y i{background:#ffdd00}.hl-g i{background:#46d773}.hl-p i{background:#ff78be}
+.hlclr{min-height:44px;font-size:14px}
+.hlhint{width:100%;font-size:12.5px;color:var(--tx2);line-height:1.35;padding-bottom:2px}
+.hlon .hlok .sent .t{cursor:text;touch-action:pan-y;touch-action:pan-y pinch-zoom}
+.hlon .hlok .sent .t .gw{text-decoration-color:transparent}
+/* ✏️ 필기 (templates/_hl.html PEN): word underlines in data-u, ink in svg.inkl over the article block (and side margins) */
+.penok{position:relative;overflow:visible}
+section.art,.pn-read{overflow:visible}
+svg.inkl{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hw[data-u],.hg[data-u]{text-decoration-line:underline;text-decoration-thickness:2.5px;text-underline-offset:.22em;text-decoration-skip-ink:none;-webkit-text-decoration-skip:none}
+.hw[data-u=r],.hg[data-u=r]{text-decoration-color:#e0322b}.hw[data-u=b],.hg[data-u=b]{text-decoration-color:#1a5fd6}.hw[data-u=k],.hg[data-u=k]{text-decoration-color:#222}
+@media (prefers-color-scheme:dark){.hw[data-u=r],.hg[data-u=r]{text-decoration-color:#ff6b62}.hw[data-u=b],.hg[data-u=b]{text-decoration-color:#7fb0ff}.hw[data-u=k],.hg[data-u=k]{text-decoration-color:#e8e8e8}}
+.pc-r i{background:#e0322b}.pc-b i{background:#1a5fd6}.pc-k i{background:#222}
+@media (prefers-color-scheme:dark){.pc-r i{background:#ff6b62}.pc-b i{background:#7fb0ff}.pc-k i{background:#e8e8e8}}
+.pent{min-height:44px;min-width:52px;font-size:14px;padding:0 10px}.pent.on{outline:3px solid var(--acc);outline-offset:-3px;font-weight:700}
+.penclr:disabled,.penu:disabled{opacity:.45}
+.penok .sent .t{touch-action:pan-y pinch-zoom;-webkit-touch-callout:none}
+.penon .penok .sent .t{cursor:crosshair}
+.penon .penok .sent .t .gw{text-decoration-color:transparent}
+.pendrawing,.pendrawing *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;touch-action:none!important}
+/* iPadOS Scribble intercepts Pencil on selectable text; disable selection on the article on iOS */
+@supports (-webkit-touch-callout: none){.penok,.penok *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}}
+.pentoast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(8px);z-index:80;padding:8px 16px;border-radius:999px;background:rgba(20,20,20,.86);color:#fff;font-size:15px;font-weight:700;letter-spacing:.02em;opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease}
+.pentoast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (prefers-color-scheme:dark){.pentoast{background:rgba(240,240,240,.92);color:#111}}
+.sn{color:inherit}
+.apt{position:absolute;margin-top:calc(37px*var(--fs,1));font-size:calc(11px*var(--fs,1));line-height:1.15;font-weight:700;color:var(--c);white-space:nowrap;letter-spacing:-.01em;background:var(--card);padding:0 2px 0 0;border-radius:3px;pointer-events:none;user-select:none;-webkit-user-select:none}
+.sent.anl .t>div:first-child{line-height:2.4;position:relative}
+.anote{margin:6px 0 2px;padding:6px 10px;border-left:3px solid var(--acc);background:var(--accs);border-radius:0 8px 8px 0;font-size:calc(14px*var(--fs,1));line-height:1.5;color:var(--tx)}.anote div+div{margin-top:3px}
+.anleg{display:flex;flex-wrap:wrap;gap:4px 10px;margin:4px 0 8px;font-size:12px;color:var(--tx2)}.anleg span{display:inline-flex;align-items:center;gap:4px}.anleg i{display:inline-block;width:14px;height:3px;background:var(--c);border-radius:2px}
+
+/* no accidental text selection on study chrome / 직해 (Apple Pencil and finger taps on iPad Safari otherwise leave a stuck highlight + 복사하기 menu) */
+button, nav.toc a, .artsw, .tabs, .seg, .modebar, .sbar, .ctl, .chip, .anleg, .cvbt, .cvav, .gw, .dw{
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.ko,.sen-ko,.anote,.cvk,.exk,.jiklines,.jiklines *{
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+</style>
+<style>
+.sbar .wtitle{display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.sbar .wtitle .back{flex:0 0 auto;padding:4px 10px;font-size:14px;text-decoration:none}
+.sbar .wtitle .wt{flex:1;min-width:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbar .wtitle .pc{font-size:12px;font-weight:700;padding:0 6px;border-radius:999px;background:rgba(127,127,127,.16);margin-left:4px}
+.sbar .wtitle .gear{flex:0 0 auto;padding:4px 10px;font-size:17px}
+#tabs button{white-space:nowrap;padding-left:2px;padding-right:2px;font-size:calc(14px*min(var(--fs,1),1.15));letter-spacing:-.2px}
+.tabs .ck{color:var(--ok);margin-left:2px}
+.pv[hidden]{display:none}
+.srcline{font-size:13px;color:var(--tx2);margin:2px 0 8px}
+.fullp{display:flex;align-items:center;gap:8px;margin:6px 0 4px}.fullp .bar{flex:1;margin:0}
+.rqi .row{margin:4px 0}
+.rqi .row:first-child{flex-wrap:nowrap;align-items:flex-start;gap:8px}.rqi .row:first-child b{flex:1;min-width:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="date" id="mdate"></div>
+  <h1>🔁 토요일 복습</h1>
+  <p>새 기사 대신, 이번 주 기사 하나를 다시 읽고(직해·문장 분석·단어 뜻 그대로), 이번 주 표현을 퀴즈로 확인하고, 영작과 말하기로 마무리해요.</p>
+</header>
+<div class="sbar stk" id="sbar">
+  <div class="wtitle"><a class="back" href="../index.html" role="button">← 목록</a><span class="wt" id="wt"></span><button class="gear" id="gear" aria-label="설정">⚙️</button></div>
+  <div class="pbar" id="pbar" role="progressbar" aria-label="복습 진도" aria-valuemin="0" aria-valuemax="3"><i></i></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+</div>
+<section class="art pv" id="pv-read" data-pn="read">
+  <div class="kicker" id="kick"></div><h2 id="hl"></h2><div class="sub" id="khl"></div>
+  <div id="hero"></div>
+  <div class="modebar" id="mbar-a1"><span class="seg" id="mode-a1"></span></div>
+  <div class="fullp"><button class="pri" id="fullb">▶ 기사 전체 듣기</button><div class="bar"><i id="fulli"></i></div><span class="time" id="fullt"></span></div>
+  <div id="lines-a1"></div>
+  <a class="card" id="srcday"></a>
+  <a class="card" id="srccard" target="_blank" rel="noopener"></a>
+</section>
+<section class="box pv" id="pv-quiz" hidden>
+  <h3 style="border:0;margin-top:0;padding-top:0">📝 이번 주 복습 퀴즈</h3>
+  <div class="note">⭐ 저장했거나 틀렸던 표현이 먼저, 그다음 이번 주 핵심 표현이에요. 고르면 바로 정답이 나와요.</div>
+  <div id="quizbox"></div>
+</section>
+<section class="box pv" id="pv-out" hidden>
+  <h3 style="border:0;margin-top:0;padding-top:0">✍️ 영작 · 🎤 말하기</h3>
+  <div id="wmbox"></div>
+  <div id="spbox"></div>
+</section>
+<section class="box pv" id="pv-rq" hidden>
+  <h3 style="border:0;margin-top:0;padding-top:0">🔁 간격 복습</h3>
+  <div class="note" id="rqnote"></div>
+  <div id="rqbox"></div>
+</section>
+<section class="box">
+  <div class="toplinks"><a class="card" href="../index.html"><b>📚 전체 학습 목록</b></a><a class="card" href="../wordbook.html"><b>⭐ 나만의 단어장</b><small id="wbcount"></small></a></div>
+</section>
+<p class="note">음성: Microsoft Edge 신경망 음성(영어 Ava·Andrew, 한국어 SunHi)으로 미리 만든 mp3입니다. 기사 음성은 원래 날짜의 파일을 그대로 써요.</p>
+</div>
+<div id="sheetbg"></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-label="설정"></div>
+<audio id="clip" preload="none" playsinline></audio>
+<script>
+/* 🖍️ 형광펜 (원문 · 직해 영어): no native text selection (study text is user-select:none for the iPad Pencil fix).
+   Words are wrapped as .hw[data-t] (token index within the sentence, same for 원문 and 직해 because the token regex
+   never matches the ' / ' chunk marks), spaces/punctuation between tokens n and n+1 as .hg[data-g=n].
+   Saved per date + article + sentence + token: localStorage ea-hl-v1 = {date:{"a1-3":{"5":"y"}}}.
+   Mode on: tap word = toggle, drag word→word = range (Pencil/mouse at once; finger: sideways drag or hold ~0.3 s). */
+const HL=(function(){
+  const KEY="ea-hl-v1", CKEY="ea-hl-color-v1", COLORS=[["y","노랑"],["g","초록"],["p","분홍"]];
+  const TOK=/[\p{L}\p{N}]+(?:['’.\-][\p{L}\p{N}]+)*/gu;
+  let cfg=null, on=false, drag=null, suppress=0;
+  const lsG=k=>{ try{ return localStorage.getItem(k); }catch(e){ return null; } }, lsS=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
+  function all(){ try{ const o=JSON.parse(lsG(KEY)||"{}"); return o&&typeof o==="object"&&!Array.isArray(o)?o:{}; }catch(e){ return {}; } }
+  function color(){ const c=lsG(CKEY); return COLORS.some(x=>x[0]===c)?c:"y"; }
+  function sentMap(o,sc,i,make){ const d=o[sc.d]||(make?(o[sc.d]={}):null); if(!d) return {}; const k=sc.a+"-"+i; return d[k]||(make?(d[k]={}):{}); }
+  function tidy(o){ Object.keys(o).forEach(d=>{ Object.keys(o[d]).forEach(k=>{ if(!Object.keys(o[d][k]).length) delete o[d][k]; }); if(!Object.keys(o[d]).length) delete o[d]; }); return o; }
+  function save(o){ lsS(KEY,JSON.stringify(tidy(o))); }
+  const sIdx=se=>{ const m=se.id&&se.id.match(/-(\d+)$/); return m?+m[1]:-1; };
+  /* wrap the English text of one sentence (.t > div:first-child, minus the 'N. ' number and the role tags) */
+  function wrapSent(se){ const host=se.querySelector(".t > div"); if(!host||host.classList.contains("eo-t")||host.dataset.hl) return; host.dataset.hl="1";
+    const nodes=[], tw=document.createTreeWalker(host,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentNode.closest(".apt,.sn")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+    let n, full=""; while((n=tw.nextNode())){ nodes.push([n,full.length]); full+=n.nodeValue; }
+    const toks=[]; full.replace(TOK,(m,off)=>{ toks.push([off,off+m.length]); return m; }); if(!toks.length) return;
+    nodes.forEach(([node,base])=>{ const s=node.nodeValue, end=base+s.length; let p=base; const frag=document.createDocumentFragment(); let any=false;
+      const push=(a,b,cls,attr,val)=>{ if(b<=a) return; const txt=s.slice(a-base,b-base); if(!cls){ frag.appendChild(document.createTextNode(txt)); return; }
+        const sp=document.createElement("span"); sp.className=cls; sp.dataset[attr]=val; sp.textContent=txt; frag.appendChild(sp); any=true; };
+      for(let t=0;t<toks.length&&p<end;t++){ const [a,b]=toks[t];
+        if(b<=p) continue; if(a>=end){ push(p,end,t>0?"hg":"",t>0?"g":"",t-1); p=end; break; }
+        if(a>p) push(p,a,t>0?"hg":"",t>0?"g":"",t-1);
+        const ta=Math.max(a,p), tb=Math.min(b,end); push(ta,tb,"hw","t",t); p=tb; }
+      if(p<end) push(p,end,"",""); if(any) node.parentNode.replaceChild(frag,node); }); }
+  function paint(aid){ const box=cfg.box(aid); if(!box) return; const sc=cfg.scope(aid), o=all();
+    box.querySelectorAll(".sent").forEach(se=>{ const i=sIdx(se); if(i<0) return; const M=sentMap(o,sc,i,false);
+      se.querySelectorAll(".hw").forEach(w=>{ const c=M[w.dataset.t]; if(c) w.dataset.c=c; else delete w.dataset.c; });
+      se.querySelectorAll(".hg").forEach(g=>{ const k=+g.dataset.g, c=M[k]; if(c&&M[k+1]===c) g.dataset.c=c; else delete g.dataset.c; }); });
+    if(typeof PEN!=="undefined") PEN.paint(aid);
+    const n=count(aid), b=cfg.bar(aid); if(b){ const x=b.querySelector(".hlclr"); if(x){ x.disabled=!n; x.textContent=n?`🗑 모두 지우기 (${n})`:"🗑 모두 지우기"; } } }
+  function count(aid){ const sc=cfg.scope(aid), d=all()[sc.d]||{}; let n=0; Object.keys(d).forEach(k=>{ if(k.startsWith(sc.a+"-")) n+=Object.keys(d[k]).length; }); return n; }
+  function barHTML(aid){ const c=color();
+    return `<button class="hlb${on?" on":""}" aria-pressed="${on}" aria-label="형광펜" title="형광펜" onclick="HL.toggle()">🖍️</button>
+      <div class="hlpal"${on?"":" hidden"}><span class="hlcs">${COLORS.map(([k,l])=>`<button class="hlc hl-${k}${k===c?" on":""}" data-c="${k}" aria-label="${l}" aria-pressed="${k===c}" onclick="HL.setColor('${k}')"><i></i></button>`).join("")}</span>
+      <button class="hlclr" onclick="HL.clear('${aid}')">🗑 모두 지우기</button><div class="hlhint">단어 탭 = 칠하기 · 단어에서 단어로 끌기 = 범위 · 칠한 곳 탭 = 지우기</div></div>${typeof PEN!=="undefined"?PEN.bar(aid):""}`; }
+  function draw(aid,mode){ const box=cfg.box(aid); if(!box) return; const ok=mode==="en"||mode==="jik";
+    const b=cfg.bar(aid); if(b){ let w=b.querySelector(".hlw"); if(!w){ w=document.createElement("span"); w.className="hlw"; b.appendChild(w); b.classList.add("hlbar"); } w.hidden=!ok; w.innerHTML=barHTML(aid); }
+    box.classList.toggle("hlok",ok); if(ok){ box.querySelectorAll(".sent").forEach(wrapSent); paint(aid); } if(typeof PEN!=="undefined") PEN.draw(aid,mode,ok); }
+  function redrawBars(){ cfg.aids().forEach(aid=>{ const b=cfg.bar(aid), w=b&&b.querySelector(".hlw"); if(w) w.innerHTML=barHTML(aid); paint(aid); }); }
+  function toggle(){ on=!on; if(on&&typeof PEN!=="undefined"&&PEN.on) PEN.off(true); document.documentElement.classList.toggle("hlon",on); if(on&&cfg.onStart) cfg.onStart();
+    if(on) document.addEventListener("touchmove",tmove,{passive:false}); else document.removeEventListener("touchmove",tmove,{passive:false});
+    redrawBars(); }
+  function setColor(c){ lsS(CKEY,c); redrawBars(); }
+  function clear(aid){ const n=count(aid); if(!n||!confirm(`이 기사의 하이라이트 ${n}개를 모두 지울까요?`)) return;
+    const sc=cfg.scope(aid), o=all(), d=o[sc.d]||{}; Object.keys(d).forEach(k=>{ if(k.startsWith(sc.a+"-")) delete d[k]; }); save(o); paint(aid); }
+  /* ---- input ---- */
+  const aidOf=el=>{ const box=el&&el.closest&&el.closest(".hlok"); return box?cfg.aids().find(a=>cfg.box(a)===box):null; };
+  const keyOf=w=>[sIdx(w.closest(".sent")),+w.dataset.t];
+  function order(box){ const L=[], seen=new Set(); box.querySelectorAll(".hw").forEach(w=>{ const [s,t]=keyOf(w), k=s+":"+t; if(!seen.has(k)){ seen.add(k); L.push(k); } }); return L; }
+  function rangeKeys(d){ const a=d.L.indexOf(d.k0), b=d.L.indexOf(d.k1); if(a<0||b<0) return [d.k0]; return d.L.slice(Math.min(a,b),Math.max(a,b)+1); }
+  function preview(d){ const box=cfg.box(d.aid), S=new Set(rangeKeys(d));
+    box.querySelectorAll(".hw").forEach(w=>{ const [s,t]=keyOf(w); w.classList.toggle("hlpv",S.has(s+":"+t)); });
+    box.querySelectorAll(".hg").forEach(g=>{ const s=sIdx(g.closest(".sent")), k=+g.dataset.g; g.classList.toggle("hlpv",S.has(s+":"+k)&&S.has(s+":"+(k+1))); }); }
+  function unpreview(aid){ const box=cfg.box(aid); if(box) box.querySelectorAll(".hlpv").forEach(x=>x.classList.remove("hlpv")); }
+  function commit(d,tap){ const sc=cfg.scope(d.aid), o=all(), c=color(); const [s0,t0]=d.k0.split(":").map(Number);
+    if(tap){ const M=sentMap(o,sc,s0,true), cur=M[t0];
+      if(cur){ let a=t0,b=t0; while(M[a-1]===cur) a--; while(M[b+1]===cur) b++; for(let t=a;t<=b;t++) delete M[t]; } else M[t0]=c; }
+    else { const R=rangeKeys(d).map(k=>k.split(":").map(Number)); const allSame=R.every(([s,t])=>sentMap(o,sc,s,false)[t]===c);
+      R.forEach(([s,t])=>{ const M=sentMap(o,sc,s,true); if(allSame) delete M[t]; else M[t]=c; }); }
+    save(o); paint(d.aid); }
+  function startActive(d){ d.active=true; if(d.timer){ clearTimeout(d.timer); d.timer=0; } preview(d); }
+  document.addEventListener("pointerdown",e=>{ if(!on||e.isPrimary===false||(e.button&&e.button!==0)) return; const w=e.target.closest&&e.target.closest(".hw"); const aid=w&&aidOf(w); if(!aid) return;
+    const [s,t]=keyOf(w), d={id:e.pointerId,aid,x:e.clientX,y:e.clientY,type:e.pointerType,k0:s+":"+t,k1:s+":"+t,L:order(cfg.box(aid)),active:false,dead:false,timer:0};
+    drag=d; if(d.type!=="touch") startActive(d); else d.timer=setTimeout(()=>{ if(drag===d&&!d.dead) startActive(d); },300); });
+  function moveTo(d,x,y){ const el=document.elementFromPoint(x,y), w=el&&el.closest&&el.closest(".hw"); if(!w||aidOf(w)!==d.aid) return; const [s,t]=keyOf(w), k=s+":"+t; if(k!==d.k1){ d.k1=k; preview(d); } }
+  function decide(d,x,y,stylus){ if(d.active||d.dead) return; const dx=x-d.x, dy=y-d.y; if(Math.hypot(dx,dy)<8) return;
+    if(stylus||Math.abs(dx)>Math.abs(dy)) startActive(d); else { d.dead=true; if(d.timer){ clearTimeout(d.timer); d.timer=0; } } }
+  document.addEventListener("pointermove",e=>{ const d=drag; if(!d||e.pointerId!==d.id) return; decide(d,e.clientX,e.clientY,d.type==="pen"); if(d.active) moveTo(d,e.clientX,e.clientY); });
+  function tmove(e){ const d=drag; if(!d||d.dead) return; const t=e.touches&&e.touches[0]; if(!t) return;
+    decide(d,t.clientX,t.clientY,d.type==="pen"||t.touchType==="stylus"); if(d.active){ if(e.cancelable) e.preventDefault(); moveTo(d,t.clientX,t.clientY); } }
+  document.addEventListener("pointerup",e=>{ const d=drag; if(!d||e.pointerId!==d.id) return; drag=null; if(d.timer) clearTimeout(d.timer);
+    const far=Math.hypot(e.clientX-d.x,e.clientY-d.y)>=10; unpreview(d.aid);
+    if(d.dead) return; if(!far&&d.k0===d.k1) commit(d,true); else if(d.active) commit(d,false); suppress=Date.now(); });
+  document.addEventListener("pointercancel",e=>{ const d=drag; if(!d||e.pointerId!==d.id) return; drag=null; if(d.timer) clearTimeout(d.timer); unpreview(d.aid); });
+  /* while the pen is on, a tap on the text never opens the word popup (capture phase, before the page's own click handler) */
+  document.addEventListener("click",e=>{ if(!on) return; const inText=e.target.closest&&e.target.closest(".hlok .sent .t");
+    if(inText||Date.now()-suppress<500){ if(inText){ e.stopPropagation(); e.preventDefault(); } } },true);
+  document.addEventListener("contextmenu",e=>{ if(on&&e.target.closest&&e.target.closest(".hlok .sent .t")) e.preventDefault(); });
+  function off(){ if(on) toggle(); }
+  return {init(c){ cfg=c; }, draw, toggle, off, setColor, clear, redrawBars, get on(){ return on; }, get cfg(){ return cfg; }, sIdx};
+})();
+/* ✏️ 필기 (원문 · 직해, Apple Pencil) — pen-margin-v1:
+   pointerType 'pen' always writes freehand ink (필기) by default, even when the ✏️ tool panel is closed. Finger (touch) never draws — it scrolls and can tap words (including in the side margins).
+   Mouse draws only while the tool panel is open (desktop). If the highlighter is on, the pencil highlights instead (same as before).
+   Default tool is 필기 (free ink over the article, not snapped to words). 밑줄 is used only if the user picks it in the tool panel; the choice is saved in ea-pen-tool-v1.
+   Two quick pencil-tip taps (short, little movement, within ~350ms and ~25px) toggle 필기/밑줄 ↔ 지우개 without leaving ink or erasing; last drawing tool is saved in ea-pen-draw-tool-v1.
+   iPad: draw from PointerEvent (pen) AND TouchEvent (touchType===stylus); preventDefault stylus touchstart/move in capture so .wrap does not pointercancel the stroke as a pan. ?pendebug=1 logs event types.
+   Tab swipe (#arts) ignores pointerType==='pen' / touchType==='stylus' and any gesture while a stroke is active or within ~400ms after one ends (PEN.blockSwipe). A pen stroke that moved >12px does not click a tab button (PEN.blockPenClick); a short deliberate pen tap on a tab still works.
+   Side margins (the empty space left/right of the 720px column): Pencil ink works there too; coordinates stay relative to the article block's left edge (x may be <0 or >1) so strokes stay anchored when scrolling or rotating. The ink SVG extends to the .wrap edges. Finger drags in the margins still scroll. The eraser hits margin ink. Strokes are not started in the sticky header / mini-player band.
+   Tools: 밑줄 = a roughly horizontal stroke under words becomes a word-anchored CSS underline (ea-ul-v1 = {date:{"a1-3":{"5":"r"}}}, same
+   token keys as the highlighter, so it survives font size / rotation); 필기 = free ink in an SVG overlay per article + mode
+   (ea-ink-v1 = {date:{"a1:en":[{c,w,p:[[x,y],…]}]}}, x/y divided by the article block width); 지우개 = touch a stroke/underline to erase it.
+   ↶ undoes this session's changes; 🗑 clears the article (underlines + ink in 원문/직해) after a confirm. Saturday pages save under the source article. */
+const PEN=(function(){
+  const UK="ea-ul-v1", IK="ea-ink-v1", CK="ea-pen-color-v1", TK="ea-pen-tool-v1", DK="ea-pen-draw-tool-v1";
+  const COLORS=[["r","빨강","#e0322b","#ff6b62"],["b","파랑","#1a5fd6","#7fb0ff"],["k","검정","#222","#e8e8e8"]], TOOLS=[["ink","필기"],["ul","밑줄"],["er","지우개"]];
+  let on=false, cur=null, undo=[], suppress=0; const modes={};
+  const lsG=k=>{ try{ return localStorage.getItem(k); }catch(e){ return null; } }, lsS=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
+  const load=k=>{ try{ const o=JSON.parse(lsG(k)||"{}"); return o&&typeof o==="object"&&!Array.isArray(o)?o:{}; }catch(e){ return {}; } };
+  const color=()=>{ const c=lsG(CK); return COLORS.some(x=>x[0]===c)?c:"r"; }, tool=()=>{ const t=lsG(TK); return TOOLS.some(x=>x[0]===t)?t:"ink"; };
+  const dark=()=>window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches;
+  const hex=c=>{ const x=COLORS.find(k=>k[0]===c)||COLORS[0]; return dark()?x[3]:x[2]; };
+  const cfg=()=>HL.cfg, box=aid=>cfg().box(aid), sc=aid=>cfg().scope(aid);
+  function tidy(o){ Object.keys(o).forEach(d=>{ Object.keys(o[d]).forEach(k=>{ const v=o[d][k]; if(Array.isArray(v)?!v.length:!Object.keys(v).length) delete o[d][k]; }); if(!Object.keys(o[d]).length) delete o[d]; }); return o; }
+  const saveU=o=>lsS(UK,JSON.stringify(tidy(o))), saveI=o=>lsS(IK,JSON.stringify(tidy(o)));
+  const inkKey=aid=>sc(aid).a+":"+(modes[aid]==="jik"?"jik":"en");
+  function snap(aid){ const s=sc(aid), U=load(UK)[s.d]||{}, I=load(IK)[s.d]||{}, u={}, i={};
+    Object.keys(U).forEach(k=>{ if(k.startsWith(s.a+"-")) u[k]=U[k]; }); Object.keys(I).forEach(k=>{ if(k.startsWith(s.a+":")) i[k]=I[k]; }); return JSON.stringify({u,i}); }
+  function restore(aid,js){ const s=sc(aid), v=JSON.parse(js), U=load(UK), I=load(IK); const du=U[s.d]||(U[s.d]={}), di=I[s.d]||(I[s.d]={});
+    Object.keys(du).forEach(k=>{ if(k.startsWith(s.a+"-")) delete du[k]; }); Object.keys(di).forEach(k=>{ if(k.startsWith(s.a+":")) delete di[k]; });
+    Object.assign(du,v.u); Object.assign(di,v.i); saveU(U); saveI(I); }
+  function push(aid){ undo.push([aid,snap(aid)]); if(undo.length>60) undo.shift(); }
+  function count(aid){ const s=sc(aid), U=load(UK)[s.d]||{}, I=load(IK)[s.d]||{}; let n=0;
+    Object.keys(U).forEach(k=>{ if(k.startsWith(s.a+"-")) n+=Object.keys(U[k]).length; }); Object.keys(I).forEach(k=>{ if(k.startsWith(s.a+":")) n+=I[k].length; }); return n; }
+  /* ---- render ---- */
+  function paint(aid){ const b=box(aid); if(!b) return; const s=sc(aid), d=load(UK)[s.d]||{};
+    b.querySelectorAll(".sent").forEach(se=>{ const i=HL.sIdx(se); if(i<0) return; const M=d[s.a+"-"+i]||{};
+      se.querySelectorAll(".hw").forEach(w=>{ const c=M[w.dataset.t]; if(c) w.dataset.u=c; else delete w.dataset.u; });
+      se.querySelectorAll(".hg").forEach(g=>{ const k=+g.dataset.g, c=M[k]; if(c&&M[k+1]===c) g.dataset.u=c; else delete g.dataset.u; }); }); }
+  function svgOf(aid){ const b=box(aid); return b&&b.querySelector(":scope > svg.inkl"); }
+  function pathD(p,W){ if(!p.length) return ""; const P=p.map(([x,y])=>[x*W,y*W]); if(P.length<3) return "M"+P.map(q=>q[0].toFixed(1)+" "+q[1].toFixed(1)).join(" L")+(P.length===1?" l.1 0":"");
+    let d="M"+P[0][0].toFixed(1)+" "+P[0][1].toFixed(1); for(let i=1;i<P.length-1;i++){ const mx=(P[i][0]+P[i+1][0])/2, my=(P[i][1]+P[i+1][1])/2; d+=` Q${P[i][0].toFixed(1)} ${P[i][1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`; }
+    const L=P[P.length-1]; return d+` L${L[0].toFixed(1)} ${L[1].toFixed(1)}`; }
+  function inkFrame(b){ const W=b.clientWidth||1, H=b.scrollHeight||1, r=b.getBoundingClientRect();
+    const wrap=document.querySelector(".wrap"), wr=wrap?wrap.getBoundingClientRect():{left:0,right:window.innerWidth};
+    const left=Math.max(0,Math.round(r.left-wr.left)), right=Math.max(0,Math.round(wr.right-r.right));
+    return {W,H,left,right,svgW:W+left+right}; }
+  function render(aid){ const b=box(aid), svg=svgOf(aid); if(!b||!svg) return; const {W,H,left,svgW}=inkFrame(b);
+    svg.setAttribute("viewBox",`${-left} 0 ${svgW} ${H}`); svg.setAttribute("width",svgW); svg.setAttribute("height",H);
+    svg.style.left=(-left)+"px"; svg.style.width=svgW+"px";
+    const L=(load(IK)[sc(aid).d]||{})[inkKey(aid)]||[];
+    svg.innerHTML=L.map(s=>`<path d="${pathD(s.p,W)}" stroke="${hex(s.c)}" stroke-width="${(s.w*W).toFixed(2)}"/>`).join("")+`<path class="inkcur"/>`; }
+  const ro=window.ResizeObserver?new ResizeObserver(es=>es.forEach(e=>{ if(!cfg()) return; const aid=cfg().aids().find(a=>box(a)===e.target); if(aid) render(aid); })):null;
+  const renderAll=()=>{ if(!cfg()) return; cfg().aids().forEach(a=>{ if(svgOf(a)) render(a); }); };
+  addEventListener("resize",renderAll); addEventListener("orientationchange",renderAll);
+  function draw(aid,mode,ok){ modes[aid]=mode; const b=box(aid); if(!b) return; let svg=svgOf(aid);
+    b.classList.toggle("penok",ok); if(!ok){ if(svg) svg.remove(); return; }
+    if(!svg){ svg=document.createElementNS("http://www.w3.org/2000/svg","svg"); svg.setAttribute("class","inkl"); svg.setAttribute("aria-hidden","true"); b.appendChild(svg); }
+    if(ro&&!b.dataset.inkro){ b.dataset.inkro="1"; ro.observe(b); } paint(aid); render(aid); }
+  function bar(aid){ const c=color(), t=tool(), n=count(aid);
+    return `<button class="hlb penb${on?" on":""}" aria-pressed="${on}" aria-label="필기 도구" title="필기 도구 — 펜슬은 바로 필기, 손가락은 스크롤" onclick="PEN.toggle()">✏️</button>
+      <div class="hlpal penpal"${on?"":" hidden"}><span class="hlcs pents">${TOOLS.map(([k,l])=>`<button class="pent${k===t?" on":""}" aria-pressed="${k===t}" onclick="PEN.setTool('${k}')">${l}</button>`).join("")}</span>
+      <span class="hlcs">${COLORS.map(([k,l])=>`<button class="hlc pc-${k}${k===c?" on":""}" aria-label="${l}" aria-pressed="${k===c}" onclick="PEN.setColor('${k}')"><i></i></button>`).join("")}</span>
+      <button class="hlclr penu" onclick="PEN.undo()"${undo.some(u=>u[0]===aid)?"":" disabled"} aria-label="실행 취소">↶ 취소</button>
+      <button class="hlclr penclr" onclick="PEN.clear('${aid}')"${n?"":" disabled"}>🗑 모두 지우기${n?` (${n})`:""}</button>
+      <div class="hlhint">펜슬은 바로 자유롭게 필기 · 두 번 탭하면 지우개/필기 전환 · 손가락은 스크롤·단어 탭 · 밑줄은 ✏️에서 고르면 유지돼요</div></div>`; }
+  const redraw=()=>HL.redrawBars();
+  function toggle(){ on=!on; if(on&&HL.on) HL.off(); document.documentElement.classList.toggle("penon",on); if(on&&cfg().onStart) cfg().onStart(); redraw(); }
+  function off(quiet){ if(!on) return; on=false; document.documentElement.classList.remove("penon"); if(!quiet) redraw(); }
+  function setColor(c){ lsS(CK,c); redraw(); }
+  const lastDraw=()=>{ const t=lsG(DK); return t==="ul"||t==="ink"?t:"ink"; };
+  function setTool(t){ if(!TOOLS.some(x=>x[0]===t)) return; lsS(TK,t); if(t==="ink"||t==="ul") lsS(DK,t); redraw(); }
+  function toast(msg){ let el=document.getElementById("pen-toast"); if(!el){ el=document.createElement("div"); el.id="pen-toast"; el.className="pentoast"; el.setAttribute("role","status"); document.body.appendChild(el); }
+    el.textContent=msg; el.classList.add("on"); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove("on"),1000); }
+  const toolLabel=t=>t==="er"?"지우개":t==="ul"?"밑줄":"필기";
+  function toggleErase(){ const next=tool()==="er"?lastDraw():"er"; setTool(next); toast(toolLabel(next)); }
+  function doUndo(){ const u=undo.pop(); if(!u) return; restore(u[0],u[1]); paint(u[0]); render(u[0]); redraw(); }
+  function clear(aid){ const n=count(aid); if(!n||!confirm(`이 기사의 밑줄·필기 ${n}개를 모두 지울까요? (↶ 실행 취소로 되돌릴 수 있어요)`)) return;
+    push(aid); restore(aid,JSON.stringify({u:{},i:{}})); paint(aid); render(aid); redraw(); }
+  /* ---- input ---- */
+  const aidOf=el=>{ const b=el&&el.closest&&el.closest(".penok"); return b?cfg().aids().find(a=>box(a)===b):null; };
+  const rel=(b,x,y)=>{ const r=b.getBoundingClientRect(); return [x-r.left,y-r.top]; };
+  function inChromeBand(y){ for(const id of ["sbar","mini"]){ const el=document.getElementById(id); if(!el) continue; const r=el.getBoundingClientRect(); if(r.height>2&&y>=r.top&&y<=r.bottom) return true; } return false; }
+  /* words under client points: per point, the word whose box (x ± pad.x, y from top+h·top to bottom+h·bot) holds it, nearest to its baseline */
+  function wordsAt(b,pts,pad){ const hit=new Map(); const R=[...b.querySelectorAll(".hw")].map(w=>[w,[...w.getClientRects()]]);
+    pts.forEach(([x,y])=>{ let best=null, bd=1e9; R.forEach(([w,rs])=>rs.forEach(r=>{ if(x>=r.left-pad.x&&x<=r.right+pad.x&&y>=r.top+r.height*pad.top&&y<=r.bottom+r.height*pad.bot){ const dd=Math.abs(y-r.bottom); if(dd<bd){ bd=dd; best=w; } } }));
+      if(best){ const s=HL.sIdx(best.closest(".sent")); if(s>=0) hit.set(s+":"+best.dataset.t,[s,+best.dataset.t]); } }); return [...hit.values()]; }
+  function setCur(aid,p,c,w){ const svg=svgOf(aid), el=svg&&svg.querySelector(".inkcur"); if(!el) return; const W=box(aid).clientWidth||1;
+    el.setAttribute("d",pathD(p.map(([x,y])=>[x/W,y/W]),W)); el.setAttribute("stroke",c); el.setAttribute("stroke-width",w); el.setAttribute("stroke-opacity",tool()==="ul"?".55":"1"); }
+  function erase(d,x,y){ const b=box(d.aid), [rx,ry]=rel(b,x,y), W=b.clientWidth||1, s=sc(d.aid), I=load(IK), L=(I[s.d]||{})[inkKey(d.aid)]||[];
+    const keep=L.filter(st=>!st.p.some(([px,py])=>Math.hypot(px*W-rx,py*W-ry)<14)); let ch=keep.length!==L.length;
+    if(ch){ if(!d.pushed){ push(d.aid); d.pushed=1; } I[s.d][inkKey(d.aid)]=keep; saveI(I); render(d.aid); }
+    const hits=wordsAt(b,[[x,y]],{x:2,top:0,bot:.55}); if(hits.length){ const U=load(UK); let any=false;
+      hits.forEach(([si,t])=>{ const M=(U[s.d]||{})[s.a+"-"+si]; if(M&&M[t]){ if(!d.pushed){ push(d.aid); d.pushed=1; } let a=t,z=t; const c=M[t]; while(M[a-1]===c) a--; while(M[z+1]===c) z++; for(let k=a;k<=z;k++) delete M[k]; any=true; } });
+      if(any){ saveU(U); paint(d.aid); } } }
+  function finishUL(d){ const b=box(d.aid), s=sc(d.aid), P=d.cp; if(!P.length) return;
+    const xs=P.map(p=>p[0]), ys=P.map(p=>p[1]), dx=Math.max(...xs)-Math.min(...xs), dy=Math.max(...ys)-Math.min(...ys);
+    if(dx<10&&dy<10){ /* tap on an underlined word = remove its run */
+      const h=wordsAt(b,[P[0]],{x:2,top:0,bot:.55}), U=load(UK); let any=false;
+      h.forEach(([si,t])=>{ const M=(U[s.d]||{})[s.a+"-"+si]; if(M&&M[t]){ if(!any) push(d.aid); any=true; const c=M[t]; let a=t,z=t; while(M[a-1]===c) a--; while(M[z+1]===c) z++; for(let k=a;k<=z;k++) delete M[k]; } });
+      if(any){ saveU(U); paint(d.aid); redraw(); } return; }
+    if(dy>Math.max(28,dx*.45)) return;   /* not a horizontal stroke: ignore */
+    const pts=[]; for(let i=0;i<P.length;i++){ pts.push(P[i]); if(i){ const [x0,y0]=P[i-1],[x1,y1]=P[i], n=Math.floor(Math.hypot(x1-x0,y1-y0)/4); for(let k=1;k<n;k++) pts.push([x0+(x1-x0)*k/n,y0+(y1-y0)*k/n]); } }
+    const h=wordsAt(b,pts,{x:0,top:.25,bot:.9}); if(!h.length) return; const c=color(), U=load(UK), dd=U[s.d]||(U[s.d]={});
+    push(d.aid); const all=h.every(([si,t])=>(dd[s.a+"-"+si]||{})[t]===c);
+    h.forEach(([si,t])=>{ const M=dd[s.a+"-"+si]||(dd[s.a+"-"+si]={}); if(all) delete M[t]; else M[t]=c; });
+    /* fill the gaps inside one sentence run so the underline is continuous */
+    if(!all){ const by={}; h.forEach(([si,t])=>(by[si]=by[si]||[]).push(t)); Object.keys(by).forEach(si=>{ const T=by[si], M=dd[s.a+"-"+si]; for(let t=Math.min(...T);t<=Math.max(...T);t++) if(!M[t]) M[t]=c; }); }
+    saveU(U); paint(d.aid); redraw(); }
+  function finishInk(d){ if(d.p.length<1) return; const b=box(d.aid), W=b.clientWidth||1, s=sc(d.aid), I=load(IK), di=I[s.d]||(I[s.d]={}), k=inkKey(d.aid);
+    const pr=d.pr.length?d.pr.reduce((a,v)=>a+v,0)/d.pr.length:.5, w=Math.max(1.2,Math.min(4.2,1.1+pr*3.2));
+    push(d.aid); (di[k]=di[k]||[]).push({c:color(),w:+(w/W).toFixed(5),p:d.p.map(([x,y])=>[+(x/W).toFixed(4),+(y/W).toFixed(4)])}); saveI(I); render(d.aid); redraw(); }
+  const isPen=e=>e.pointerType==="pen";
+  const draws=e=>isPen(e)||(on&&e.pointerType==="mouse"&&e.button===0);
+  const clrSel=()=>{ try{ const s=getSelection(); if(s) s.removeAllRanges(); }catch(_){} };
+  const setDraw=v=>document.documentElement.classList.toggle("pendrawing",!!v);
+  const DEBUG=(()=>{ try{ return new URLSearchParams(location.search).get("pendebug")==="1"; }catch(e){ return false; } })();
+  function pdbg(msg){ if(!DEBUG) return; let el=document.getElementById("pen-dbg");
+    if(!el){ el=document.createElement("div"); el.id="pen-dbg"; el.setAttribute("style","position:fixed;left:8px;top:calc(8px + env(safe-area-inset-top,0px));z-index:99;max-width:92%;font:11px/1.35 ui-monospace,monospace;background:rgba(0,0,0,.84);color:#7CFF9E;padding:8px 10px;border-radius:8px;white-space:pre-wrap;pointer-events:none"); document.body.appendChild(el); el._n=[]; }
+    el._n.push((Date.now()%100000)+" "+msg); if(el._n.length>14) el._n.shift(); el.textContent=el._n.join("\n"); }
+  let tap1=null; const TAP_MS=300, TAP_MOVE=12, DBL_MS=350, DBL_PX=25;
+  function becameStroke(d,x,y,now){ if(d.stroke) return false; if(Math.hypot(x-d.x0,y-d.y0)>=TAP_MOVE||now-d.t0>=TAP_MS){ d.stroke=true; return true; } return false; }
+  function noteTap(d,x,y){ const now=Date.now();
+    if(tap1&&now-tap1.t<=DBL_MS&&Math.hypot(x-tap1.x,y-tap1.y)<=DBL_PX&&tap1.aid===d.aid){ tap1=null; toggleErase(); pdbg("dbltap -> "+tool()); return true; }
+    tap1={t:now,x,y,aid:d.aid}; return false; }
+  const stylusTouch=e=>[...(e.changedTouches||[])].find(t=>t.touchType==="stylus")||[...(e.touches||[])].find(t=>t.touchType==="stylus");
+  function aidAt(el,x,y){
+    const hit=aidOf(el)||aidOf(document.elementFromPoint(x,y));
+    if(hit) return hit;
+    if(inChromeBand(y)||(typeof HL!=="undefined"&&HL.on)||!cfg()) return null;
+    let best=null, bd=1e9;
+    cfg().aids().forEach(a=>{
+      const b=box(a); if(!b||!b.classList.contains("penok")) return;
+      const art=b.closest("section.art"); if(art&&!art.classList.contains("cur")&&getComputedStyle(art).display==="none") return;
+      const r=b.getBoundingClientRect(); if(r.width<2||r.height<2||y<r.top||y>r.bottom) return;
+      const dx=x<r.left?r.left-x:x>r.right?x-r.right:0;
+      if(dx<bd){ bd=dx; best=a; }
+    });
+    return best; }
+  function startStroke(id,aid,cx,cy,pr,penLike,src){
+    if(typeof HL!=="undefined"&&HL.on) return false; if(cur) return false;
+    const b=box(aid), [x,y]=rel(b,cx,cy);
+    cur={id,aid,t:tool(),p:[[x,y]],cp:[[cx,cy]],pr:pr>0?[pr]:[],pushed:0,t0:Date.now(),x0:cx,y0:cy,stroke:false,pen:!!penLike,src};
+    try{ if(typeof id==="number") b.setPointerCapture(id); }catch(_){}
+    setDraw(1); clrSel(); try{ if(cfg()&&cfg().onStart) cfg().onStart(); }catch(_){}
+    pdbg("start "+src+" tool="+cur.t+" aid="+aid); return true; }
+  function moveStroke(cx,cy,pr){ const d=cur; if(!d) return; const b=box(d.aid);
+    const started=becameStroke(d,cx,cy,Date.now()); if(!d.stroke) return;
+    if(d.t==="er"){ erase(d,cx,cy); return; }
+    const [x,y]=rel(b,cx,cy), L=d.p[d.p.length-1]; if(!started&&Math.hypot(x-L[0],y-L[1])<1.2) return;
+    d.p.push([x,y]); d.cp.push([cx,cy]); if(pr>0) d.pr.push(pr);
+    setCur(d.aid,d.p,hex(color()),d.t==="ul"?3:Math.max(1.2,Math.min(4.2,1.1+(d.pr.length?d.pr[d.pr.length-1]:.5)*3.2))); }
+  let lastMoved=false;
+  const blockSwipe=()=>!!cur||Date.now()-suppress<400;
+  const blockPenClick=()=>lastMoved&&Date.now()-suppress<400;
+  function endStroke(cx,cy,cancel,why){ const d=cur; if(!d) return; lastMoved=!!d.stroke||Math.hypot(cx-d.x0,cy-d.y0)>=12; cur=null; setCur(d.aid,[],"none",0); suppress=Date.now(); setDraw(0); clrSel();
+    pdbg("end "+why+" cancel="+!!cancel+" stroke="+d.stroke+" n="+d.p.length+" tool="+d.t+" moved="+lastMoved);
+    if(cancel){ tap1=null; return; }
+    const tap=!d.stroke&&(Date.now()-d.t0)<TAP_MS&&Math.hypot(cx-d.x0,cy-d.y0)<TAP_MOVE;
+    if(tap&&d.pen){ noteTap(d,cx,cy); return; }
+    if(d.t==="ul") finishUL(d); else if(d.t==="ink") finishInk(d); else if(d.stroke) redraw(); }
+
+  document.addEventListener("pointerdown",e=>{ pdbg("pd type="+e.pointerType+" btn="+e.button);
+    if(!draws(e)){ if(aidOf(e.target)) pdbg("pd ignored type="+e.pointerType); return; }
+    if(typeof HL!=="undefined"&&HL.on) return; const aid=aidAt(e.target,e.clientX,e.clientY); if(!aid) return;
+    if(e.target.closest("button,a,input,textarea,select")) return;
+    if(e.cancelable) e.preventDefault();
+    startStroke(e.pointerId,aid,e.clientX,e.clientY,e.pressure,isPen(e),"pointer"); },{passive:false});
+  document.addEventListener("pointermove",e=>{ if(!cur) return;
+    if(cur.src==="pointer"&&e.pointerId!==cur.id&&e.pointerType!=="pen") return;
+    if(e.cancelable&&(isPen(e)||cur.pen)) e.preventDefault();
+    const evs=e.getCoalescedEvents?e.getCoalescedEvents():[]; (evs.length?evs:[e]).forEach(ev=>moveStroke(ev.clientX,ev.clientY,ev.pressure)); },{passive:false});
+  document.addEventListener("pointerup",e=>{ if(!cur) return;
+    if(cur.src==="pointer"&&e.pointerId!==cur.id&&e.pointerType!=="pen") return;
+    endStroke(e.clientX,e.clientY,false,"pointerup"); });
+  /* iOS Safari often pointercancel-s a Pencil stroke when .wrap starts a pan. Keep the stroke alive; touchend/pointerup will finish it. */
+  document.addEventListener("pointercancel",e=>{ pdbg("pcancel type="+e.pointerType+" pen="+(cur&&cur.pen));
+    if(!cur) return; if(isPen(e)||cur.pen) return; endStroke(e.clientX,e.clientY,true,"pointercancel"); });
+
+  /* Capture + non-passive: stop the Pencil being treated as a finger pan, and draw even if pointerType is not 'pen'. */
+  document.addEventListener("touchstart",e=>{ const t=stylusTouch(e);
+    if(!t){ if(DEBUG) pdbg("ts types="+[...(e.changedTouches||[])].map(x=>x.touchType||"?").join(",")); return; }
+    if(e.target.closest("button,a,input,textarea,select")) return;
+    const aid=aidAt(e.target,t.clientX,t.clientY); pdbg("ts stylus aid="+aid+" cancelable="+e.cancelable);
+    if(!aid) return; if(e.cancelable) e.preventDefault();
+    if(typeof HL!=="undefined"&&HL.on) return;
+    startStroke("stylus-"+t.identifier,aid,t.clientX,t.clientY,t.force,true,"touch"); },{passive:false,capture:true});
+  document.addEventListener("touchmove",e=>{ const t=stylusTouch(e); if(!t) return;
+    if((cur||aidAt(e.target,t.clientX,t.clientY))&&e.cancelable) e.preventDefault();
+    if(!cur) return;
+    [...(e.changedTouches||[])].filter(x=>x.touchType==="stylus").forEach(x=>moveStroke(x.clientX,x.clientY,x.force));
+    if(!(e.changedTouches||[]).length) moveStroke(t.clientX,t.clientY,t.force); },{passive:false,capture:true});
+  document.addEventListener("touchend",e=>{ const t=stylusTouch(e);
+    if(!cur||!cur.pen) return; if([...(e.touches||[])].some(x=>x.touchType==="stylus")) return;
+    if(e.cancelable) e.preventDefault();
+    const x=t?t.clientX:cur.cp[cur.cp.length-1][0], y=t?t.clientY:cur.cp[cur.cp.length-1][1];
+    endStroke(x,y,false,"touchend"); },{passive:false,capture:true});
+  document.addEventListener("touchcancel",e=>{ pdbg("tcancel"); if(!cur||!cur.pen) return;
+    const t=stylusTouch(e); endStroke(t?t.clientX:cur.x0,t?t.clientY:cur.y0,true,"touchcancel"); },{passive:false,capture:true});
+  document.addEventListener("click",e=>{
+    const tabBtn=e.target.closest&&e.target.closest("#tabs button,.artsw button,.tabs button");
+    if(blockPenClick()&&tabBtn){ e.stopPropagation(); e.preventDefault(); return; }
+    if(Date.now()-suppress<400&&aidOf(e.target)&&!e.target.closest("button,a")){ e.stopPropagation(); e.preventDefault(); } },true);
+  document.addEventListener("contextmenu",e=>{ if((cur||Date.now()-suppress<400)&&aidOf(e.target)) e.preventDefault(); });
+  if(window.matchMedia) try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>cfg()&&cfg().aids().forEach(render)); }catch(_){}
+  return {draw, paint, bar, toggle, off, setColor, setTool, clear, undo:doUndo, blockSwipe, blockPenClick, get on(){ return on; }};
+})();
+</script>
+
+<script src="../wb.js?v=b8c202a6b4"></script>
+<script src="../dict.js?v=7262349920"></script>
+<script src="../review.js?v=d058d6e290"></script>
+<script>
+const S = {"date": "2026-12-12", "label": "토요일 복습 (12/12)", "dateLine": "2026년 12월 12일 토요일 · 🔁 토요일 복습 · 기사 다시 읽기 + 퀴즈 10문항", "kicker": "12/9(수) 기사 1 · 팔란티어 요약 · 다시 읽기", "base": "../2026-12-09/", "src": {"date": "2026-12-09", "art": 1, "dlabel": "12/9(수) 기사 1", "url": "../2026-12-09/index.html#a1"}, "A": {"headline": "Palantir Set to Lead $1 Billion Round for Ukrainian Defense Startup", "koHeadline": "팔란티어, 우크라이나 방산 스타트업 10억 달러 투자 주도 예정", "pairs": [{"en": "Palantir Technologies is set to lead / a funding round of about $1 billion / for Mission Defense Partners, / a new defense startup / founded by Ukraine's former defense minister, Mykhailo Fedorov.", "ko": "팔란티어 테크놀로지스가 주도할 예정이다 / 약 10억 달러 규모의 투자 라운드를 / 미션 디펜스 파트너스(MDP)에 대한 / 이 신생 방산 스타트업은 / 미하일로 페도로프 전 우크라이나 국방장관이 세운 곳이다."}, {"en": "Forbes, which first reported the talks, / said Palantir would put in more than $100 million, / while the rest of the money would come from other investors.", "ko": "협상 소식을 처음 보도한 포브스는 / 팔란티어가 1억 달러 넘게 투자할 것이라고 전했다 / 나머지 자금은 다른 투자자들이 댈 예정이다."}, {"en": "If the deal is completed, / it would be the largest equity raise / ever announced by a Ukrainian-founded startup, / valuing the company at more than $5 billion.", "ko": "거래가 성사되면 / 사상 최대 규모의 지분 투자 유치가 된다 / 우크라이나인이 창업한 스타트업으로는 / 회사 가치는 50억 달러 이상으로 평가된다."}, {"en": "Fedorov, who set up the company / with former drone commander Pavlo Yelizarov / after leaving the government earlier this year, / wants to turn battle-tested Ukrainian technology into products for Western buyers.", "ko": "페도로프는 이 회사를 공동 창업했다 / 전 드론 부대 지휘관 파울로 옐리자로프와 함께 / 올해 초 정부를 떠난 뒤의 일이다 / 그는 실전에서 검증된 우크라이나 기술을 서방 고객용 제품으로 바꾸려 한다."}, {"en": "One of its top priorities is a cheap, all-weather missile / designed to shoot down Russian Shahed-type drones, / with a target cost of $20,000 to $25,000 each.", "ko": "이 회사의 최우선 과제 중 하나는 값싸고 날씨에 상관없이 쓰는 전천후 미사일이다 / 러시아의 샤헤드형 드론을 격추하도록 설계됐으며 / 목표 단가는 한 발에 2만에서 2만 5천 달러다."}, {"en": "Fedorov also plans to use some of the money / to buy Screentek, a drone maker / that Yelizarov founded / and that brought in about $180 million in revenue last year.", "ko": "페도로프는 자금 일부를 써서 / 드론 제조사 스크린텍을 인수할 계획이다 / 옐리자로프가 세웠고 / 지난해 약 1억 8천만 달러의 매출을 올린 회사다."}, {"en": "However, some investors have already walked away from the deal, / worried about its high valuation / and possible political risks, / including Palantir's perceived closeness to the Trump administration.", "ko": "하지만 일부 투자자는 이미 이 거래에서 발을 뺐다 / 높은 기업가치가 걱정된 데다 / 정치적 위험 가능성도 우려해서다 / 팔란티어가 트럼프 행정부와 가깝다는 인식이 대표적이다."}, {"en": "Palantir declined to comment, / and Fedorov, who hopes to close the round in January, / had not responded by the time the story was published.", "ko": "팔란티어는 논평을 거부했고 / 1월에 투자 유치를 마무리하길 바라는 페도로프는 / 기사가 나갈 때까지 답하지 않았다."}], "natural": ["팔란티어 테크놀로지스가 미하일로 페도로프 전 우크라이나 국방장관이 세운 신생 방산 스타트업 미션 디펜스 파트너스(MDP)의 약 10억 달러 규모 투자 라운드를 주도할 예정이다. 이 협상을 처음 보도한 포브스는 팔란티어가 1억 달러 넘게 투자하고 나머지 자금은 다른 투자자들이 댈 것이라고 전했다. 거래가 성사되면 우크라이나인이 창업한 스타트업 가운데 사상 최대 규모의 지분 투자 유치가 되며, 회사 가치는 50억 달러 이상으로 평가된다.", "올해 초 정부를 떠난 뒤 전 드론 부대 지휘관 파울로 옐리자로프와 함께 회사를 세운 페도로프는 실전에서 검증된 우크라이나 기술을 서방 고객을 위한 제품으로 바꾸려 한다. 최우선 과제 중 하나는 러시아의 샤헤드형 드론을 격추하도록 설계된 값싼 전천후 미사일로, 목표 단가는 한 발에 2만에서 2만 5천 달러다. 페도로프는 자금 일부로 옐리자로프가 세웠고 지난해 약 1억 8천만 달러의 매출을 올린 드론 제조사 스크린텍을 인수할 계획이기도 하다.", "하지만 일부 투자자는 높은 기업가치와, 팔란티어가 트럼프 행정부와 가깝다는 인식을 비롯한 정치적 위험을 우려해 이미 발을 뺐다. 팔란티어는 논평을 거부했고, 1월에 투자 유치를 마무리하길 바라는 페도로프는 기사가 나갈 때까지 답하지 않았다."], "source": {"title": "Palantir To Lead $1 Billion Round For Mykhailo Fedorov's New Defense Startup", "site": "Forbes", "href": "https://www.forbes.com/sites/iainmartin/2026/12/04/ukraines-former-defense-boss-in-talks-to-raise-1-billion-for-new-startup/", "date": "2026-12-04"}, "gloss": [{"t": [[22, 31, 0], [32, 36, 1], [39, 52, 2], [85, 92, 3], [109, 116, 3], [117, 124, 4], [125, 132, 5], [146, 152, 6], [153, 160, 3], [161, 169, 7]], "g": [{"w": "is set to", "ko": "~할 예정이다", "lemma": "be set to"}, {"w": "lead", "ko": "주도하다, 이끌다"}, {"w": "funding round", "ko": "투자 유치 라운드"}, {"w": "defense", "ko": "방위, 국방"}, {"w": "startup", "ko": "신생 기업, 스타트업"}, {"w": "founded", "ko": "설립된", "lemma": "found"}, {"w": "former", "ko": "전(前), 이전의"}, {"w": "minister", "ko": "장관"}]}, {"t": [[20, 28, 0], [33, 38, 1], [60, 66, 2], [97, 105, 3], [141, 150, 4]], "g": [{"w": "reported", "ko": "보도했다", "lemma": "report"}, {"w": "talks", "ko": "협상, 회담"}, {"w": "put in", "ko": "(돈을) 투자하다"}, {"w": "the rest", "ko": "나머지"}, {"w": "investors", "ko": "투자자들", "lemma": "investor"}]}, {"t": [[7, 11, 0], [15, 24, 1], [50, 62, 2], [68, 77, 3], [83, 100, 4], [110, 117, 5]], "g": [{"w": "deal", "ko": "거래"}, {"w": "completed", "ko": "성사된, 마무리된", "lemma": "complete"}, {"w": "equity raise", "ko": "지분 투자 유치"}, {"w": "announced", "ko": "발표된", "lemma": "announce"}, {"w": "Ukrainian-founded", "ko": "우크라이나인이 창업한"}, {"w": "valuing", "ko": "(가치를) ~로 평가하며", "lemma": "value"}]}, {"t": [[13, 19, 0], [50, 59, 1], [82, 89, 2], [105, 122, 3], [133, 137, 4], [138, 151, 5], [199, 205, 6]], "g": [{"w": "set up", "ko": "설립하다, 세우다"}, {"w": "commander", "ko": "지휘관"}, {"w": "leaving", "ko": "떠난 것", "lemma": "leave"}, {"w": "earlier this year", "ko": "올해 초"}, {"w": "turn", "ko": "바꾸다(turn A into B)"}, {"w": "battle-tested", "ko": "실전에서 검증된"}, {"w": "buyers", "ko": "구매자, 고객", "lemma": "buyer"}]}, {"t": [[11, 25, 0], [38, 49, 1], [50, 57, 2], [58, 69, 3], [70, 80, 4], [116, 127, 5]], "g": [{"w": "top priorities", "ko": "최우선 과제", "lemma": "top priority"}, {"w": "all-weather", "ko": "전천후의"}, {"w": "missile", "ko": "미사일"}, {"w": "designed to", "ko": "~하도록 설계된", "lemma": "be designed to"}, {"w": "shoot down", "ko": "격추하다"}, {"w": "target cost", "ko": "목표 비용(단가)"}]}, {"t": [[13, 21, 0], [64, 75, 1], [91, 98, 2], [108, 118, 3], [141, 148, 4]], "g": [{"w": "plans to", "ko": "~할 계획이다", "lemma": "plan to"}, {"w": "drone maker", "ko": "드론 제조사"}, {"w": "founded", "ko": "설립했다", "lemma": "found"}, {"w": "brought in", "ko": "(돈을) 벌어들였다", "lemma": "bring in"}, {"w": "revenue", "ko": "매출"}]}, {"t": [[37, 53, 0], [64, 77, 1], [87, 96, 2], [110, 125, 3], [148, 157, 4], [158, 167, 5], [181, 195, 6]], "g": [{"w": "walked away from", "ko": "~에서 발을 뺐다", "lemma": "walk away from"}, {"w": "worried about", "ko": "~을 걱정한", "lemma": "worried"}, {"w": "valuation", "ko": "기업가치"}, {"w": "political risks", "ko": "정치적 위험", "lemma": "political risk"}, {"w": "perceived", "ko": "~로 여겨지는"}, {"w": "closeness", "ko": "가까운 관계, 친밀함"}, {"w": "administration", "ko": "행정부"}]}, {"t": [[9, 28, 0], [47, 55, 1], [56, 71, 2], [92, 101, 3], [102, 113, 4], [128, 137, 5]], "g": [{"w": "declined to comment", "ko": "논평을 거부했다", "lemma": "decline to comment"}, {"w": "hopes to", "ko": "~하기를 바라다", "lemma": "hope to"}, {"w": "close the round", "ko": "투자 라운드를 마무리하다"}, {"w": "responded", "ko": "답했다, 응답했다", "lemma": "respond"}, {"w": "by the time", "ko": "~할 때까지"}, {"w": "published", "ko": "게재된, 발행된", "lemma": "publish"}]}], "an": {"0": {"p": [[0, 21, "S", "주어"], [22, 36, "V", "동사(예정)"], [39, 74, "O", "목적어"], [109, 130, "M", "동격"], [133, 195, "PART", "startup 수식"]], "n": ["be set to + 동사원형 = '~할 예정이다'. 뉴스에서 곧 일어날 일을 말할 때 자주 쓴다.", "a new defense startup은 Mission Defense Partners를 다시 설명하는 동격이고, founded by ~(과거분사)가 그 startup을 뒤에서 꾸민다."]}, "3": {"p": [[0, 7, "S", "주어"], [9, 31, "REL", "Fedorov 수식"], [80, 126, "M", "~한 뒤"], [130, 143, "V", "동사"], [144, 178, "O", "목적어"], [179, 211, "C", "~로(결과)"]], "n": ["주어 Fedorov와 동사 wants 사이에 쉼표로 낀 관계절(who…this year)이 길게 들어 있다.", "turn A into B = A를 B로 바꾸다. after + -ing(leaving)는 '~한 뒤'."]}, "5": {"p": [[0, 7, "S", "주어"], [8, 25, "V", "동사"], [26, 43, "O", "목적어"], [46, 62, "M", "목적(~하려고)"], [64, 77, "M", "동격"], [80, 102, "REL", "maker 수식"], [105, 164, "REL", "maker 수식 2"]], "n": ["관계절 두 개(that … founded / and that brought in …)가 and로 이어져 모두 a drone maker를 꾸민다.", "to buy는 to부정사의 부사적 용법(목적)이라 '인수하기 위해'로 읽는다."]}}, "id": "a1", "image": {"src": "../2026-12-09/img/palantir-ukraine-defense-startup.jpg", "w": 1200, "h": 800, "alt": "Mykhailo Fedorov at the 2023 World Economic Forum", "caption": "2023년 세계경제포럼(다보스)에 참석한 미하일로 페도로프", "credit": "World Economic Forum / Wikimedia Commons (CC BY 2.0)", "creditUrl": "https://commons.wikimedia.org/wiki/File:Mykhailo_Fedorov_at_the_2023_World_Economic_Forum_(52692493107).jpg"}}, "full": "../2026-12-09/palantir-ukraine-defense-startup.mp3", "dur": 96.94, "marks": [5.1, 17.55, 28.05, 38.69, 51.97, 63.84, 74.83, 87.69], "quiz": [{"q": "Musk defended Tesla's decision to put the Cybercab ahead of the Cybertruck. Why did he make this choice, according to the article?", "options": ["The Cybercab could be built in much larger numbers and bring in far more profit", "The Cybertruck had stopped selling in Europe after a 30% drop", "Shareholders had voted to cancel the Cybertruck at the meeting"], "answer": "A", "hint": "Hint: think about volume and profit.", "reason": "put A ahead of B = A를 B보다 앞세우다. 머스크는 사이버캡이 생산량 5배, 이익 10배라며 우선순위를 설명했다.", "tag": "12/7(월)"}, {"type": "recall", "q": "Fill in the blank with the English expression for '(문제 등에) 부딪히다' (-ing form). — Tesla reportedly scrapped its AI4.5 chip after ___ problems with memory bandwidth.", "answer": "running into", "accept": ["run into", "ran into"], "hint": "Starts with 'r', 2 words.", "reason": "run into = (문제 등에) 부딪히다. 전치사 after 뒤라서 running into.", "tag": "12/7(월)"}, {"q": "\"Palantir Technologies is set to lead a funding round of about $1 billion.\" — What does 'is set to' tell us here?", "options": ["Palantir has already finished leading the round", "Palantir is expected to lead the round soon", "Palantir has refused to join the round"], "answer": "B", "hint": "Hint: the deal is not completed yet.", "reason": "be set to = ~할 예정이다. 아직 끝난 일이 아니라 곧 일어날 일.", "tag": "12/9(수)"}, {"type": "recall", "q": "Type the English expression for 'A를 B로 바꾸다(탈바꿈시키다)'. — Fedorov wants to ___ battle-tested Ukrainian technology ___ products for Western buyers.", "answer": "turn A into B", "accept": ["turn into", "turn a into b", "turn, into", "turn ... into"], "hint": "Starts with 't', a verb + a preposition.", "reason": "turn A into B = A를 B로 바꾸다. 전장에서 검증된 기술을 서방 고객용 제품으로 탈바꿈시키려 한다.", "tag": "12/9(수)"}, {"q": "Why was the stock market described as entering the Fed meeting 'on unsteady footing'?", "options": ["Traders expected the Fed to cut rates by half a point", "Nvidia's shares had just hit a record high", "It had already lost ground this month after a rocky November"], "answer": "C", "hint": "Hint: look at what happened in November and early December.", "reason": "on unsteady footing = 기반이 흔들린 채. 11월 부진에 이어 이달에도 하락한 상태였다.", "tag": "12/9(수)"}, {"q": "Why was Tesla's own committee in a position to turn down the merger offer?", "options": ["Tesla's stock had risen about 19% that year", "The idea had come from SpaceX, which Musk controls", "Musk owned more than 80% of Tesla's voting power"], "answer": "B", "hint": "Hint: who proposed the deal?", "reason": "be in a position to = ~할 수 있는 입장에 있다. 제안이 머스크가 지배하는 스페이스X에서 나왔기 때문에 테슬라 위원회가 거절할 수 있었다.", "tag": "12/10(목)"}, {"type": "recall", "q": "Fill in the blank with the English expression for '(논의·선택지에서) 사라진, 물 건너간'. — With the merger ___, Tesla now faces pressure to prove that its robotaxi and robot businesses can grow.", "answer": "off the table", "accept": [], "hint": "Starts with 'o', 3 words.", "reason": "off the table = 물 건너간, 논의에서 빠진.", "tag": "12/10(목)"}, {"q": "\"Broadcom has beaten forecasts in each of its last four quarters, only to see its shares fall after three of those reports.\" — What does 'only to' suggest?", "options": ["A good result was followed by a disappointing outcome", "The shares rose exactly as investors had planned", "Broadcom reported results only once a year"], "answer": "A", "hint": "Hint: beat forecasts → but shares fell.", "reason": "only to = (~했지만) 결국 …하고 말다. 기대와 다른 실망스러운 결과를 이어 준다.", "tag": "12/10(목)"}, {"type": "recall", "q": "Fill in the blank with the English expression for '앞다퉈 빠져나가다(팔아 치우다)' (-ing form). — Stubborn inflation and AI worries sent investors ___.", "answer": "rushing for the exits", "accept": ["rush for the exits", "rushed for the exits"], "hint": "Starts with 'r', 4 words.", "reason": "rush for the exits = 앞다퉈 빠져나가다. send A -ing 구조라서 rushing.", "tag": "12/11(금)"}, {"q": "\"Adding to the gloom, Nscale said it was pausing work on a huge U.S. data center.\" — What does 'adding to the gloom' mean here?", "options": ["Cheering investors up after a bad day", "Making an already bad mood even worse", "Delaying bad news until the next day"], "answer": "B", "hint": "Hint: gloom = a dark, unhappy mood.", "reason": "add to the gloom = 우울한 분위기를 더하다, 설상가상이다.", "tag": "12/11(금)"}], "write": {"expressions": ["off the table", "be in a position to"], "prompt": "'off the table'과 'be in a position to'를 모두 써서, 테슬라·스페이스X 합병 무산에 대한 내 생각을 영어 2~3문장으로 써 보세요(이유나 대조를 넣어 보세요).", "example": "Now that the merger is off the table, I think Tesla is in a better position to focus on its own robotaxi plans. However, investors may stay nervous, because the company still depends on car sales for most of its cash."}, "speak": {"q": "Would you invest in a defense startup like this one? Why or why not?", "qk": "이런 방산 스타트업에 투자하겠어요? 이유는요?", "t": ["It's a calculated risk.", "I'd be careful about …"], "m": "I think it's a calculated risk, because the technology has already worked in a real war. However, I'd be careful about the high valuation, since the politics could change quickly.", "mk": "실제 전쟁에서 이미 효과가 검증된 기술이라 감수할 만한 위험이라고 생각해요. 하지만 정치 상황이 빠르게 바뀔 수 있어서 높은 기업가치는 조심하는 게 좋겠어요.", "c": [{"l": "의견 말하기 (I think / In my opinion / I'd say)", "a": ["i think", "in my opinion", "i'd say", "id say", "i believe", "i feel", "personally"], "ok": "의견을 말하는 표현을 넣었어요.", "no": "I think… / I'd say… 처럼 의견 신호를 넣어 보세요."}, {"l": "이유 붙이기 (because / since)", "a": ["because", "since", "that's why", "thats why", "the reason", "due to"], "ok": "이유를 붙였어요.", "no": "because… / since… 로 이유를 한 가지 붙여 보세요."}, {"l": "대조하기 (however / but / on the other hand)", "a": ["however", "but", "on the other hand", "although", "even though", "still,"], "ok": "대조를 넣었어요.", "no": "However, … / but … 로 반대쪽 생각도 넣어 보세요."}], "clips": {"q": "../2026-12-09/clips/a1-cq.mp3", "m": "../2026-12-09/clips/a1-cm.mp3"}}, "rq": [{"day": "11/12", "en": "push back on", "opts": ["To resist or argue against a plan", "To delay a payment until later", "To support a plan without question"], "ans": "A", "hint": "Hint: a key expression from 11/12.", "tag": "30일 전"}, {"day": "11/12", "en": "wind down", "opts": ["To start a new business quickly", "To reduce something gradually before ending it", "To increase spending sharply"], "ans": "B", "hint": "Hint: a key expression from 11/12.", "tag": "30일 전"}, {"day": "11/12", "en": "come under scrutiny", "opts": ["To be praised by the public", "To be hidden from regulators", "To be examined closely and critically"], "ans": "C", "hint": "Hint: a key expression from 11/12.", "tag": "30일 전"}, {"day": "12/9", "en": "be set to", "opts": ["To be expected or scheduled to do something", "To have already done something", "To refuse to do something"], "ans": "A", "hint": "Hint: a key expression from 12/9.", "tag": "3일 전"}, {"day": "12/9", "en": "turn A into B", "opts": ["To compare A with B", "To change A so that it becomes B", "To replace B with A for a short time"], "ans": "B", "hint": "Hint: a key expression from 12/9.", "tag": "3일 전"}, {"day": "12/9", "en": "on unsteady footing", "opts": ["In a strong and stable position", "Moving forward at a steady pace", "In a weak, uncertain position"], "ans": "C", "hint": "Hint: a key expression from 12/9.", "tag": "3일 전"}], "rqNote": "1·3·7·14·30일 뒤(12/13, 12/15, 12/19, 12/26, 1/11) 복습 퀴즈에 다시 나와요 (주말에도 이어져요)."};
+fetch("../days.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ const me=j&&(j.saturdays||[]).find(x=>x.date===S.date); if(me&&me.build&&me.build!=="96bf94ad96") freshen(me.build); }).catch(()=>{});
+const D = {A1:S.A}, META = {date:S.date};
+const $ = id => document.getElementById(id), esc = RV.esc, strip = s => s.replace(/ \/ /g, " ");
+const $wrap = () => document.querySelector(".wrap"), wrapY = () => $wrap().scrollTop;
+const lsGet=k=>{ try{ return localStorage.getItem(k); }catch(e){ return null; } }, lsSet=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
+const HAS_WB = typeof WB !== "undefined";
+/* ---------------- progress {date:{read,quiz,out,rq}} ---------------- */
+const PKEY="ea-sprog-v1", PARTS=["read","quiz","out"].concat(S.rq.length?["rq"]:[]);
+function pMe(){ try{ return (JSON.parse(lsGet(PKEY)||"{}")||{})[S.date]||{}; }catch(e){ return {}; } }
+function pSet(k){ if(pMe()[k]) return; let a={}; try{ a=JSON.parse(lsGet(PKEY)||"{}")||{}; }catch(e){} (a[S.date]=a[S.date]||{})[k]=true; lsSet(PKEY,JSON.stringify(a)); drawTabs(); }
+/* ---------------- tabs ---------------- */
+const TABS=[["read","📖 읽기"],["quiz","📝 퀴즈"],["out","✍️ 쓰기·말하기"]].concat(S.rq.length?[["rq","🔁 간격"]]:[]);
+let TAB="read";
+function drawTabs(){ const m=pMe(), n=PARTS.filter(k=>m[k]).length;
+  $("tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}" class="${TAB===k?"on":""}" role="tab" aria-selected="${TAB===k}">${l}${m[k]?'<span class="ck">✓</span>':""}</button>`).join("");
+  $("wt").innerHTML=`🔁 ${esc(S.label)}<span class="pc">${n>=PARTS.length?"✅":n+"/"+PARTS.length}</span>`;
+  $("pbar").querySelector("i").style.width=(n/PARTS.length*100)+"%"; $("pbar").setAttribute("aria-valuenow",n); $("pbar").setAttribute("aria-valuemax",PARTS.length); }
+function selTab(t){ TAB=t; closeGloss(); TABS.forEach(([k])=>{ $("pv-"+k).hidden=k!==t; }); drawTabs(); const w=$wrap(); w.scrollTo({top:Math.max(0,$("sbar").offsetTop)}); if(t==="read") requestAnimationFrame(anFixAll); }
+$("tabs").addEventListener("click",e=>{ const b=e.target.closest("button[data-t]"); if(b) selTab(b.dataset.t); });
+/* ---------------- audio: one player for sentences + full article ---------------- */
+const au=$("clip"); let playing=null;   // {k:"s"|"full", i}
+function rateG(){ return HAS_WB?WB.rate():1; }
+function stopAll(){ au.pause(); playing=null; syncAudio(); }
+function syncAudio(){ document.querySelectorAll("button[data-sp]").forEach(b=>{ const on=playing&&playing.k==="s"&&playing.i===+b.dataset.sp; b.textContent=on?"⏹ 정지":"🔊"; b.classList.toggle("on",on); });
+  document.querySelectorAll(".sent").forEach((s,i)=>s.classList.toggle("on",!!playing&&((playing.k==="s"&&playing.i===i)||(playing.k==="full"&&curSent()===i))));
+  $("fullb").textContent=playing&&playing.k==="full"?"⏸ 일시정지":"▶ 기사 전체 듣기"; }
+function curSent(){ const t=au.currentTime, M=S.marks||[]; let k=-1; M.forEach((m,i)=>{ if(t>=m) k=i; }); return k; }
+function sTap(i){ if(playing&&playing.k==="s"&&playing.i===i){ stopAll(); return; } if(HAS_WB) WB.stop(); RV.stop(); ttsStop();
+  au.src=S.base+"clips/a"+S.src.art+"-s"+(i+1)+".mp3"; au.playbackRate=rateG(); au.play().catch(()=>{}); playing={k:"s",i}; syncAudio(); }
+let fullPos=0;
+$("fullb").onclick=()=>{ if(playing&&playing.k==="full"){ fullPos=au.currentTime; stopAll(); return; } if(HAS_WB) WB.stop(); RV.stop(); ttsStop();
+  const src=new URL(S.full,location.href).href; if(au.src!==src){ au.src=src; fullPos=0; } au.playbackRate=rateG(); au.currentTime=fullPos; au.play().catch(()=>{}); playing={k:"full"}; syncAudio(); };
+au.addEventListener("timeupdate",()=>{ if(!playing||playing.k!=="full") return; const d=S.dur||au.duration||1; $("fulli").style.width=Math.min(100,au.currentTime/d*100)+"%"; $("fullt").textContent=fmt(au.currentTime)+" / "+fmt(d); syncAudio(); pSet("read"); });
+au.addEventListener("ended",()=>{ if(playing&&playing.k==="full") fullPos=0; playing=null; syncAudio(); });
+const fmt=s=>{ s=Math.max(0,Math.round(s||0)); return Math.floor(s/60)+":"+String(s%60).padStart(2,"0"); };
+RV.onPlay=()=>stopAll();
+/* ---------------- reading: 원문 / 직해 (+ 문장 분석) / 한국어; tap a word ---------------- */
+let mode="jik";
+if(typeof HL!=="undefined") HL.init({aids:()=>["a1"], box:()=>$("lines-a1"), bar:()=>$("mbar-a1"), scope:()=>({d:S.src.date,a:"a"+S.src.art}), onStart:()=>{ closeGloss(); clearSel(); }});
+const MODES=[["en","원문"],["jik","직해"],["ko","한국어"]];
+function setMode(m){ mode=m; $("mode-a1").innerHTML=MODES.map(([k,l])=>`<button data-m="${k}" class="${k===mode?"on":""}" onclick="setMode('${k}')">${l}</button>`).join(""); drawLines(); }
+const GL_KEY="ea-gloss-v1", AN_KEY="ea-an-v1", AN_ROLES={S:"주어",V:"동사",O:"목적어",C:"보어",M:"수식어",REL:"관계절",PART:"분사(구)",CONJ:"접속·대조"};
+function glossOn(){ return lsGet(GL_KEY)!=="0"; } function anOn(){ return lsGet(AN_KEY)!=="0"; }
+const HAS_DICT = typeof EADict !== "undefined";
+function dwrap(s){ if(!HAS_DICT) return esc(s); let h="", p=0; s.replace(EADict.TOKEN,(m,off)=>{ if(off&&/[0-9]/.test(s[off-1])) return m; h+=esc(s.slice(p,off))+`<span class="dw">${esc(m)}</span>`; p=off+m.length; return m; }); return h+esc(s.slice(p)); }
+function rmap(raw){ const map=[]; for(let j=0;j<raw.length;){ map.push(j); j+= raw.startsWith(" / ",j) ? 3 : 1; } map.push(raw.length); return map; }
+function glossText(A,i,chunked){ const raw=A.pairs[i].en, G=A.gloss&&A.gloss[i];
+  if(!chunked){ const t=strip(raw); if(!glossOn()) return esc(t); if(!G) return dwrap(t);
+    let h="", p=0; G.t.forEach(([a,b,k])=>{ h+=dwrap(t.slice(p,a))+`<span class="gw" data-a="a1" data-i="${i}" data-k="${k}">${esc(t.slice(a,b))}</span>`; p=b; }); return h+dwrap(t.slice(p)); }
+  return glossRange(A,i,0,raw.length); }
+function glossRange(A,i,from,to){ const raw=A.pairs[i].en, G=A.gloss&&A.gloss[i]; if(!glossOn()) return esc(raw.slice(from,to)); if(!G) return dwrap(raw.slice(from,to));
+  const map=rmap(raw); let h="", p=from;
+  G.t.forEach(([a,b,k])=>{ let ra=map[a], rb=map[b]; if(ra==null||rb==null) return; ra=Math.max(ra,from); rb=Math.min(rb,to); if(rb<=ra||ra<p) return;
+    const part=(ra>map[a]||rb<map[b]||raw.slice(ra,rb).includes(" / "));
+    h+=dwrap(raw.slice(p,ra))+raw.slice(ra,rb).split(/( \/ )/).map(x=>x===" / "||!x.trim()?esc(x):`<span class="gw" data-a="a1" data-i="${i}" data-k="${k}"${part?' data-part="1"':""}>${esc(x)}</span>`).join(""); p=rb; });
+  return h+dwrap(raw.slice(p,to)); }
+function anText(A,i){ const raw=A.pairs[i].en, an=A.an[i]; let h="", p=0;
+  an.p.forEach(([a,b,r,l])=>{ h+=glossRange(A,i,p,a)+`<span class="ap ap-${r}"><span class="apt" aria-hidden="true">${esc(l)}</span><span class="apx">${glossRange(A,i,a,b)}</span></span>`; p=b; });
+  return h+glossRange(A,i,p,raw.length); }
+function anLegend(A){ const used=new Set(); Object.values(A.an||{}).forEach(x=>x.p.forEach(q=>used.add(q[2])));
+  return `<div class="anleg">🔎 문장 분석: ${Object.keys(AN_ROLES).filter(r=>used.has(r)).map(r=>`<span class="ap ap-${r}"><i></i>${AN_ROLES[r]}</span>`).join("")}</div>`; }
+function anFix(){ const box=$("lines-a1"); if(!box||box.offsetParent===null) return;
+  box.querySelectorAll(".sent.anl").forEach(se=>{ const t=se.querySelector(".t"), R=t.getBoundingClientRect().right; let prev=null;
+    se.querySelectorAll(".apt").forEach(g=>{ g.style.transform=""; const r=g.getBoundingClientRect(); let dx=0;
+      if(prev && Math.abs(r.top-prev.top)<4 && r.left<prev.right+6) dx=prev.right+6-r.left;
+      if(r.right+dx>R) dx=R-r.right; if(dx) g.style.transform=`translateX(${Math.round(dx)}px)`; prev={top:r.top,right:r.right+dx}; }); }); }
+function anFixAll(){ requestAnimationFrame(anFix); }
+addEventListener("resize",anFixAll); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(anFixAll);
+function drawLines(){ const A=S.A; let h="";
+  if(mode==="ko") h=A.natural.map(t=>`<p>${esc(t)}</p>`).join("");
+  else { if(mode==="jik"&&anOn()&&A.an&&Object.keys(A.an).length) h+=anLegend(A);
+    h+=A.pairs.map((p,i)=>{ const an=mode==="jik"&&anOn()&&A.an&&A.an[i];
+      const inner = mode==="jik" ? `<div><span class="sn">${i+1}. </span>${an?anText(A,i):glossText(A,i,true)}</div><div class="ko">${esc(p.ko)}</div>${an&&an.n.length?`<div class="anote">${an.n.map(t=>`<div>💡 ${esc(t)}</div>`).join("")}</div>`:""}`
+                                 : `<div>${glossText(A,i,false)}</div>`;
+      return `<div class="sent${an?" anl":""}${mode==="jik"?" jik":""}" id="s-a1-${i}"><button class="ico sp" data-sp="${i}" aria-label="문장 듣기" onclick="sTap(${i})">🔊</button><div class="t">${inner}</div></div>`; }).join(""); }
+  const box=$("lines-a1"); box.classList.toggle("jiklines", mode==="jik"); box.innerHTML=h; if(typeof HL!=="undefined") HL.draw("a1",mode); syncAudio(); if(mode==="jik") anFixAll(); }
+/* popups (same as the day pages): 📰 기사 속 뜻 for glossary entries, 📖 사전 뜻 for every other word */
+let gEl=null, gY=0, ttsBtn=null;
+function ttsStop(){ try{ if(window.speechSynthesis && (speechSynthesis.speaking||speechSynthesis.pending)) speechSynthesis.cancel(); }catch(e){} if(ttsBtn){ ttsBtn.textContent="🔊"; ttsBtn=null; } }
+function gSpeak(t,btn){ try{ const ss=window.speechSynthesis; if(!ss) return; if(btn&&ttsBtn===btn){ ttsStop(); return; } ss.cancel(); stopAll(); RV.stop(); if(HAS_WB) WB.stop();
+  const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=0.9; const vs=ss.getVoices();
+  const v=vs.find(v=>/\bAva\b/.test(v.name)&&/^en[-_]US/i.test(v.lang))||vs.find(v=>/^en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang)); if(v) u.voice=v;
+  if(btn){ ttsBtn=btn; btn.textContent="⏹ 정지"; } const done=()=>{ if(ttsBtn===btn) ttsStop(); }; u.onend=done; u.onerror=done; ss.speak(u); }catch(e){} }
+function closeGloss(){ const p=$("gpop"); if(p){ if(ttsBtn&&p.contains(ttsBtn)) ttsStop(); p.remove(); } if(gEl) gEl.classList.remove("gon"); gEl=null; }
+function stickyBottom(){ let b=$("sbar").getBoundingClientRect().bottom; const m=$("mbar-a1"); if(m.offsetParent){ const r=m.getBoundingClientRect(); if(r.top<=b+2) b=Math.max(b,r.bottom); } return b; }
+function placePop(p,el){ const r=el.getBoundingClientRect(), W=Math.min(320,innerWidth-16); p.style.width=W+"px"; const top0=stickyBottom(), bot0=innerHeight;
+  const h=p.offsetHeight; let y = r.bottom+8+h <= bot0-8 ? r.bottom+8 : (r.top-8-h >= top0+8 ? r.top-8-h : Math.max(top0+8, bot0-8-h));
+  p.style.top=y+"px"; p.style.left=Math.max(8,Math.min(innerWidth-W-8, r.left+r.width/2-W/2))+"px"; }
+function star(o){ return HAS_WB ? WB.starHTML({pos:"",date:S.src.date,article:S.A.headline,clip:"",page:new URL(S.src.url,location.href).href,...o}) : ""; }
+function popShell(head,body,surf,save){ return `<div class="gph"><b class="gpw">${head}</b><button class="ico gx" aria-label="닫기" onclick="closeGloss()">✕</button></div>${body}
+  <div class="row" style="margin:6px 0 0"><button class="ico" aria-label="발음 듣기" onclick="gSpeak(${esc(JSON.stringify(surf))},this)">🔊</button>${save||""}</div>`; }
+function openGloss(el){ closeGloss(); const i=+el.dataset.i, g=S.A.gloss[i].g[+el.dataset.k]; if(!g) return; gEl=el; el.classList.add("gon"); gY=wrapY();
+  const surf=el.dataset.part?g.w:el.textContent, head=g.lemma&&g.lemma.toLowerCase()!==surf.toLowerCase()?`${esc(surf)} <span class="glem">← ${esc(g.lemma)}</span>`:esc(surf);
+  const p=document.createElement("div"); p.id="gpop"; p.setAttribute("role","dialog");
+  p.innerHTML=popShell(head,`<span class="gtag">📰 기사 속 뜻</span><div class="gpk">${esc(g.ko)}</div>`,surf,star({type:"word",en:g.lemma||g.w,ko:g.ko,ex:strip(S.A.pairs[i].en)}));
+  document.body.appendChild(p); placePop(p,el); }
+let dictSeq=0;
+function openDict(el){ closeGloss(); const surf=el.textContent, my=++dictSeq; gEl=el; el.classList.add("gon"); gY=wrapY();
+  const se=el.closest(".sent"), i=se?+se.id.split("-").pop():0, ex=strip(S.A.pairs[i].en);
+  const p=document.createElement("div"); p.id="gpop"; p.setAttribute("role","dialog"); p.innerHTML=popShell(esc(surf),`<div class="gpk gpn">찾는 중…</div>`,surf); document.body.appendChild(p); placePop(p,el);
+  const done=h=>{ if(my!==dictSeq||gEl!==el||!document.body.contains(p)) return; p.innerHTML=h; placePop(p,el); };
+  const credit=`<div class="gpc">📖 ${esc(EADict.credit)} · 문맥에 따라 뜻이 다를 수 있어요</div>`;
+  EADict.lookup(surf).then(r=>{
+    if(!r){ done(popShell(esc(surf),`<span class="gtag">📖 사전 뜻</span><div class="gpk gpn">사전에 없는 단어예요${/^[A-Z]/.test(surf)?" (이름·고유명사일 수 있어요)":""}</div>`,surf)); return; }
+    if(r.parts){ done(popShell(esc(surf),`<span class="gtag">📖 사전 뜻</span><ul class="gpd">${r.parts.map(x=>`<li><b>${esc(x.w)}</b> ${x.ko.length?esc(x.ko.join(", ")):'<span class="gpn">없음</span>'}</li>`).join("")}</ul>${credit}`,surf)); return; }
+    const nh=x=>x.toLowerCase().replace(/\./g,"").replace(/['\u2019]s$/,""), head=r.lemma&&nh(r.lemma)!==nh(surf)?`${esc(surf)} <span class="glem">← ${esc(r.lemma)}</span>`:esc(surf);
+    const also=r.also?`<div class="gpk" style="font-size:15px"><span class="glem">${nh(r.also.lemma)===nh(surf)?"또 다른 뜻:":"← "+esc(r.also.lemma)}</span> ${esc(r.also.ko.slice(0,2).join(", "))}</div>`:"";
+    done(popShell(head,`<span class="gtag">📖 사전 뜻</span><ol class="gpd">${r.ko.map(k=>`<li>${esc(k)}</li>`).join("")}</ol>${also}${credit}`,surf,star({type:"word",en:r.lemma||surf,ko:r.ko.slice(0,2).join(", "),ex})));
+  }).catch(()=>done(popShell(esc(surf),`<div class="gpk gpn">사전을 불러오지 못했어요. 인터넷에 연결된 상태에서 한 번 눌러 두면 그다음부터는 오프라인에서도 보여요.</div>`,surf))); }
+
+/* iOS Safari (Apple Pencil or finger) can start a text selection that does not clear on a later tap or on scroll — especially with a contained .wrap scroller. Clear it ourselves. Never preventDefault here (that would itself block the native dismiss). */
+function clearSel(){ const s=window.getSelection&&window.getSelection(); if(s&&s.rangeCount) s.removeAllRanges(); }
+function hasSel(){ const s=window.getSelection&&window.getSelection(); return !!(s&&!s.isCollapsed&&String(s).trim()); }
+function editableEl(el){ return el&&el.closest&&el.closest("input,textarea,[contenteditable]"); }
+function pointInSel(x,y){ const s=window.getSelection&&window.getSelection(); if(!s||s.isCollapsed||!s.rangeCount) return false;
+  try{ const rects=s.getRangeAt(0).getClientRects(); for(let i=0;i<rects.length;i++){ const b=rects[i]; if(x>=b.left&&x<=b.right&&y>=b.top&&y<=b.bottom) return true; } }catch(e){} return false; }
+(function(){ let pt=null;
+  document.addEventListener("pointerdown",e=>{ if(e.isPrimary===false||editableEl(e.target)){ pt=null; return; }
+    pt={x:e.clientX,y:e.clientY,t:Date.now(),id:e.pointerId};
+    if(hasSel()&&!pointInSel(e.clientX,e.clientY)) clearSel(); },{passive:true,capture:true});
+  document.addEventListener("pointerup",e=>{ if(!pt||(e.pointerId!=null&&e.pointerId!==pt.id)) return;
+    const dx=e.clientX-pt.x, dy=e.clientY-pt.y, dt=Date.now()-pt.t; pt=null;
+    if(editableEl(e.target)) return;
+    if(Math.hypot(dx,dy)<12&&dt<600) clearSel(); },{passive:true,capture:true});
+  document.addEventListener("pointercancel",()=>{ pt=null; },{passive:true,capture:true});
+})();
+document.addEventListener("click",e=>{ const w=e.target.closest&&e.target.closest(".gw,.dw");
+  if(w){ if(hasSel()) return; if(w===gEl){ closeGloss(); return; } if(w.classList.contains("dw")) openDict(w); else openGloss(w); return; }
+  if(!(e.target.closest&&e.target.closest("#gpop"))) closeGloss(); });
+$wrap().addEventListener("scroll",()=>{ if(hasSel()) clearSel(); if(gEl&&Math.abs(wrapY()-gY)>40) closeGloss(); },{passive:true});
+addEventListener("keydown",e=>{ if(e.key==="Escape"){ closeGloss(); if(sheetOpen()) closeSheet(); } });
+/* ---------------- 🔁 간격 복습 (spaced review, EN→KO clips via WB) ---------------- */
+const rqT={};
+const rqUrl=i=>new URL(`clips/rq${i+1}.mp3`,location.href).href, rqId=i=>"sat"+S.date+"-rq"+(i+1);
+function drawRQ(){ $("rqnote").textContent=S.rqNote;
+  $("rqbox").innerHTML=S.rq.map((x,i)=>{ const t=rqT[i]||[], ok=t.includes(x.ans), right=x.opts[["A","B","C"].indexOf(x.ans)];
+    return `<div class="q rqi"><div class="row"><button class="ico" data-rq="${i}" aria-label="듣기">${HAS_WB&&WB.isPlaying(rqId(i))?"⏸":"🔊"}</button><b>R${i+1}. [${esc(x.day)}] What does '${esc(x.en)}' mean?</b>${x.tag?`<span class="tagc">${esc(x.tag)}</span>`:""}</div>
+    ${x.opts.map((o,k)=>`<div class="opt">${"ABC"[k]}. ${esc(o)}</div>`).join("")}
+    <div class="row">${x.opts.map((o,k)=>{ const L="ABC"[k]; return `<button class="${ok&&L===x.ans?"pri":""}" ${ok||t.includes(L)?"disabled":""} onclick="rqPick(${i},'${L}')">${L}</button>`; }).join("")}</div>
+    ${ok?`<div class="fb"><span class="okc">✅ Correct! (${x.ans})</span> ${esc(x.en)} = ${esc(right)}</div>`:t.length?`<div class="fb"><span class="badc">❌ Not quite (${t[t.length-1]})</span> ${esc(x.hint)} Try again.</div>`:""}</div>`; }).join(""); }
+function rqPick(i,L){ const t=rqT[i]||(rqT[i]=[]); if(t.includes(S.rq[i].ans)||t.includes(L)) return; t.push(L); drawRQ(); if(S.rq.every((x,k)=>(rqT[k]||[]).includes(x.ans))) pSet("rq"); }
+$("rqbox").addEventListener("click",e=>{ const b=e.target.closest("button[data-rq]"); if(!b||!HAS_WB) return; stopAll(); RV.stop(); const i=+b.dataset.rq; WB.play(rqUrl(i),rqId(i)); });
+/* ---------------- ⚙️ sheet ---------------- */
+const FS_KEY="ea-fs-v1", FSS=[0.9,1,1.15,1.3], FSL=["작게","보통","크게","아주 크게"];
+function fsG(){ const v=parseFloat(lsGet(FS_KEY)); return FSS.includes(v)?v:1; }
+function stepFs(d){ const i=Math.max(0,Math.min(FSS.length-1,FSS.indexOf(fsG())+d)); lsSet(FS_KEY,String(FSS[i])); document.documentElement.style.setProperty("--fs",FSS[i]); anFixAll(); drawSheet(); }
+const sheet=$("sheet"), sheetbg=$("sheetbg"), sheetOpen=()=>sheet.classList.contains("open");
+function setGloss(b){ lsSet(GL_KEY,b?"1":"0"); closeGloss(); drawLines(); drawSheet(); }
+function setAn(b){ lsSet(AN_KEY,b?"1":"0"); drawLines(); drawSheet(); }
+function setRate(r){ if(HAS_WB) WB.setRate(r); au.playbackRate=r; drawSheet(); }
+function drawSheet(){ if(!sheetOpen()) return; const fi=FSS.indexOf(fsG());
+  const seg=(cls,arr,cur,lab,fn)=>`<span class="seg">${arr.map(v=>`<button class="${cls}${v===cur?" on":""}" aria-pressed="${v===cur}" onclick="${fn}(${v})">${lab(v)}</button>`).join("")}</span>`;
+  sheet.innerHTML=`<div class="grab"></div><div class="shd"><h4>⚙️ 설정</h4><button onclick="closeSheet()">✕ 닫기</button></div>
+  <div class="sg"><div class="sl">공통</div>
+    <div class="sr"><span class="lab">재생 속도</span>${HAS_WB?seg("srt",WB.RATES,WB.rate(),v=>v.toFixed(1)+"x","setRate"):""}</div>
+    <div class="sr"><span class="lab">글자 크기</span><button class="fsm" aria-label="글자 작게" onclick="stepFs(-1)" ${fi<=0?"disabled":""}>가-</button><span class="fsz">${FSL[fi]}</span><button class="fsp" aria-label="글자 크게" onclick="stepFs(1)" ${fi>=FSS.length-1?"disabled":""}>가+</button></div></div>
+  <div class="sg"><div class="sl">읽기</div><div class="sr"><label class="tg"><input type="checkbox" ${glossOn()?"checked":""} onchange="setGloss(this.checked)"> 단어 뜻 보기 (탭)</label></div><div class="sr"><label class="tg"><input type="checkbox" ${anOn()?"checked":""} onchange="setAn(this.checked)"> 문장 분석 보기 (직해)</label></div></div>
+  ${HAS_WB?`<div class="sg"><div class="sl">간격 복습 듣기 (영어 → 뜻)</div><div class="sr"><span class="lab">반복</span>${seg("rp",WB.REPS,WB.reps(),v=>v+"회","WB.setReps")}</div><div class="sr"><span class="lab">간격(초)</span>${seg("gp",WB.GAPS,WB.gap(),v=>String(v),"WB.setGap")}</div></div>`:""}`; }
+function openSheet(){ sheet.classList.add("open"); sheetbg.classList.add("open"); document.body.classList.add("sheet-open"); drawSheet(); }
+function closeSheet(){ sheet.classList.remove("open"); sheetbg.classList.remove("open"); document.body.classList.remove("sheet-open"); }
+sheetbg.onclick=closeSheet; $("gear").onclick=openSheet;
+if(HAS_WB){ WB.onGap=drawSheet; WB.onPlay=()=>{ stopAll(); RV.stop(); ttsStop(); }; WB.onChange(()=>{ WB.refreshStars(); drawRQ(); cnt(); }); }
+const cnt=()=>{ if(!HAS_WB) return; const n=WB.all().length; $("wbcount").textContent=n?`저장 ${n}개`:"아직 비어 있어요"; };
+/* ---------------- init ---------------- */
+{ const sb=$("sbar"), set=()=>document.documentElement.style.setProperty("--sbh",sb.offsetHeight+"px"); set(); if(window.ResizeObserver) new ResizeObserver(set).observe(sb); addEventListener("resize",set); }
+$("mdate").textContent=S.dateLine; $("kick").textContent=S.kicker; $("hl").textContent=S.A.headline; $("khl").textContent=S.A.koHeadline;
+if(S.A.image){ const im=S.A.image; $("hero").innerHTML=`<figure class="hero"><img src="${esc(im.src)}" width="${im.w}" height="${im.h}" alt="${esc(im.alt||"")}" loading="eager" decoding="async"><figcaption>${esc(im.caption||"")}${im.credit?` <span class="credit">사진: <a href="${esc(im.creditUrl||S.A.source.href)}" target="_blank" rel="noopener">${esc(im.credit)}</a></span>`:""}</figcaption></figure>`; }
+$("srcday").href=S.src.url; $("srcday").innerHTML=`<b>📰 ${esc(S.src.dlabel)} 원래 페이지 열기</b><small>어휘 · 표현 · 퀴즈 · 문법 · 회화 탭은 원래 페이지에 그대로 있어요</small>`;
+$("srccard").href=S.A.source.href; $("srccard").innerHTML=`<b>원문: ${esc(S.A.source.title)}</b><small>${esc(S.A.source.site)} · ${esc(S.A.source.date||"")}</small>`;
+$("fullt").textContent="0:00 / "+fmt(S.dur);
+$("quizbox").innerHTML=RV.quizHTML("satq",S.quiz);
+$("wmbox").innerHTML=S.write?RV.writeHTML("satw",S.write,S.date):"";
+$("spbox").innerHTML=S.speak?RV.speakHTML("sats",S.speak,S.date,S.speak.clips):"";
+RV.onChange(()=>{ if(RV.quizDone("satq")) pSet("quiz"); if((!S.write||RV.wDone("satw"))&&(!S.speak||RV.sDone("sats"))) pSet("out"); });
+setMode("jik"); drawRQ(); cnt();
+setInterval(()=>{ if(TAB==="read"&&!document.hidden){ window._rs=(window._rs||0)+1; if(window._rs>=8) pSet("read"); } },1000);
+const h=location.hash.slice(1); selTab(TABS.some(t=>t[0]===h)?h:"read");
+</script>
+</body>
+</html>
