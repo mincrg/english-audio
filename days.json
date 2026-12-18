@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "f464abbe74",
+  "root": "498ee50b13",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
@@ -445,6 +445,16 @@
   }
  ],
  "saturdays": [
+  {
+   "date": "2026-12-19",
+   "label": "12월 19일(토)",
+   "title": "테슬라 FSD, EU 표결 앞두고 시험대",
+   "src": "2026-12-14",
+   "art": 1,
+   "url": "2026-12-19/index.html",
+   "parts": 4,
+   "build": "fcf4ba28e5"
+  },
   {
    "date": "2026-12-12",
    "label": "12월 12일(토)",
