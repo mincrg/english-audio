@@ -43992,6 +43992,36 @@
    99.153,
    102.085,
    "wbclips/ko-85.mp3"
+  ],
+  "To avoid dealing with a problem directly": [
+   0.207,
+   2.983,
+   "wbclips/ko-86.mp3"
+  ],
+  "To be willing to consider doing something": [
+   3.163,
+   5.56,
+   "wbclips/ko-86.mp3"
+  ],
+  "The bad results or effects of an event": [
+   5.74,
+   8.856,
+   "wbclips/ko-86.mp3"
+  ],
+  "To use something as a base for further progress": [
+   9.036,
+   12.385,
+   "wbclips/ko-86.mp3"
+  ],
+  "To fall in value or become weaker": [
+   12.565,
+   14.748,
+   "wbclips/ko-86.mp3"
+  ],
+  "To be a worry that affects someone for a long time": [
+   14.928,
+   18.242,
+   "wbclips/ko-86.mp3"
   ]
  },
  "day": {
@@ -46303,7 +46333,14 @@
   "rush for the exits|to hurry to sell or get out all at once": "2026-12-18/clips/rq3.mp3",
   "put a strain on|to cause pressure or difficulty for something": "2026-12-18/clips/rq4.mp3",
   "make up ground|to catch up after falling behind": "2026-12-18/clips/rq5.mp3",
-  "run ahead of|to move or grow faster than something else": "2026-12-18/clips/rq6.mp3"
+  "run ahead of|to move or grow faster than something else": "2026-12-18/clips/rq6.mp3",
+  "build on|~을 발판으로 삼다": "2026-12-19/clips/rq4.mp3",
+  "sidestep|To avoid dealing with a problem directly": "2026-12-19/clips/rq1.mp3",
+  "be open to -ing|To be willing to consider doing something": "2026-12-19/clips/rq2.mp3",
+  "the fallout from|The bad results or effects of an event": "2026-12-19/clips/rq3.mp3",
+  "build on|To use something as a base for further progress": "2026-12-19/clips/rq4.mp3",
+  "lose ground|To fall in value or become weaker": "2026-12-19/clips/rq5.mp3",
+  "hang over|To be a worry that affects someone for a long time": "2026-12-19/clips/rq6.mp3"
  },
  "packs": {
   "en": [
@@ -46420,7 +46457,8 @@
    "wbclips/ko-82.mp3",
    "wbclips/ko-83.mp3",
    "wbclips/ko-84.mp3",
-   "wbclips/ko-85.mp3"
+   "wbclips/ko-85.mp3",
+   "wbclips/ko-86.mp3"
   ]
  }
 }
