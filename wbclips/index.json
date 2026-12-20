@@ -16595,6 +16595,446 @@
    83.188,
    83.655,
    "wbclips/en-34.mp3"
+  ],
+  "postpone": [
+   0.211,
+   1.014,
+   "wbclips/en-35.mp3"
+  ],
+  "swerve": [
+   1.194,
+   2.033,
+   "wbclips/en-35.mp3"
+  ],
+  "collision": [
+   2.213,
+   2.932,
+   "wbclips/en-35.mp3"
+  ],
+  "halt": [
+   3.112,
+   3.573,
+   "wbclips/en-35.mp3"
+  ],
+  "come with strings attached": [
+   3.753,
+   5.248,
+   "wbclips/en-35.mp3"
+  ],
+  "be barred from -ing": [
+   5.428,
+   7.362,
+   "wbclips/en-35.mp3"
+  ],
+  "suffer a setback": [
+   7.542,
+   8.654,
+   "wbclips/en-35.mp3"
+  ],
+  "cast doubt on": [
+   8.834,
+   9.707,
+   "wbclips/en-35.mp3"
+  ],
+  "take off": [
+   9.887,
+   10.551,
+   "wbclips/en-35.mp3"
+  ],
+  "i'm not sold on it.": [
+   10.731,
+   11.933,
+   "wbclips/en-35.mp3"
+  ],
+  "would you ever …?": [
+   12.113,
+   12.897,
+   "wbclips/en-35.mp3"
+  ],
+  "here's the thing: …": [
+   13.077,
+   13.952,
+   "wbclips/en-35.mp3"
+  ],
+  "nearly a decade": [
+   14.132,
+   15.286,
+   "wbclips/en-35.mp3"
+  ],
+  "private buyer": [
+   15.466,
+   16.356,
+   "wbclips/en-35.mp3"
+  ],
+  "monthly subscription": [
+   16.536,
+   17.854,
+   "wbclips/en-35.mp3"
+  ],
+  "self-driving features": [
+   18.034,
+   19.428,
+   "wbclips/en-35.mp3"
+  ],
+  "as well as": [
+   19.608,
+   20.574,
+   "wbclips/en-35.mp3"
+  ],
+  "replacement": [
+   20.754,
+   21.615,
+   "wbclips/en-35.mp3"
+  ],
+  "early buyer": [
+   21.795,
+   22.673,
+   "wbclips/en-35.mp3"
+  ],
+  "real estate agent": [
+   22.853,
+   24.118,
+   "wbclips/en-35.mp3"
+  ],
+  "delivery date": [
+   24.298,
+   25.108,
+   "wbclips/en-35.mp3"
+  ],
+  "at least twice": [
+   25.288,
+   26.277,
+   "wbclips/en-35.mp3"
+  ],
+  "approved by": [
+   26.457,
+   27.515,
+   "wbclips/en-35.mp3"
+  ],
+  "be barred from": [
+   27.695,
+   28.582,
+   "wbclips/en-35.mp3"
+  ],
+  "paid taxi": [
+   28.762,
+   29.644,
+   "wbclips/en-35.mp3"
+  ],
+  "national highway traffic safety administration": [
+   29.824,
+   32.703,
+   "wbclips/en-35.mp3"
+  ],
+  "examine": [
+   32.883,
+   33.651,
+   "wbclips/en-35.mp3"
+  ],
+  "brake pedal": [
+   33.831,
+   34.572,
+   "wbclips/en-35.mp3"
+  ],
+  "federal safety standards": [
+   34.752,
+   36.206,
+   "wbclips/en-35.mp3"
+  ],
+  "roadside barrier": [
+   36.386,
+   37.554,
+   "wbclips/en-35.mp3"
+  ],
+  "suburb": [
+   37.734,
+   38.368,
+   "wbclips/en-35.mp3"
+  ],
+  "possible collision": [
+   38.548,
+   39.75,
+   "wbclips/en-35.mp3"
+  ],
+  "no one was hurt": [
+   39.93,
+   41.024,
+   "wbclips/en-35.mp3"
+  ],
+  "safety rules": [
+   41.204,
+   42.256,
+   "wbclips/en-35.mp3"
+  ],
+  "handle": [
+   42.436,
+   42.988,
+   "wbclips/en-35.mp3"
+  ],
+  "ordinary drivers": [
+   43.168,
+   44.365,
+   "wbclips/en-35.mp3"
+  ],
+  "offering": [
+   44.545,
+   45.165,
+   "wbclips/en-35.mp3"
+  ],
+  "covers": [
+   45.345,
+   45.999,
+   "wbclips/en-35.mp3"
+  ],
+  "basic": [
+   46.179,
+   46.839,
+   "wbclips/en-35.mp3"
+  ],
+  "tire": [
+   47.019,
+   47.527,
+   "wbclips/en-35.mp3"
+  ],
+  "estate": [
+   47.707,
+   48.345,
+   "wbclips/en-35.mp3"
+  ],
+  "delivery": [
+   48.525,
+   49.196,
+   "wbclips/en-35.mp3"
+  ],
+  "twice": [
+   49.376,
+   49.978,
+   "wbclips/en-35.mp3"
+  ],
+  "string": [
+   50.158,
+   50.72,
+   "wbclips/en-35.mp3"
+  ],
+  "attach": [
+   50.9,
+   51.536,
+   "wbclips/en-35.mp3"
+  ],
+  "taxi": [
+   51.716,
+   52.376,
+   "wbclips/en-35.mp3"
+  ],
+  "highway": [
+   52.556,
+   53.212,
+   "wbclips/en-35.mp3"
+  ],
+  "suffer": [
+   53.392,
+   54.006,
+   "wbclips/en-35.mp3"
+  ],
+  "roadside": [
+   54.186,
+   54.951,
+   "wbclips/en-35.mp3"
+  ],
+  "barrier": [
+   55.131,
+   55.746,
+   "wbclips/en-35.mp3"
+  ],
+  "crash": [
+   55.926,
+   56.499,
+   "wbclips/en-35.mp3"
+  ],
+  "doubt": [
+   56.679,
+   57.151,
+   "wbclips/en-35.mp3"
+  ],
+  "holiday-shortened": [
+   57.331,
+   58.422,
+   "wbclips/en-35.mp3"
+  ],
+  "on a high note": [
+   58.602,
+   59.501,
+   "wbclips/en-35.mp3"
+  ],
+  "look past": [
+   59.681,
+   60.476,
+   "wbclips/en-35.mp3"
+  ],
+  "leave out": [
+   60.656,
+   61.247,
+   "wbclips/en-35.mp3"
+  ],
+  "put the odds of a at b": [
+   61.427,
+   62.779,
+   "wbclips/en-35.mp3"
+  ],
+  "thin trading": [
+   62.959,
+   63.825,
+   "wbclips/en-35.mp3"
+  ],
+  "what if …?": [
+   64.005,
+   64.628,
+   "wbclips/en-35.mp3"
+  ],
+  "my guess is …": [
+   64.808,
+   65.732,
+   "wbclips/en-35.mp3"
+  ],
+  "fingers crossed.": [
+   65.912,
+   66.989,
+   "wbclips/en-35.mp3"
+  ],
+  "led by": [
+   67.169,
+   67.953,
+   "wbclips/en-35.mp3"
+  ],
+  "for the week": [
+   68.133,
+   68.842,
+   "wbclips/en-35.mp3"
+  ],
+  "recover from": [
+   69.022,
+   69.987,
+   "wbclips/en-35.mp3"
+  ],
+  "lowest close": [
+   70.167,
+   71.197,
+   "wbclips/en-35.mp3"
+  ],
+  "since april": [
+   71.377,
+   72.326,
+   "wbclips/en-35.mp3"
+  ],
+  "just a few days earlier": [
+   72.506,
+   74.075,
+   "wbclips/en-35.mp3"
+  ],
+  "on friday alone": [
+   74.255,
+   75.562,
+   "wbclips/en-35.mp3"
+  ],
+  "disappoint": [
+   75.742,
+   76.497,
+   "wbclips/en-35.mp3"
+  ],
+  "pce price index": [
+   76.677,
+   78.08,
+   "wbclips/en-35.mp3"
+  ],
+  "inflation measure": [
+   78.26,
+   79.387,
+   "wbclips/en-35.mp3"
+  ],
+  "watch closely": [
+   79.567,
+   80.672,
+   "wbclips/en-35.mp3"
+  ],
+  "forecaster": [
+   80.852,
+   81.66,
+   "wbclips/en-35.mp3"
+  ],
+  "core prices": [
+   81.84,
+   82.842,
+   "wbclips/en-35.mp3"
+  ],
+  "fed": [
+   83.022,
+   83.495,
+   "wbclips/en-35.mp3"
+  ],
+  "put the odds of": [
+   83.675,
+   84.487,
+   "wbclips/en-35.mp3"
+  ],
+  "come in": [
+   84.667,
+   85.184,
+   "wbclips/en-35.mp3"
+  ],
+  "at or below forecasts": [
+   85.364,
+   87.197,
+   "wbclips/en-35.mp3"
+  ],
+  "hotter number": [
+   87.377,
+   88.175,
+   "wbclips/en-35.mp3"
+  ],
+  "thin holiday trading": [
+   88.355,
+   89.664,
+   "wbclips/en-35.mp3"
+  ],
+  "close to": [
+   89.844,
+   90.698,
+   "wbclips/en-35.mp3"
+  ],
+  "early close": [
+   90.878,
+   91.843,
+   "wbclips/en-35.mp3"
+  ],
+  "christmas eve": [
+   92.023,
+   93.067,
+   "wbclips/en-35.mp3"
+  ],
+  "stay shut": [
+   93.247,
+   94.004,
+   "wbclips/en-35.mp3"
+  ],
+  "disappointed": [
+   94.184,
+   95.08,
+   "wbclips/en-35.mp3"
+  ],
+  "odd": [
+   95.26,
+   95.661,
+   "wbclips/en-35.mp3"
+  ],
+  "eve": [
+   95.841,
+   96.461,
+   "wbclips/en-35.mp3"
+  ],
+  "shut": [
+   96.641,
+   97.147,
+   "wbclips/en-35.mp3"
   ]
  },
  "ko": {
@@ -44022,6 +44462,676 @@
    14.928,
    18.242,
    "wbclips/ko-86.mp3"
+  ],
+  "구독(료), 정기 이용료": [
+   0.209,
+   2.413,
+   "wbclips/ko-87.mp3"
+  ],
+  "미루다, 연기하다": [
+   2.593,
+   5.191,
+   "wbclips/ko-87.mp3"
+  ],
+  "(신제품·서비스의) 출시, 단계적 도입": [
+   5.371,
+   8.883,
+   "wbclips/ko-87.mp3"
+  ],
+  "(피하려고) 급히 방향을 틀다": [
+   9.063,
+   11.426,
+   "wbclips/ko-87.mp3"
+  ],
+  "중단시키다, 멈추다": [
+   11.606,
+   14.171,
+   "wbclips/ko-87.mp3"
+  ],
+  "조건이 붙다, 제약이 따르다": [
+   14.351,
+   16.675,
+   "wbclips/ko-87.mp3"
+  ],
+  "~하는 것이 금지되다": [
+   16.855,
+   18.48,
+   "wbclips/ko-87.mp3"
+  ],
+  "차질을 빚다, 타격을 입다": [
+   18.66,
+   20.812,
+   "wbclips/ko-87.mp3"
+  ],
+  "~에 의문을 던지다(제기하다)": [
+   20.992,
+   23.498,
+   "wbclips/ko-87.mp3"
+  ],
+  "(계획·사업이) 본궤도에 오르다, 크게 성공하다": [
+   23.678,
+   27.425,
+   "wbclips/ko-87.mp3"
+  ],
+  "난 별로 끌리지(확신이 서지) 않아.": [
+   27.605,
+   30.508,
+   "wbclips/ko-87.mp3"
+  ],
+  "공정하게 말하면…": [
+   30.688,
+   31.892,
+   "wbclips/ko-87.mp3"
+  ],
+  "넌 (혹시라도) ~할 거야?": [
+   32.072,
+   34.492,
+   "wbclips/ko-87.mp3"
+  ],
+  "근데 말이야(중요한 건)…": [
+   34.672,
+   36.491,
+   "wbclips/ko-87.mp3"
+  ],
+  "10년 가까이": [
+   36.671,
+   37.731,
+   "wbclips/ko-87.mp3"
+  ],
+  "약속": [
+   37.911,
+   38.401,
+   "wbclips/ko-87.mp3"
+  ],
+  "(판매를) 제안하는, 내놓는": [
+   38.581,
+   41.058,
+   "wbclips/ko-87.mp3"
+  ],
+  "개인 구매자": [
+   41.238,
+   42.328,
+   "wbclips/ko-87.mp3"
+  ],
+  "월 구독료": [
+   42.508,
+   43.411,
+   "wbclips/ko-87.mp3"
+  ],
+  "포함하다, (비용을) 충당하다": [
+   43.591,
+   46.967,
+   "wbclips/ko-87.mp3"
+  ],
+  "자율주행 기능": [
+   47.147,
+   48.401,
+   "wbclips/ko-87.mp3"
+  ],
+  "~뿐 아니라": [
+   48.581,
+   49.687,
+   "wbclips/ko-87.mp3"
+  ],
+  "정비": [
+   49.867,
+   50.512,
+   "wbclips/ko-87.mp3"
+  ],
+  "교체": [
+   50.692,
+   51.32,
+   "wbclips/ko-87.mp3"
+  ],
+  "초기 구매자": [
+   51.5,
+   52.564,
+   "wbclips/ko-87.mp3"
+  ],
+  "부동산 중개인": [
+   52.744,
+   53.996,
+   "wbclips/ko-87.mp3"
+  ],
+  "(차량) 인도 날짜": [
+   54.176,
+   55.978,
+   "wbclips/ko-87.mp3"
+  ],
+  "적어도 두 번": [
+   56.158,
+   57.294,
+   "wbclips/ko-87.mp3"
+  ],
+  "소유": [
+   57.474,
+   58.047,
+   "wbclips/ko-87.mp3"
+  ],
+  "조건이 붙다": [
+   58.227,
+   59.193,
+   "wbclips/ko-87.mp3"
+  ],
+  "~가 승인한": [
+   59.373,
+   60.556,
+   "wbclips/ko-87.mp3"
+  ],
+  "지금으로서는": [
+   60.736,
+   61.737,
+   "wbclips/ko-87.mp3"
+  ],
+  "유료 택시": [
+   61.917,
+   62.945,
+   "wbclips/ko-87.mp3"
+  ],
+  "미국 도로교통안전국(NHTSA)": [
+   63.125,
+   65.778,
+   "wbclips/ko-87.mp3"
+  ],
+  "조사해 왔다": [
+   65.958,
+   66.905,
+   "wbclips/ko-87.mp3"
+  ],
+  "브레이크 페달": [
+   67.085,
+   68.191,
+   "wbclips/ko-87.mp3"
+  ],
+  "(기준을) 충족하다": [
+   68.371,
+   70.015,
+   "wbclips/ko-87.mp3"
+  ],
+  "연방 안전 기준": [
+   70.195,
+   71.536,
+   "wbclips/ko-87.mp3"
+  ],
+  "출시, 단계적 도입": [
+   71.716,
+   73.59,
+   "wbclips/ko-87.mp3"
+  ],
+  "또 차질을 빚었다": [
+   73.77,
+   75.071,
+   "wbclips/ko-87.mp3"
+  ],
+  "운전자 없는, 무인": [
+   75.251,
+   77.107,
+   "wbclips/ko-87.mp3"
+  ],
+  "도로변 방호벽": [
+   77.287,
+   78.442,
+   "wbclips/ko-87.mp3"
+  ],
+  "교외": [
+   78.622,
+   79.217,
+   "wbclips/ko-87.mp3"
+  ],
+  "급히 방향을 틀기": [
+   79.397,
+   80.828,
+   "wbclips/ko-87.mp3"
+  ],
+  "있을 수 있는 충돌": [
+   81.008,
+   82.461,
+   "wbclips/ko-87.mp3"
+  ],
+  "중단됐다": [
+   82.641,
+   83.553,
+   "wbclips/ko-87.mp3"
+  ],
+  "다친 사람이 없었다": [
+   83.733,
+   85.199,
+   "wbclips/ko-87.mp3"
+  ],
+  "새삼 ~에 의문을 던졌다": [
+   85.379,
+   87.546,
+   "wbclips/ko-87.mp3"
+  ],
+  "대처하다, 다루다": [
+   87.726,
+   90.12,
+   "wbclips/ko-87.mp3"
+  ],
+  "안전 우려": [
+   90.3,
+   91.199,
+   "wbclips/ko-87.mp3"
+  ],
+  "(결과를) 가르다, 좌우하다": [
+   91.379,
+   94.473,
+   "wbclips/ko-87.mp3"
+  ],
+  "일반 운전자": [
+   94.653,
+   95.752,
+   "wbclips/ko-87.mp3"
+  ],
+  "본궤도에 오르다, 크게 성공하다": [
+   95.932,
+   98.427,
+   "wbclips/ko-87.mp3"
+  ],
+  "제공된 것, 제물": [
+   98.607,
+   100.349,
+   "wbclips/ko-87.mp3"
+  ],
+  "외연": [
+   100.529,
+   101.21,
+   "wbclips/ko-87.mp3"
+  ],
+  "기초의, 기초": [
+   101.39,
+   103.032,
+   "wbclips/ko-87.mp3"
+  ],
+  "피곤하다, 피로하게 하다": [
+   103.212,
+   105.922,
+   "wbclips/ko-87.mp3"
+  ],
+  "교체, 대체": [
+   106.102,
+   107.551,
+   "wbclips/ko-87.mp3"
+  ],
+  "재산": [
+   107.731,
+   108.383,
+   "wbclips/ko-87.mp3"
+  ],
+  "연기하다, 미루다": [
+   108.563,
+   111.087,
+   "wbclips/ko-87.mp3"
+  ],
+  "배달, 넘겨줌": [
+   111.267,
+   112.826,
+   "wbclips/ko-87.mp3"
+  ],
+  "두번, 두 번": [
+   113.006,
+   114.373,
+   "wbclips/ko-87.mp3"
+  ],
+  "끈, 끈이나 줄로 묶다": [
+   114.553,
+   116.481,
+   "wbclips/ko-87.mp3"
+  ],
+  "첨부하다, 붙이다": [
+   0.209,
+   2.685,
+   "wbclips/ko-88.mp3"
+  ],
+  "택시, 딱씨": [
+   2.865,
+   4.293,
+   "wbclips/ko-88.mp3"
+  ],
+  "공로, 고속도로": [
+   4.473,
+   6.187,
+   "wbclips/ko-88.mp3"
+  ],
+  "검사하다, 조사하다": [
+   6.367,
+   9.09,
+   "wbclips/ko-88.mp3"
+  ],
+  "괴로와하다, 겪다": [
+   9.27,
+   11.552,
+   "wbclips/ko-88.mp3"
+  ],
+  "길가": [
+   11.732,
+   12.372,
+   "wbclips/ko-88.mp3"
+  ],
+  "장벽, 장애": [
+   12.552,
+   13.972,
+   "wbclips/ko-88.mp3"
+  ],
+  "근교, 교외": [
+   14.152,
+   15.573,
+   "wbclips/ko-88.mp3"
+  ],
+  "멈추다, 서다": [
+   15.753,
+   18.138,
+   "wbclips/ko-88.mp3"
+  ],
+  "파산, 충돌": [
+   18.318,
+   19.773,
+   "wbclips/ko-88.mp3"
+  ],
+  "의심하다, 의심": [
+   19.953,
+   22.227,
+   "wbclips/ko-88.mp3"
+  ],
+  "손잡이, 다루다": [
+   22.407,
+   24.105,
+   "wbclips/ko-88.mp3"
+  ],
+  "연휴로 (거래일이) 짧아진": [
+   24.285,
+   26.775,
+   "wbclips/ko-88.mp3"
+  ],
+  "(가격·주가의) 하락, 급락": [
+   26.955,
+   29.359,
+   "wbclips/ko-88.mp3"
+  ],
+  "(물가에서) 근원의, 핵심의": [
+   29.539,
+   32.112,
+   "wbclips/ko-88.mp3"
+  ],
+  "(금리·가격) 인상": [
+   32.292,
+   33.974,
+   "wbclips/ko-88.mp3"
+  ],
+  "좋은 분위기로, 기분 좋게": [
+   34.154,
+   36.329,
+   "wbclips/ko-88.mp3"
+  ],
+  "(악재 등을) 개의치 않고 넘기다": [
+   36.509,
+   39.035,
+   "wbclips/ko-88.mp3"
+  ],
+  "빼다, 제외하다": [
+   39.215,
+   41.691,
+   "wbclips/ko-88.mp3"
+  ],
+  "A의 가능성을 B로 점치다": [
+   41.871,
+   43.955,
+   "wbclips/ko-88.mp3"
+  ],
+  "거래가 한산한 장, 얇은 거래": [
+   44.135,
+   46.48,
+   "wbclips/ko-88.mp3"
+  ],
+  "만약 ~하면 어떡해?": [
+   46.66,
+   48.282,
+   "wbclips/ko-88.mp3"
+  ],
+  "내 생각(짐작)엔…": [
+   48.462,
+   50.273,
+   "wbclips/ko-88.mp3"
+  ],
+  "조심해서 나쁠 거 없어.": [
+   50.453,
+   52.108,
+   "wbclips/ko-88.mp3"
+  ],
+  "잘되길 빌어야지.": [
+   52.288,
+   53.666,
+   "wbclips/ko-88.mp3"
+  ],
+  "(시기를) 맞다, ~로 들어서다": [
+   53.846,
+   56.702,
+   "wbclips/ko-88.mp3"
+  ],
+  "연휴로 짧아진": [
+   56.882,
+   58.105,
+   "wbclips/ko-88.mp3"
+  ],
+  "랠리, 상승세": [
+   58.285,
+   59.898,
+   "wbclips/ko-88.mp3"
+  ],
+  "~가 이끈": [
+   60.078,
+   61.055,
+   "wbclips/ko-88.mp3"
+  ],
+  "주간 기준으로": [
+   61.235,
+   62.29,
+   "wbclips/ko-88.mp3"
+  ],
+  "~에서 회복하며": [
+   62.47,
+   63.818,
+   "wbclips/ko-88.mp3"
+  ],
+  "최저 종가": [
+   63.998,
+   64.856,
+   "wbclips/ko-88.mp3"
+  ],
+  "4월 이후": [
+   65.036,
+   65.976,
+   "wbclips/ko-88.mp3"
+  ],
+  "불과 며칠 전에": [
+   66.156,
+   67.353,
+   "wbclips/ko-88.mp3"
+  ],
+  "금요일 하루에만": [
+   67.533,
+   68.742,
+   "wbclips/ko-88.mp3"
+  ],
+  "매수자, 매수세": [
+   68.922,
+   70.487,
+   "wbclips/ko-88.mp3"
+  ],
+  "개의치 않고 넘겼다": [
+   70.667,
+   72.232,
+   "wbclips/ko-88.mp3"
+  ],
+  "하락, 급락": [
+   72.412,
+   73.544,
+   "wbclips/ko-88.mp3"
+  ],
+  "실망시켰다": [
+   73.724,
+   74.763,
+   "wbclips/ko-88.mp3"
+  ],
+  "발표하다": [
+   74.943,
+   75.764,
+   "wbclips/ko-88.mp3"
+  ],
+  "개인소비지출(PCE) 물가지수": [
+   75.944,
+   78.851,
+   "wbclips/ko-88.mp3"
+  ],
+  "가장 눈여겨보다": [
+   79.031,
+   80.31,
+   "wbclips/ko-88.mp3"
+  ],
+  "예측 전문가들": [
+   80.49,
+   81.731,
+   "wbclips/ko-88.mp3"
+  ],
+  "근원 물가": [
+   81.911,
+   82.827,
+   "wbclips/ko-88.mp3"
+  ],
+  "올랐을 것으로": [
+   83.007,
+   84.085,
+   "wbclips/ko-88.mp3"
+  ],
+  "상승, 증가": [
+   84.265,
+   85.719,
+   "wbclips/ko-88.mp3"
+  ],
+  "연준(연방준비제도)": [
+   85.899,
+   87.782,
+   "wbclips/ko-88.mp3"
+  ],
+  "트레이더, 단기 매매 투자자": [
+   87.962,
+   90.306,
+   "wbclips/ko-88.mp3"
+  ],
+  "~의 가능성을 점치다": [
+   90.486,
+   92.202,
+   "wbclips/ko-88.mp3"
+  ],
+  "(수치가) 나오다": [
+   92.382,
+   93.982,
+   "wbclips/ko-88.mp3"
+  ],
+  "예상과 같거나 그보다 낮게": [
+   94.162,
+   96.195,
+   "wbclips/ko-88.mp3"
+  ],
+  "누그러지다": [
+   96.375,
+   97.152,
+   "wbclips/ko-88.mp3"
+  ],
+  "예상보다 높은(뜨거운) 수치": [
+   97.332,
+   100.121,
+   "wbclips/ko-88.mp3"
+  ],
+  "거래가 한산한 연휴 장세": [
+   100.301,
+   102.218,
+   "wbclips/ko-88.mp3"
+  ],
+  "미 국채 금리(수익률)": [
+   102.398,
+   104.446,
+   "wbclips/ko-88.mp3"
+  ],
+  "~에 가까운": [
+   104.626,
+   105.843,
+   "wbclips/ko-88.mp3"
+  ],
+  "맞닥뜨리다, 맞다": [
+   106.023,
+   108.452,
+   "wbclips/ko-88.mp3"
+  ],
+  "조기 폐장": [
+   108.632,
+   109.573,
+   "wbclips/ko-88.mp3"
+  ],
+  "성탄 전야": [
+   109.753,
+   110.67,
+   "wbclips/ko-88.mp3"
+  ],
+  "문을 닫은 채로 있다": [
+   110.85,
+   112.371,
+   "wbclips/ko-88.mp3"
+  ],
+  "실망하다, 실망한": [
+   112.551,
+   115.174,
+   "wbclips/ko-88.mp3"
+  ],
+  "우수리, 이상한": [
+   115.354,
+   116.885,
+   "wbclips/ko-88.mp3"
+  ],
+  "전야, 전야제": [
+   0.209,
+   1.775,
+   "wbclips/ko-89.mp3"
+  ],
+  "닫다, 문을 닫다": [
+   1.955,
+   3.677,
+   "wbclips/ko-89.mp3"
+  ],
+  "to meet a problem or difficulty": [
+   3.857,
+   6.36,
+   "wbclips/ko-89.mp3"
+  ],
+  "to make something possible later": [
+   6.54,
+   8.732,
+   "wbclips/ko-89.mp3"
+  ],
+  "to make a situation seem worrying or less hopeful": [
+   8.912,
+   12.031,
+   "wbclips/ko-89.mp3"
+  ],
+  "to be the first or strongest in a group's push forward": [
+   12.211,
+   16.218,
+   "wbclips/ko-89.mp3"
+  ],
+  "to take control of a company or group": [
+   16.398,
+   19.28,
+   "wbclips/ko-89.mp3"
+  ],
+  "(공식적으로) 승인하다": [
+   19.46,
+   21.365,
+   "wbclips/ko-89.mp3"
+  ],
+  "격차를 따라잡다, 만회하다": [
+   21.545,
+   23.93,
+   "wbclips/ko-89.mp3"
   ]
  },
  "day": {
@@ -46340,7 +47450,66 @@
   "the fallout from|The bad results or effects of an event": "2026-12-19/clips/rq3.mp3",
   "build on|To use something as a base for further progress": "2026-12-19/clips/rq4.mp3",
   "lose ground|To fall in value or become weaker": "2026-12-19/clips/rq5.mp3",
-  "hang over|To be a worry that affects someone for a long time": "2026-12-19/clips/rq6.mp3"
+  "hang over|To be a worry that affects someone for a long time": "2026-12-19/clips/rq6.mp3",
+  "subscription|구독(료), 정기 이용료": "2026-12-21/clips/a1-v1.mp3",
+  "postpone|미루다, 연기하다": "2026-12-21/clips/a1-v3.mp3",
+  "postpone": "2026-12-21/clips/a1-v3.mp3",
+  "rollout|(신제품·서비스의) 출시, 단계적 도입": "2026-12-21/clips/a1-v4.mp3",
+  "swerve|(피하려고) 급히 방향을 틀다": "2026-12-21/clips/a1-v5.mp3",
+  "swerve": "2026-12-21/clips/a1-v5.mp3",
+  "collision|충돌": "2026-12-21/clips/a1-v6.mp3",
+  "collision": "2026-12-21/clips/a1-v6.mp3",
+  "halt|중단시키다, 멈추다": "2026-12-21/clips/a1-v7.mp3",
+  "halt": "2026-12-21/clips/a1-v7.mp3",
+  "come with strings attached|조건이 붙다, 제약이 따르다": "2026-12-21/clips/a1-x1.mp3",
+  "come with strings attached": "2026-12-21/clips/a1-x1.mp3",
+  "be barred from -ing|~하는 것이 금지되다": "2026-12-21/clips/a1-x2.mp3",
+  "be barred from -ing": "2026-12-21/clips/a1-x2.mp3",
+  "suffer a setback|차질을 빚다, 타격을 입다": "2026-12-21/clips/a1-x3.mp3",
+  "suffer a setback": "2026-12-21/clips/a1-x3.mp3",
+  "cast doubt on|~에 의문을 던지다(제기하다)": "2026-12-21/clips/a1-x4.mp3",
+  "cast doubt on": "2026-12-21/clips/a1-x4.mp3",
+  "take off|(계획·사업이) 본궤도에 오르다, 크게 성공하다": "2026-12-21/clips/a1-x5.mp3",
+  "take off": "2026-12-21/clips/a1-x5.mp3",
+  "i'm not sold on it.|난 별로 끌리지(확신이 서지) 않아.": "2026-12-21/clips/a1-c1.mp3",
+  "i'm not sold on it.": "2026-12-21/clips/a1-c1.mp3",
+  "to be fair, …|공정하게 말하면…": "2026-12-21/clips/a1-c2.mp3",
+  "would you ever …?|넌 (혹시라도) ~할 거야?": "2026-12-21/clips/a1-c3.mp3",
+  "would you ever …?": "2026-12-21/clips/a1-c3.mp3",
+  "here's the thing: …|근데 말이야(중요한 건)…": "2026-12-21/clips/a1-c4.mp3",
+  "here's the thing: …": "2026-12-21/clips/a1-c4.mp3",
+  "holiday-shortened|연휴로 (거래일이) 짧아진": "2026-12-21/clips/a2-v1.mp3",
+  "holiday-shortened": "2026-12-21/clips/a2-v1.mp3",
+  "slide|(가격·주가의) 하락, 급락": "2026-12-21/clips/a2-v2.mp3",
+  "measure|지표, 척도": "2026-12-21/clips/a2-v4.mp3",
+  "measure": "2026-12-21/clips/a2-v4.mp3",
+  "core|(물가에서) 근원의, 핵심의": "2026-12-21/clips/a2-v5.mp3",
+  "hike|(금리·가격) 인상": "2026-12-21/clips/a2-v6.mp3",
+  "on a high note|좋은 분위기로, 기분 좋게": "2026-12-21/clips/a2-x1.mp3",
+  "on a high note": "2026-12-21/clips/a2-x1.mp3",
+  "look past|(악재 등을) 개의치 않고 넘기다": "2026-12-21/clips/a2-x2.mp3",
+  "look past": "2026-12-21/clips/a2-x2.mp3",
+  "leave out|빼다, 제외하다": "2026-12-21/clips/a2-x3.mp3",
+  "leave out": "2026-12-21/clips/a2-x3.mp3",
+  "put the odds of a at b|A의 가능성을 B로 점치다": "2026-12-21/clips/a2-x4.mp3",
+  "put the odds of a at b": "2026-12-21/clips/a2-x4.mp3",
+  "thin trading|거래가 한산한 장, 얇은 거래": "2026-12-21/clips/a2-x5.mp3",
+  "thin trading": "2026-12-21/clips/a2-x5.mp3",
+  "what if …?|만약 ~하면 어떡해?": "2026-12-21/clips/a2-c1.mp3",
+  "what if …?": "2026-12-21/clips/a2-c1.mp3",
+  "my guess is …|내 생각(짐작)엔…": "2026-12-21/clips/a2-c2.mp3",
+  "my guess is …": "2026-12-21/clips/a2-c2.mp3",
+  "better safe than sorry.|조심해서 나쁠 거 없어.": "2026-12-21/clips/a2-c3.mp3",
+  "fingers crossed.|잘되길 빌어야지.": "2026-12-21/clips/a2-c4.mp3",
+  "fingers crossed.": "2026-12-21/clips/a2-c4.mp3",
+  "run into|to meet a problem or difficulty": "2026-12-21/clips/rq2.mp3",
+  "pave the way for|to make something possible later": "2026-12-21/clips/rq3.mp3",
+  "cast a cloud over|to make a situation seem worrying or less hopeful": "2026-12-21/clips/rq4.mp3",
+  "lead the charge|to be the first or strongest in a group's push forward": "2026-12-21/clips/rq5.mp3",
+  "take the helm|to take control of a company or group": "2026-12-21/clips/rq6.mp3",
+  "sign off|(공식적으로) 승인하다": "weekly/2026-12-20/clips/rq6.mp3",
+  "make up ground|격차를 따라잡다, 만회하다": "weekly/2026-12-20/clips/rq7.mp3",
+  "run ahead of|~을 앞지르다": "weekly/2026-12-20/sr/clips/rq3.mp3"
  },
  "packs": {
   "en": [
@@ -46376,7 +47545,8 @@
    "wbclips/en-31.mp3",
    "wbclips/en-32.mp3",
    "wbclips/en-33.mp3",
-   "wbclips/en-34.mp3"
+   "wbclips/en-34.mp3",
+   "wbclips/en-35.mp3"
   ],
   "ko": [
    "wbclips/ko-01.mp3",
@@ -46458,7 +47628,10 @@
    "wbclips/ko-83.mp3",
    "wbclips/ko-84.mp3",
    "wbclips/ko-85.mp3",
-   "wbclips/ko-86.mp3"
+   "wbclips/ko-86.mp3",
+   "wbclips/ko-87.mp3",
+   "wbclips/ko-88.mp3",
+   "wbclips/ko-89.mp3"
   ]
  }
 }
