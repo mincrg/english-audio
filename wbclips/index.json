@@ -17035,6 +17035,421 @@
    96.641,
    97.147,
    "wbclips/en-35.mp3"
+  ],
+  "detect": [
+   0.21,
+   0.817,
+   "wbclips/en-36.mp3"
+  ],
+  "drain": [
+   0.997,
+   1.563,
+   "wbclips/en-36.mp3"
+  ],
+  "faulty": [
+   1.743,
+   2.293,
+   "wbclips/en-36.mp3"
+  ],
+  "stray": [
+   2.473,
+   3.099,
+   "wbclips/en-36.mp3"
+  ],
+  "offshore": [
+   3.279,
+   3.968,
+   "wbclips/en-36.mp3"
+  ],
+  "propellant": [
+   4.148,
+   4.836,
+   "wbclips/en-36.mp3"
+  ],
+  "pull off": [
+   5.016,
+   5.57,
+   "wbclips/en-36.mp3"
+  ],
+  "set aside": [
+   5.75,
+   6.573,
+   "wbclips/en-36.mp3"
+  ],
+  "hinge on": [
+   6.753,
+   7.571,
+   "wbclips/en-36.mp3"
+  ],
+  "can you imagine …?": [
+   7.751,
+   8.706,
+   "wbclips/en-36.mp3"
+  ],
+  "let's hope so.": [
+   8.886,
+   9.81,
+   "wbclips/en-36.mp3"
+  ],
+  "crew": [
+   9.99,
+   10.508,
+   "wbclips/en-36.mp3"
+  ],
+  "leak": [
+   10.688,
+   11.214,
+   "wbclips/en-36.mp3"
+  ],
+  "ground equipment": [
+   11.394,
+   12.42,
+   "wbclips/en-36.mp3"
+  ],
+  "pump": [
+   12.6,
+   13.079,
+   "wbclips/en-36.mp3"
+  ],
+  "flight controllers": [
+   13.259,
+   14.485,
+   "wbclips/en-36.mp3"
+  ],
+  "countdown": [
+   14.665,
+   15.38,
+   "wbclips/en-36.mp3"
+  ],
+  "left on the clock": [
+   15.56,
+   16.643,
+   "wbclips/en-36.mp3"
+  ],
+  "poor weather": [
+   16.823,
+   17.556,
+   "wbclips/en-36.mp3"
+  ],
+  "flight path": [
+   17.736,
+   18.444,
+   "wbclips/en-36.mp3"
+  ],
+  "quick fix": [
+   18.624,
+   19.427,
+   "wbclips/en-36.mp3"
+  ],
+  "backup": [
+   19.607,
+   20.195,
+   "wbclips/en-36.mp3"
+  ],
+  "launch tower": [
+   20.375,
+   21.238,
+   "wbclips/en-36.mp3"
+  ],
+  "returning": [
+   21.418,
+   22.184,
+   "wbclips/en-36.mp3"
+  ],
+  "return burn": [
+   22.364,
+   23.389,
+   "wbclips/en-36.mp3"
+  ],
+  "burn": [
+   23.569,
+   24.128,
+   "wbclips/en-36.mp3"
+  ],
+  "turn the booster around": [
+   24.308,
+   25.698,
+   "wbclips/en-36.mp3"
+  ],
+  "bring it down": [
+   25.878,
+   26.674,
+   "wbclips/en-36.mp3"
+  ],
+  "image": [
+   26.854,
+   27.456,
+   "wbclips/en-36.mp3"
+  ],
+  "in good shape": [
+   27.636,
+   28.567,
+   "wbclips/en-36.mp3"
+  ],
+  "controller": [
+   28.747,
+   29.537,
+   "wbclips/en-36.mp3"
+  ],
+  "clock": [
+   29.717,
+   30.228,
+   "wbclips/en-36.mp3"
+  ],
+  "repair": [
+   30.408,
+   30.989,
+   "wbclips/en-36.mp3"
+  ],
+  "poor": [
+   31.169,
+   31.622,
+   "wbclips/en-36.mp3"
+  ],
+  "weather": [
+   31.802,
+   32.328,
+   "wbclips/en-36.mp3"
+  ],
+  "boat": [
+   32.508,
+   32.867,
+   "wbclips/en-36.mp3"
+  ],
+  "path": [
+   33.047,
+   33.444,
+   "wbclips/en-36.mp3"
+  ],
+  "learning": [
+   33.624,
+   34.21,
+   "wbclips/en-36.mp3"
+  ],
+  "aside": [
+   34.39,
+   35.128,
+   "wbclips/en-36.mp3"
+  ],
+  "burns": [
+   35.308,
+   35.937,
+   "wbclips/en-36.mp3"
+  ],
+  "hinge": [
+   36.117,
+   36.62,
+   "wbclips/en-36.mp3"
+  ],
+  "shape": [
+   36.8,
+   37.36,
+   "wbclips/en-36.mp3"
+  ],
+  "misconfigure": [
+   37.54,
+   38.448,
+   "wbclips/en-36.mp3"
+  ],
+  "bypass": [
+   38.628,
+   39.307,
+   "wbclips/en-36.mp3"
+  ],
+  "vet": [
+   39.487,
+   39.975,
+   "wbclips/en-36.mp3"
+  ],
+  "prominent": [
+   40.155,
+   40.813,
+   "wbclips/en-36.mp3"
+  ],
+  "affectionate": [
+   40.993,
+   41.746,
+   "wbclips/en-36.mp3"
+  ],
+  "drift away from": [
+   41.926,
+   42.991,
+   "wbclips/en-36.mp3"
+  ],
+  "be tasked with": [
+   43.171,
+   44.109,
+   "wbclips/en-36.mp3"
+  ],
+  "put off": [
+   44.289,
+   44.891,
+   "wbclips/en-36.mp3"
+  ],
+  "come amid": [
+   45.071,
+   45.693,
+   "wbclips/en-36.mp3"
+  ],
+  "wait, seriously?": [
+   45.873,
+   47.003,
+   "wbclips/en-36.mp3"
+  ],
+  "i have mixed feelings about …": [
+   47.183,
+   48.54,
+   "wbclips/en-36.mp3"
+  ],
+  "shouldn't they …?": [
+   48.72,
+   49.494,
+   "wbclips/en-36.mp3"
+  ],
+  "shut down": [
+   49.674,
+   50.543,
+   "wbclips/en-36.mp3"
+  ],
+  "compose": [
+   50.723,
+   51.461,
+   "wbclips/en-36.mp3"
+  ],
+  "ai chip": [
+   51.641,
+   52.515,
+   "wbclips/en-36.mp3"
+  ],
+  "efficient": [
+   52.695,
+   53.502,
+   "wbclips/en-36.mp3"
+  ],
+  "in a way that": [
+   53.682,
+   54.489,
+   "wbclips/en-36.mp3"
+  ],
+  "safety measure": [
+   54.669,
+   55.636,
+   "wbclips/en-36.mp3"
+  ],
+  "internet access": [
+   55.816,
+   56.887,
+   "wbclips/en-36.mp3"
+  ],
+  "thousands of": [
+   57.067,
+   58.016,
+   "wbclips/en-36.mp3"
+  ],
+  "side project": [
+   58.196,
+   59.23,
+   "wbclips/en-36.mp3"
+  ],
+  "language model": [
+   59.41,
+   60.383,
+   "wbclips/en-36.mp3"
+  ],
+  "poetry": [
+   60.563,
+   61.261,
+   "wbclips/en-36.mp3"
+  ],
+  "lead agent": [
+   61.441,
+   62.387,
+   "wbclips/en-36.mp3"
+  ],
+  "original task": [
+   62.567,
+   63.777,
+   "wbclips/en-36.mp3"
+  ],
+  "fail a test": [
+   63.957,
+   64.834,
+   "wbclips/en-36.mp3"
+  ],
+  "evidence": [
+   65.014,
+   65.68,
+   "wbclips/en-36.mp3"
+  ],
+  "except for": [
+   65.86,
+   66.782,
+   "wbclips/en-36.mp3"
+  ],
+  "safety testing": [
+   66.962,
+   68.032,
+   "wbclips/en-36.mp3"
+  ],
+  "growing concern": [
+   68.212,
+   69.3,
+   "wbclips/en-36.mp3"
+  ],
+  "slip out of": [
+   69.48,
+   70.306,
+   "wbclips/en-36.mp3"
+  ],
+  "human control": [
+   70.486,
+   71.578,
+   "wbclips/en-36.mp3"
+  ],
+  "drift": [
+   71.758,
+   72.312,
+   "wbclips/en-36.mp3"
+  ],
+  "task": [
+   72.492,
+   73.101,
+   "wbclips/en-36.mp3"
+  ],
+  "writing": [
+   73.281,
+   73.922,
+   "wbclips/en-36.mp3"
+  ],
+  "poem": [
+   74.102,
+   74.672,
+   "wbclips/en-36.mp3"
+  ],
+  "songs": [
+   74.852,
+   75.575,
+   "wbclips/en-36.mp3"
+  ],
+  "creative": [
+   75.755,
+   76.471,
+   "wbclips/en-36.mp3"
+  ],
+  "side": [
+   76.651,
+   77.295,
+   "wbclips/en-36.mp3"
+  ],
+  "affected": [
+   77.475,
+   78.199,
+   "wbclips/en-36.mp3"
+  ],
+  "except": [
+   78.379,
+   79.043,
+   "wbclips/en-36.mp3"
   ]
  },
  "ko": {
@@ -45132,6 +45547,741 @@
    21.545,
    23.93,
    "wbclips/ko-89.mp3"
+  ],
+  "발견하다, 감지하다": [
+   0.21,
+   2.902,
+   "wbclips/ko-90.mp3"
+  ],
+  "(진행 중인 것을) 멈추다, 중단하다": [
+   3.082,
+   6.649,
+   "wbclips/ko-90.mp3"
+  ],
+  "(액체를) 빼내다": [
+   6.829,
+   8.253,
+   "wbclips/ko-90.mp3"
+  ],
+  "결함이 있는, 고장 난": [
+   8.433,
+   10.379,
+   "wbclips/ko-90.mp3"
+  ],
+  "(정해진 곳에서) 벗어나다, 잘못 들어가다": [
+   10.559,
+   14.043,
+   "wbclips/ko-90.mp3"
+  ],
+  "앞바다로, 먼바다 쪽으로": [
+   14.223,
+   16.227,
+   "wbclips/ko-90.mp3"
+  ],
+  "(로켓) 추진제": [
+   16.407,
+   17.813,
+   "wbclips/ko-90.mp3"
+  ],
+  "(로켓의) 이륙, 발사": [
+   17.993,
+   20.273,
+   "wbclips/ko-90.mp3"
+  ],
+  "(어려운 일을) 해내다, 성공시키다": [
+   20.453,
+   23.84,
+   "wbclips/ko-90.mp3"
+  ],
+  "(따로) 떼어 두다, 남겨 두다": [
+   24.02,
+   26.889,
+   "wbclips/ko-90.mp3"
+  ],
+  "~에 달려 있다, ~에 좌우되다": [
+   27.069,
+   29.827,
+   "wbclips/ko-90.mp3"
+  ],
+  "~라니 상상이 돼?": [
+   30.007,
+   31.345,
+   "wbclips/ko-90.mp3"
+  ],
+  "그러길 바라자.": [
+   31.525,
+   32.66,
+   "wbclips/ko-90.mp3"
+  ],
+  "취소했다": [
+   32.84,
+   33.648,
+   "wbclips/ko-90.mp3"
+  ],
+  "작업자들, 작업반": [
+   33.828,
+   35.815,
+   "wbclips/ko-90.mp3"
+  ],
+  "발견했다, 감지했다": [
+   35.995,
+   37.968,
+   "wbclips/ko-90.mp3"
+  ],
+  "누출": [
+   38.148,
+   38.795,
+   "wbclips/ko-90.mp3"
+  ],
+  "지상 설비": [
+   38.975,
+   39.976,
+   "wbclips/ko-90.mp3"
+  ],
+  "(연료를) 공급하다, 퍼 넣다": [
+   40.156,
+   43.603,
+   "wbclips/ko-90.mp3"
+  ],
+  "비행 관제팀": [
+   43.783,
+   44.917,
+   "wbclips/ko-90.mp3"
+  ],
+  "멈췄다, 중단했다": [
+   45.097,
+   46.974,
+   "wbclips/ko-90.mp3"
+  ],
+  "카운트다운": [
+   47.154,
+   48.223,
+   "wbclips/ko-90.mp3"
+  ],
+  "남은 (시간)": [
+   48.403,
+   49.655,
+   "wbclips/ko-90.mp3"
+  ],
+  "빼냈다": [
+   49.835,
+   50.51,
+   "wbclips/ko-90.mp3"
+  ],
+  "점검된": [
+   50.69,
+   51.553,
+   "wbclips/ko-90.mp3"
+  ],
+  "탓했다, 원인으로 꼽았다": [
+   51.733,
+   53.832,
+   "wbclips/ko-90.mp3"
+  ],
+  "악천후": [
+   54.012,
+   54.879,
+   "wbclips/ko-90.mp3"
+  ],
+  "(경로를) 벗어나 들어왔다": [
+   55.059,
+   57.125,
+   "wbclips/ko-90.mp3"
+  ],
+  "비행 경로": [
+   57.305,
+   58.205,
+   "wbclips/ko-90.mp3"
+  ],
+  "빠른 수리(해결)": [
+   58.385,
+   59.74,
+   "wbclips/ko-90.mp3"
+  ],
+  "예비(일)": [
+   59.92,
+   61.069,
+   "wbclips/ko-90.mp3"
+  ],
+  "두 부분, 절반": [
+   61.249,
+   62.871,
+   "wbclips/ko-90.mp3"
+  ],
+  "발사탑": [
+   63.051,
+   63.801,
+   "wbclips/ko-90.mp3"
+  ],
+  "(비행) 임무": [
+   63.981,
+   65.359,
+   "wbclips/ko-90.mp3"
+  ],
+  "귀환하는": [
+   65.539,
+   66.402,
+   "wbclips/ko-90.mp3"
+  ],
+  "상단부(2단)": [
+   66.582,
+   68.223,
+   "wbclips/ko-90.mp3"
+  ],
+  "별개의, 각각 다른": [
+   68.403,
+   70.292,
+   "wbclips/ko-90.mp3"
+  ],
+  "해내다": [
+   70.472,
+   71.139,
+   "wbclips/ko-90.mp3"
+  ],
+  "귀환 엔진 분사": [
+   71.319,
+   72.681,
+   "wbclips/ko-90.mp3"
+  ],
+  "~이 바닥나 가는": [
+   72.861,
+   74.232,
+   "wbclips/ko-90.mp3"
+  ],
+  "자동화된": [
+   74.412,
+   75.316,
+   "wbclips/ko-90.mp3"
+  ],
+  "먼바다로": [
+   75.496,
+   76.315,
+   "wbclips/ko-90.mp3"
+  ],
+  "~에서 교훈을 얻어": [
+   76.495,
+   77.988,
+   "wbclips/ko-90.mp3"
+  ],
+  "따로 떼어 두었다": [
+   78.168,
+   79.364,
+   "wbclips/ko-90.mp3"
+  ],
+  "추진제": [
+   79.544,
+   80.294,
+   "wbclips/ko-90.mp3"
+  ],
+  "엔진 분사": [
+   80.474,
+   81.457,
+   "wbclips/ko-90.mp3"
+  ],
+  "부스터 방향을 되돌리다": [
+   81.637,
+   83.236,
+   "wbclips/ko-90.mp3"
+  ],
+  "내려앉히다, 착륙시키다": [
+   83.416,
+   86.088,
+   "wbclips/ko-90.mp3"
+  ],
+  "사진, 영상": [
+   86.268,
+   87.812,
+   "wbclips/ko-90.mp3"
+  ],
+  "상태가 좋은, 멀쩡한": [
+   87.992,
+   90.011,
+   "wbclips/ko-90.mp3"
+  ],
+  "승무원, 같이 일하는 구성원": [
+   90.191,
+   92.69,
+   "wbclips/ko-90.mp3"
+  ],
+  "찾다, 발견하다": [
+   92.87,
+   94.571,
+   "wbclips/ko-90.mp3"
+  ],
+  "누설, 새다": [
+   94.751,
+   96.304,
+   "wbclips/ko-90.mp3"
+  ],
+  "펌프, 품다": [
+   96.484,
+   97.952,
+   "wbclips/ko-90.mp3"
+  ],
+  "관리인, 제동기": [
+   98.132,
+   99.826,
+   "wbclips/ko-90.mp3"
+  ],
+  "시계, 정해진 시간에 도착하다": [
+   100.006,
+   102.54,
+   "wbclips/ko-90.mp3"
+  ],
+  "배수구, 삐다": [
+   102.72,
+   104.26,
+   "wbclips/ko-90.mp3"
+  ],
+  "고치다, 이사하다": [
+   104.44,
+   106.979,
+   "wbclips/ko-90.mp3"
+  ],
+  "가난하다, 가난한": [
+   107.159,
+   109.737,
+   "wbclips/ko-90.mp3"
+  ],
+  "날씨, 사나운 날씨": [
+   109.917,
+   111.946,
+   "wbclips/ko-90.mp3"
+  ],
+  "배, 보트": [
+   112.126,
+   113.37,
+   "wbclips/ko-90.mp3"
+  ],
+  "길을 잃다, 길을 잃은": [
+   113.55,
+   115.412,
+   "wbclips/ko-90.mp3"
+  ],
+  "길, 경로": [
+   115.592,
+   117.012,
+   "wbclips/ko-90.mp3"
+  ],
+  "백업": [
+   117.192,
+   117.667,
+   "wbclips/ko-90.mp3"
+  ],
+  "화상, 태우다": [
+   0.216,
+   1.78,
+   "wbclips/ko-91.mp3"
+  ],
+  "역외, 앞바다의": [
+   1.96,
+   3.861,
+   "wbclips/ko-91.mp3"
+  ],
+  "학습, 배우는": [
+   4.041,
+   5.469,
+   "wbclips/ko-91.mp3"
+  ],
+  "방백, 곁에서": [
+   5.649,
+   7.213,
+   "wbclips/ko-91.mp3"
+  ],
+  "영어의 성씨": [
+   7.393,
+   8.479,
+   "wbclips/ko-91.mp3"
+  ],
+  "경첩": [
+   8.659,
+   9.255,
+   "wbclips/ko-91.mp3"
+  ],
+  "상, 모습": [
+   9.435,
+   10.631,
+   "wbclips/ko-91.mp3"
+  ],
+  "모양, 모양을 짓다": [
+   10.811,
+   12.648,
+   "wbclips/ko-91.mp3"
+  ],
+  "실험(용)의, 시험 단계의": [
+   12.828,
+   15.861,
+   "wbclips/ko-91.mp3"
+  ],
+  "(설정을) 잘못 구성하다": [
+   16.041,
+   18.15,
+   "wbclips/ko-91.mp3"
+  ],
+  "우회하다, 건너뛰다": [
+   18.33,
+   20.928,
+   "wbclips/ko-91.mp3"
+  ],
+  "(꼼꼼히) 검증하다, 심사하다": [
+   21.108,
+   24.919,
+   "wbclips/ko-91.mp3"
+  ],
+  "두드러진, 눈에 띄는": [
+   25.099,
+   26.919,
+   "wbclips/ko-91.mp3"
+  ],
+  "다정한, 애정 어린": [
+   27.099,
+   28.864,
+   "wbclips/ko-91.mp3"
+  ],
+  "예비의, 초기의": [
+   29.044,
+   30.771,
+   "wbclips/ko-91.mp3"
+  ],
+  "(본래 목표·주제에서) 점점 벗어나다": [
+   30.951,
+   33.713,
+   "wbclips/ko-91.mp3"
+  ],
+  "~하는 임무(일)를 맡다": [
+   33.893,
+   36.538,
+   "wbclips/ko-91.mp3"
+  ],
+  "(일을) 미루다, 연기하다": [
+   36.718,
+   39.801,
+   "wbclips/ko-91.mp3"
+  ],
+  "~하는 가운데 나오다(벌어지다)": [
+   39.981,
+   42.341,
+   "wbclips/ko-91.mp3"
+  ],
+  "잠깐, 진짜야?": [
+   42.521,
+   44.083,
+   "wbclips/ko-91.mp3"
+  ],
+  "~에 대해선 기분이 복잡해(좋기도 하고 싫기도 해)": [
+   44.263,
+   47.788,
+   "wbclips/ko-91.mp3"
+  ],
+  "그 말 일리 있다.": [
+   47.968,
+   49.206,
+   "wbclips/ko-91.mp3"
+  ],
+  "~해야 하는 거 아니야?": [
+   49.386,
+   50.838,
+   "wbclips/ko-91.mp3"
+  ],
+  "가동을 중단했다": [
+   51.018,
+   52.34,
+   "wbclips/ko-91.mp3"
+  ],
+  "실험(용)의": [
+   52.52,
+   54.244,
+   "wbclips/ko-91.mp3"
+  ],
+  "AI 에이전트(대신 일하는 소프트웨어)": [
+   54.424,
+   57.279,
+   "wbclips/ko-91.mp3"
+  ],
+  "~로 돌아가는(작동하는)": [
+   57.459,
+   59.474,
+   "wbclips/ko-91.mp3"
+  ],
+  "~에서 점점 벗어났다": [
+   59.654,
+   61.537,
+   "wbclips/ko-91.mp3"
+  ],
+  "(곡을) 짓는": [
+   61.717,
+   63.147,
+   "wbclips/ko-91.mp3"
+  ],
+  "~로 작동했다": [
+   63.327,
+   64.605,
+   "wbclips/ko-91.mp3"
+  ],
+  "(회사) 내부의": [
+   64.785,
+   66.139,
+   "wbclips/ko-91.mp3"
+  ],
+  "~하는 임무를 맡고 있었다": [
+   66.319,
+   68.354,
+   "wbclips/ko-91.mp3"
+  ],
+  "AI 칩": [
+   68.534,
+   69.336,
+   "wbclips/ko-91.mp3"
+  ],
+  "효율적인": [
+   69.516,
+   70.375,
+   "wbclips/ko-91.mp3"
+  ],
+  "잘못 설정했다": [
+   70.555,
+   71.745,
+   "wbclips/ko-91.mp3"
+  ],
+  "~하는 방식으로": [
+   71.925,
+   73.237,
+   "wbclips/ko-91.mp3"
+  ],
+  "건너뛰었다, 우회했다": [
+   73.417,
+   75.483,
+   "wbclips/ko-91.mp3"
+  ],
+  "인터넷 접속 (권한)": [
+   75.663,
+   77.469,
+   "wbclips/ko-91.mp3"
+  ],
+  "검증된": [
+   77.649,
+   78.516,
+   "wbclips/ko-91.mp3"
+  ],
+  "수천의": [
+   78.696,
+   79.427,
+   "wbclips/ko-91.mp3"
+  ],
+  "부수 활동, 딴 일": [
+   79.607,
+   81.484,
+   "wbclips/ko-91.mp3"
+  ],
+  "두드러진": [
+   81.664,
+   82.474,
+   "wbclips/ko-91.mp3"
+  ],
+  "주고받는 대화": [
+   82.654,
+   83.774,
+   "wbclips/ko-91.mp3"
+  ],
+  "갈수록": [
+   83.954,
+   84.632,
+   "wbclips/ko-91.mp3"
+  ],
+  "학습시켰다": [
+   84.812,
+   85.794,
+   "wbclips/ko-91.mp3"
+  ],
+  "언어 모델": [
+   85.974,
+   86.801,
+   "wbclips/ko-91.mp3"
+  ],
+  "시": [
+   86.981,
+   87.442,
+   "wbclips/ko-91.mp3"
+  ],
+  "~라고 불렀다(묘사했다)": [
+   87.622,
+   89.674,
+   "wbclips/ko-91.mp3"
+  ],
+  "리더 에이전트": [
+   89.854,
+   91.041,
+   "wbclips/ko-91.mp3"
+  ],
+  "본래 과제": [
+   91.221,
+   92.235,
+   "wbclips/ko-91.mp3"
+  ],
+  "테스트를 통과하지 못하는": [
+   92.415,
+   94.195,
+   "wbclips/ko-91.mp3"
+  ],
+  "증거": [
+   94.375,
+   94.964,
+   "wbclips/ko-91.mp3"
+  ],
+  "피해를 본, 영향을 받은": [
+   95.144,
+   97.165,
+   "wbclips/ko-91.mp3"
+  ],
+  "(일시) 중단했다": [
+   97.345,
+   98.981,
+   "wbclips/ko-91.mp3"
+  ],
+  "~을 제외하고": [
+   99.161,
+   100.436,
+   "wbclips/ko-91.mp3"
+  ],
+  "안전 시험": [
+   100.616,
+   101.657,
+   "wbclips/ko-91.mp3"
+  ],
+  "사건": [
+   101.837,
+   102.609,
+   "wbclips/ko-91.mp3"
+  ],
+  "커지는 우려": [
+   102.789,
+   103.757,
+   "wbclips/ko-91.mp3"
+  ],
+  "~에서 빠져나가는": [
+   103.937,
+   105.415,
+   "wbclips/ko-91.mp3"
+  ],
+  "인간의 통제": [
+   105.595,
+   106.635,
+   "wbclips/ko-91.mp3"
+  ],
+  "이용(접근) 권한": [
+   106.815,
+   108.93,
+   "wbclips/ko-91.mp3"
+  ],
+  "떠다니다, 떠돌다": [
+   109.11,
+   111.677,
+   "wbclips/ko-91.mp3"
+  ],
+  "일, 과업": [
+   111.857,
+   113.059,
+   "wbclips/ko-91.mp3"
+  ],
+  "쓰기, 글쓰는 방법": [
+   113.239,
+   115.157,
+   "wbclips/ko-91.mp3"
+  ],
+  "시, 시가": [
+   115.337,
+   116.56,
+   "wbclips/ko-91.mp3"
+  ],
+  "구성하다, 짓다": [
+   0.21,
+   2.632,
+   "wbclips/ko-92.mp3"
+  ],
+  "창가": [
+   2.812,
+   3.463,
+   "wbclips/ko-92.mp3"
+  ],
+  "효율적인, 능률적인": [
+   3.643,
+   5.611,
+   "wbclips/ko-92.mp3"
+  ],
+  "우회로": [
+   5.791,
+   6.409,
+   "wbclips/ko-92.mp3"
+  ],
+  "면밀히 조사하다, 검열하다": [
+   6.589,
+   9.576,
+   "wbclips/ko-92.mp3"
+  ],
+  "창조적인, 창의적인": [
+   9.756,
+   11.64,
+   "wbclips/ko-92.mp3"
+  ],
+  "쪽, 모서리": [
+   11.82,
+   12.98,
+   "wbclips/ko-92.mp3"
+  ],
+  "돌출되다, 저명한": [
+   13.16,
+   15.589,
+   "wbclips/ko-92.mp3"
+  ],
+  "시, 시학": [
+   15.769,
+   16.913,
+   "wbclips/ko-92.mp3"
+  ],
+  "증거, 증명하다": [
+   17.093,
+   18.728,
+   "wbclips/ko-92.mp3"
+  ],
+  "영향을 받은, 병이 든": [
+   18.908,
+   20.814,
+   "wbclips/ko-92.mp3"
+  ],
+  "~ 말고는, 제외하다": [
+   20.994,
+   22.937,
+   "wbclips/ko-92.mp3"
+  ],
+  "nearer to reaching a goal": [
+   23.117,
+   24.792,
+   "wbclips/ko-92.mp3"
+  ],
+  "to put pressure or a heavy burden on": [
+   24.972,
+   27.47,
+   "wbclips/ko-92.mp3"
+  ],
+  "to stop spending from rising": [
+   27.65,
+   29.567,
+   "wbclips/ko-92.mp3"
+  ],
+  "to include conditions or limits": [
+   29.747,
+   32.256,
+   "wbclips/ko-92.mp3"
+  ],
+  "to make people less sure about something": [
+   32.436,
+   35.078,
+   "wbclips/ko-92.mp3"
+  ],
+  "to ignore a problem and focus on something else": [
+   35.258,
+   38.836,
+   "wbclips/ko-92.mp3"
   ]
  },
  "day": {
@@ -47509,7 +48659,64 @@
   "take the helm|to take control of a company or group": "2026-12-21/clips/rq6.mp3",
   "sign off|(공식적으로) 승인하다": "weekly/2026-12-20/clips/rq6.mp3",
   "make up ground|격차를 따라잡다, 만회하다": "weekly/2026-12-20/clips/rq7.mp3",
-  "run ahead of|~을 앞지르다": "weekly/2026-12-20/sr/clips/rq3.mp3"
+  "run ahead of|~을 앞지르다": "weekly/2026-12-20/sr/clips/rq3.mp3",
+  "detect|발견하다, 감지하다": "2026-12-22/clips/a1-v1.mp3",
+  "detect": "2026-12-22/clips/a1-v1.mp3",
+  "halt|(진행 중인 것을) 멈추다, 중단하다": "2026-12-22/clips/a1-v2.mp3",
+  "drain|(액체를) 빼내다": "2026-12-22/clips/a1-v3.mp3",
+  "drain": "2026-12-22/clips/a1-v3.mp3",
+  "faulty|결함이 있는, 고장 난": "2026-12-22/clips/a1-v4.mp3",
+  "faulty": "2026-12-22/clips/a1-v4.mp3",
+  "stray|(정해진 곳에서) 벗어나다, 잘못 들어가다": "2026-12-22/clips/a1-v5.mp3",
+  "stray": "2026-12-22/clips/a1-v5.mp3",
+  "offshore|앞바다로, 먼바다 쪽으로": "2026-12-22/clips/a1-v6.mp3",
+  "offshore": "2026-12-22/clips/a1-v6.mp3",
+  "propellant|(로켓) 추진제": "2026-12-22/clips/a1-v7.mp3",
+  "propellant": "2026-12-22/clips/a1-v7.mp3",
+  "liftoff|(로켓의) 이륙, 발사": "2026-12-22/clips/a1-v8.mp3",
+  "pull off|(어려운 일을) 해내다, 성공시키다": "2026-12-22/clips/a1-x1.mp3",
+  "pull off": "2026-12-22/clips/a1-x1.mp3",
+  "set aside|(따로) 떼어 두다, 남겨 두다": "2026-12-22/clips/a1-x2.mp3",
+  "set aside": "2026-12-22/clips/a1-x2.mp3",
+  "hinge on|~에 달려 있다, ~에 좌우되다": "2026-12-22/clips/a1-x3.mp3",
+  "hinge on": "2026-12-22/clips/a1-x3.mp3",
+  "can you imagine …?|~라니 상상이 돼?": "2026-12-22/clips/a1-c2.mp3",
+  "can you imagine …?": "2026-12-22/clips/a1-c2.mp3",
+  "let's hope so.|그러길 바라자.": "2026-12-22/clips/a1-c4.mp3",
+  "let's hope so.": "2026-12-22/clips/a1-c4.mp3",
+  "experimental|실험(용)의, 시험 단계의": "2026-12-22/clips/a2-v1.mp3",
+  "misconfigure|(설정을) 잘못 구성하다": "2026-12-22/clips/a2-v2.mp3",
+  "misconfigure": "2026-12-22/clips/a2-v2.mp3",
+  "bypass|우회하다, 건너뛰다": "2026-12-22/clips/a2-v3.mp3",
+  "bypass": "2026-12-22/clips/a2-v3.mp3",
+  "vet|(꼼꼼히) 검증하다, 심사하다": "2026-12-22/clips/a2-v4.mp3",
+  "vet": "2026-12-22/clips/a2-v4.mp3",
+  "prominent|두드러진, 눈에 띄는": "2026-12-22/clips/a2-v5.mp3",
+  "prominent": "2026-12-22/clips/a2-v5.mp3",
+  "affectionate|다정한, 애정 어린": "2026-12-22/clips/a2-v6.mp3",
+  "affectionate": "2026-12-22/clips/a2-v6.mp3",
+  "preliminary|예비의, 초기의": "2026-12-22/clips/a2-v7.mp3",
+  "drift away from|(본래 목표·주제에서) 점점 벗어나다": "2026-12-22/clips/a2-x1.mp3",
+  "drift away from": "2026-12-22/clips/a2-x1.mp3",
+  "be tasked with|~하는 임무(일)를 맡다": "2026-12-22/clips/a2-x2.mp3",
+  "be tasked with": "2026-12-22/clips/a2-x2.mp3",
+  "put off|(일을) 미루다, 연기하다": "2026-12-22/clips/a2-x3.mp3",
+  "put off": "2026-12-22/clips/a2-x3.mp3",
+  "come amid|~하는 가운데 나오다(벌어지다)": "2026-12-22/clips/a2-x4.mp3",
+  "come amid": "2026-12-22/clips/a2-x4.mp3",
+  "wait, seriously?|잠깐, 진짜야?": "2026-12-22/clips/a2-c1.mp3",
+  "wait, seriously?": "2026-12-22/clips/a2-c1.mp3",
+  "i have mixed feelings about …|~에 대해선 기분이 복잡해(좋기도 하고 싫기도 해)": "2026-12-22/clips/a2-c2.mp3",
+  "i have mixed feelings about …": "2026-12-22/clips/a2-c2.mp3",
+  "you've got a point there.|그 말 일리 있다.": "2026-12-22/clips/a2-c3.mp3",
+  "shouldn't they …?|~해야 하는 거 아니야?": "2026-12-22/clips/a2-c4.mp3",
+  "shouldn't they …?": "2026-12-22/clips/a2-c4.mp3",
+  "one step closer to|nearer to reaching a goal": "2026-12-22/clips/rq1.mp3",
+  "put a strain on|to put pressure or a heavy burden on": "2026-12-22/clips/rq2.mp3",
+  "keep costs down|to stop spending from rising": "2026-12-22/clips/rq3.mp3",
+  "come with strings attached|to include conditions or limits": "2026-12-22/clips/rq4.mp3",
+  "cast doubt on|to make people less sure about something": "2026-12-22/clips/rq5.mp3",
+  "look past|to ignore a problem and focus on something else": "2026-12-22/clips/rq6.mp3"
  },
  "packs": {
   "en": [
@@ -47546,7 +48753,8 @@
    "wbclips/en-32.mp3",
    "wbclips/en-33.mp3",
    "wbclips/en-34.mp3",
-   "wbclips/en-35.mp3"
+   "wbclips/en-35.mp3",
+   "wbclips/en-36.mp3"
   ],
   "ko": [
    "wbclips/ko-01.mp3",
@@ -47631,7 +48839,10 @@
    "wbclips/ko-86.mp3",
    "wbclips/ko-87.mp3",
    "wbclips/ko-88.mp3",
-   "wbclips/ko-89.mp3"
+   "wbclips/ko-89.mp3",
+   "wbclips/ko-90.mp3",
+   "wbclips/ko-91.mp3",
+   "wbclips/ko-92.mp3"
   ]
  }
 }
