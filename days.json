@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "773ddfc5be",
+  "root": "0429e5ffda",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
  "days": [
+  {
+   "date": "2026-12-23",
+   "label": "12월 23일(수)",
+   "titles": [
+    "버리 공매도에 팔란티어 하락",
+    "반도체 수출법에 증시 하락"
+   ],
+   "url": "2026-12-23/index.html",
+   "build": "05e8768b4e"
+  },
   {
    "date": "2026-12-22",
    "label": "12월 22일(화)",
