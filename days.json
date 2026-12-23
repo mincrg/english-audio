@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "0429e5ffda",
+  "root": "78d4ebaa52",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
  "days": [
+  {
+   "date": "2026-12-24",
+   "label": "12월 24일(목)",
+   "titles": [
+    "스타십 첫 완전 회수",
+    "산타처럼 쓰는 미국 소비자"
+   ],
+   "url": "2026-12-24/index.html",
+   "build": "9859f2072a"
+  },
   {
    "date": "2026-12-23",
    "label": "12월 23일(수)",
