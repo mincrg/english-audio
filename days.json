@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "78d4ebaa52",
+  "root": "8e3407556e",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
  "days": [
+  {
+   "date": "2026-12-25",
+   "label": "12월 25일(금)",
+   "titles": [
+    "성탄 전야 증시 상승",
+    "성탄 전야 폭풍·귀성 대란"
+   ],
+   "url": "2026-12-25/index.html",
+   "build": "cbea82ecd0"
+  },
   {
    "date": "2026-12-24",
    "label": "12월 24일(목)",
