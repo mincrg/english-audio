@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "8e3407556e",
+  "root": "5b68fad1e4",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
@@ -507,6 +507,18 @@
    "count": 10,
    "url": "weekly/2026-11-01.html",
    "build": "e65bf2265d"
+  }
+ ],
+ "saturdays": [
+  {
+   "date": "2026-12-26",
+   "label": "12월 26일(토)",
+   "title": "스타십 16차 비행 연기",
+   "src": "2026-12-22",
+   "art": 1,
+   "url": "2026-12-26/index.html",
+   "parts": 4,
+   "build": "024c273cb1"
   }
  ]
 }
