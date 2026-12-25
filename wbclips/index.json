@@ -49527,6 +49527,46 @@
    12.666,
    15.882,
    "wbclips/ko-100.mp3"
+  ],
+  "가격에 미리 반영하다": [
+   0.21,
+   1.834,
+   "wbclips/ko-101.mp3"
+  ],
+  "~의 직격탄을 맞다": [
+   2.014,
+   3.632,
+   "wbclips/ko-101.mp3"
+  ],
+  "To reflect an expected event in current prices": [
+   0.207,
+   3.969,
+   "wbclips/ko-102.mp3"
+  ],
+  "To keep something and not lose it": [
+   4.149,
+   6.311,
+   "wbclips/ko-102.mp3"
+  ],
+  "To deal with a problem calmly": [
+   6.491,
+   8.489,
+   "wbclips/ko-102.mp3"
+  ],
+  "To put money on something failing or falling": [
+   8.669,
+   11.342,
+   "wbclips/ko-102.mp3"
+  ],
+  "To allow almost no chance of making a mistake": [
+   11.522,
+   15.158,
+   "wbclips/ko-102.mp3"
+  ],
+  "To suffer the worst part of something": [
+   15.338,
+   17.949,
+   "wbclips/ko-102.mp3"
   ]
  },
  "day": {
@@ -52130,7 +52170,15 @@
   "add to the gloom|make a bad mood or situation even worse": "2026-12-25/clips/rq3.mp3",
   "lead the charge|be the first to push for something and lead others": "2026-12-25/clips/rq4.mp3",
   "hinge on|depend mainly on one thing": "2026-12-25/clips/rq5.mp3",
-  "double down on|commit even more strongly to a plan or bet": "2026-12-25/clips/rq6.mp3"
+  "double down on|commit even more strongly to a plan or bet": "2026-12-25/clips/rq6.mp3",
+  "price in|가격에 미리 반영하다": "2026-12-26/clips/rq1.mp3",
+  "bear the brunt of|~의 직격탄을 맞다": "2026-12-26/clips/rq6.mp3",
+  "price in|To reflect an expected event in current prices": "2026-12-26/clips/rq1.mp3",
+  "hold on to|To keep something and not lose it": "2026-12-26/clips/rq2.mp3",
+  "take a in stride|To deal with a problem calmly": "2026-12-26/clips/rq3.mp3",
+  "bet against|To put money on something failing or falling": "2026-12-26/clips/rq4.mp3",
+  "leave little room for error|To allow almost no chance of making a mistake": "2026-12-26/clips/rq5.mp3",
+  "bear the brunt of|To suffer the worst part of something": "2026-12-26/clips/rq6.mp3"
  },
  "packs": {
   "en": [
@@ -52267,7 +52315,9 @@
    "wbclips/ko-97.mp3",
    "wbclips/ko-98.mp3",
    "wbclips/ko-99.mp3",
-   "wbclips/ko-100.mp3"
+   "wbclips/ko-100.mp3",
+   "wbclips/ko-101.mp3",
+   "wbclips/ko-102.mp3"
   ]
  }
 }
