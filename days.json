@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "5b68fad1e4",
+  "root": "ec2acec884",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
@@ -419,6 +419,21 @@
   }
  ],
  "weeklies": [
+  {
+   "date": "2026-12-27",
+   "from": "2026-12-21",
+   "to": "2026-12-26",
+   "label": "주간 복습 (12/21~12/26)",
+   "count": 10,
+   "url": "weekly/2026-12-27.html",
+   "build": "de5ab4ff35",
+   "pdf": "weekly/2026-12-27.pdf",
+   "pdfRange": [
+    "2026-12-21",
+    "2026-12-25"
+   ],
+   "extra": 2
+  },
   {
    "date": "2026-12-20",
    "from": "2026-12-14",
