@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "ec2acec884",
+  "root": "e4e40b9dfb",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
  "days": [
+  {
+   "date": "2026-12-28",
+   "label": "12월 28일(월)",
+   "titles": [
+    "테슬라, 영국 가정용 에너지 시장 진출 채비",
+    "Fed 회의록 앞둔 연말 나흘, 증시 시험대"
+   ],
+   "url": "2026-12-28/index.html",
+   "build": "8fba0cd4ae"
+  },
   {
    "date": "2026-12-25",
    "label": "12월 25일(금)",
