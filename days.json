@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "e4e40b9dfb",
+  "root": "9c864be7e0",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
  "days": [
+  {
+   "date": "2026-12-29",
+   "label": "12월 29일(화)",
+   "titles": [
+    "스페이스X 올해 130회 발사… 아마존 위성망은 발 묶여",
+    "SK하이닉스, HBM4E 양산 조기 돌입… 8단으로 먼저"
+   ],
+   "url": "2026-12-29/index.html",
+   "build": "530f8bbb1b"
+  },
   {
    "date": "2026-12-28",
    "label": "12월 28일(월)",
