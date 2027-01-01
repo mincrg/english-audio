@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "assets": {
   "wb": "b8c202a6b4",
-  "root": "1f4def5aa2",
+  "root": "cce132acbf",
   "wordbook": "1688adb1a4",
   "pwa": "e4bb89618d"
  },
@@ -575,6 +575,16 @@
   }
  ],
  "saturdays": [
+  {
+   "date": "2027-01-02",
+   "label": "1월 2일(토)",
+   "title": "테슬라 3년 만에 인도량 증가 전망… 유럽이 중국·미국 부진 메워",
+   "src": "2026-12-31",
+   "art": 1,
+   "url": "2027-01-02/index.html",
+   "parts": 4,
+   "build": "f6686dd464"
+  },
   {
    "date": "2026-12-26",
    "label": "12월 26일(토)",
