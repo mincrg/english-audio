@@ -54072,6 +54072,46 @@
    88.922,
    91.16,
    "wbclips/ko-114.mp3"
+  ],
+  "A의 허를 찌르다, A를 깜짝 놀라게 하다": [
+   0.21,
+   3.404,
+   "wbclips/ko-115.mp3"
+  ],
+  "(결과로) ~로 이어지다": [
+   3.584,
+   5.557,
+   "wbclips/ko-115.mp3"
+  ],
+  "To stop a run of repeated results": [
+   0.21,
+   2.749,
+   "wbclips/ko-116.mp3"
+  ],
+  "To be unexpected for someone": [
+   2.929,
+   5.091,
+   "wbclips/ko-116.mp3"
+  ],
+  "To focus closely on": [
+   5.271,
+   7.02,
+   "wbclips/ko-116.mp3"
+  ],
+  "To lead to a particular result": [
+   7.2,
+   9.331,
+   "wbclips/ko-116.mp3"
+  ],
+  "To be made worse by": [
+   9.511,
+   10.959,
+   "wbclips/ko-116.mp3"
+  ],
+  "To struggle to deal with": [
+   11.139,
+   12.757,
+   "wbclips/ko-116.mp3"
   ]
  },
  "day": {
@@ -56958,7 +56998,15 @@
   "price in|to include an expected event in today's prices": "2027-01-01/clips/rq3.mp3",
   "be dwarfed by|to look very small next to something": "2027-01-01/clips/rq4.mp3",
   "more than offset|to cover a loss completely and leave something extra": "2027-01-01/clips/rq5.mp3",
-  "sweeten (an offer)|to make an offer more attractive": "2027-01-01/clips/rq6.mp3"
+  "sweeten (an offer)|to make an offer more attractive": "2027-01-01/clips/rq6.mp3",
+  "catch a by surprise|A의 허를 찌르다, A를 깜짝 놀라게 하다": "2027-01-02/clips/rq2.mp3",
+  "translate into|(결과로) ~로 이어지다": "2027-01-02/clips/rq4.mp3",
+  "end a streak|To stop a run of repeated results": "2027-01-02/clips/rq1.mp3",
+  "come as a surprise to|To be unexpected for someone": "2027-01-02/clips/rq2.mp3",
+  "zero in on|To focus closely on": "2027-01-02/clips/rq3.mp3",
+  "translate into|To lead to a particular result": "2027-01-02/clips/rq4.mp3",
+  "be compounded by|To be made worse by": "2027-01-02/clips/rq5.mp3",
+  "grapple with|To struggle to deal with": "2027-01-02/clips/rq6.mp3"
  },
  "packs": {
   "en": [
@@ -57114,7 +57162,9 @@
    "wbclips/ko-111.mp3",
    "wbclips/ko-112.mp3",
    "wbclips/ko-113.mp3",
-   "wbclips/ko-114.mp3"
+   "wbclips/ko-114.mp3",
+   "wbclips/ko-115.mp3",
+   "wbclips/ko-116.mp3"
   ]
  }
 }
